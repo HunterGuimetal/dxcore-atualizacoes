@@ -1,10 +1,17 @@
 {
-  "versao": "10.81",
+  "versao": "10.82",
   "data": "2026-12-01",
   "notas": [
-    "Orçamento (vista 2D das chapas): o desenho da peça mantém as quinas (antes a redução de pontos pulava a quina do vão e aparecia uma diagonal cortando a peça). Testado na tela com o Suporte Mangueira GK."
+    "Leitor de DXF: dobras em anel (fundo poligonal com uma parede em cada lado, como bandeja ou concha de cantos soldados) agora entram todas, inclusive as inclinadas, e cada uma dobra só a sua parede. Antes as inclinadas sumiam e as retas cortavam a peça inteira."
   ],
   "historico": [
+    {
+      "versao": "10.81",
+      "data": "2026-12-01",
+      "notas": [
+        "Orçamento (vista 2D das chapas): o desenho da peça mantém as quinas (antes a redução de pontos pulava a quina do vão e aparecia uma diagonal cortando a peça). Testado na tela com o Suporte Mangueira GK."
+      ]
+    },
     {
       "versao": "10.80",
       "data": "2026-12-01",
@@ -109,20 +116,12 @@
       "notas": [
         "Projetista: o 🎬 Vídeo de projeto importado gira perto da peça e as cotas ficam em cima dela (o protótipo escondido atrás entrava na conta e afastava a câmera)."
       ]
-    },
-    {
-      "versao": "10.66",
-      "data": "2026-11-24",
-      "notas": [
-        "Projetista: tubos redondos de projeto STEP não aparecem mais como cone/gravata: ficam redondos do começo ao fim.",
-        "Projetista: a 📷 Foto de projeto importado sai com o nome e as medidas dele (antes saía o nome do protótipo de fundo)."
-      ]
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5115737,
-  "sha256": "d46f0559f6d560deca42401a7c99518dedc1c5668214f2378780eafa1254f3a1",
-  "assinatura": "iEObI9XE1CyiWDTdb/n2Mgwlu00IZMwTNUzbJ4jqAF//2Z4N7PjKPHu9loYvskn0avYJEctfXFESpWB3kpv74hkgPCrA0tXwsRok84kF2z3RcBUPqSu8G1mxAdNmEuphnU7yNcvgErqSPv1AefggUEo7ZMD+6Z6kaYhARlXdByArhG16Ee0Pk7YmqTlPM+YcQCyxxX0N04ZJl4X4dijrQql5iQqIeInRxazGn7wpj8Rf3nJeWp8/3udmM4t5zZMDo4tud42XOV8NRVZcD0HcGGczOWeyZQRr/oggENKrEcc5fvYKcU9DHhBTWNeIzMCG7EgsqVktdRR0DSeT7+5Q1Q==",
+  "tamanho": 5119129,
+  "sha256": "1ad6fffb4d809883b9d401237c8f778bb5bb059db6031ab74abd2ffdfe55cf8d",
+  "assinatura": "UXVDl9GuNu4R9I4HcD73nJLUd4owIJPKw88bvvv3kceQaCfbhjI9998VISQTq9DPbrzap9pIe9+fjcIWyFmRWt+y0/vF9izU3KCgR/uvYwphQCr+4+lb03+6ZehwUTezNZCwR2x3OK1MvYYrU1WBWLtjMoa8+x+Pe3fb3MzYITwsk3Gyk1nF4MLxZPSKLF1JBQNquQS4YcjtYcqKzP0RQ6p5XD5d/cTgLExHoNWIMZy4NI1o6G9LI4t62RQaHmJO4mVb9jMrKiR6e9enyiwFjMJFraLyuVm7ZEIqwXUXVwqsRFUprS3UUJgld0rXP3zHBC6/UAa7dgqe+9nhywrLZg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -145,5 +144,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "fps+si6Hh7tpcyUX0AdFx3VjjXZmhkkkcNUr9F+Ow2+/vi/2BxQO1WK/irD5XDHf5Oh6IRpSn7gCJHktnx6yJHzxpnvB7n/e6rnw/0piMpO9SHfW8o2EaOoXpoprdtnT0t5KOp2cP7wQxo+UaulugaRyU8f7etYivwGbG2046IZEgzUicMRH4Er/9R3+kgUG4jwZMMTSrnTGQv9vQb3AgqjfCiUr/aWOPKtKshGWyvI+K+jSvSfUx7Bw/0BWSGYP1+4r7pfiB3AavuLQsczLxqyeW8O+bUJ9yaSEfPQuzyPVp/nuzjoSVIrQvvDlLfhqsfp/jgaLVOoUbi1SmQWG4A=="
+  "assinatura_extras": "aGaJZQD7SydMH7ADheibeFLrpff0eA1/YIIrK6wJCOt2k6QZd1mHfFd2p5cvS5UtXqZke+sNFAtr71cr9HJFHZNqsMjrjmJ6qoxzBsOWm6eo5CcaLjYPYXumcgJIMI12Bf9KNG0tpGDkKJACkqU2OQaYPQf9+Zdm8wkIb+7VRsC90Bw4mOyxZTPGbb/C9kpwnaA+bkECMx+X0RlwB7A8R1BYfzGnSidduNBGIoxQriHboQZfrOac6Ra38wxNgVOGJDVHVUn2hnoZA+2fgF9XDwJrodW6AmaldjoSzwpLVmrXgSQPlEnCAdtaSLtwEvExoPAtMYYrohI9k6u7l1vFfg=="
 }
