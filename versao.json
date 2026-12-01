@@ -1,10 +1,17 @@
 {
-  "versao": "10.79",
+  "versao": "10.80",
   "data": "2026-12-01",
   "notas": [
-    "Orçamento (encaixe): padrão fixo para peças grandes com pequenas: as grandes ficam juntas em grade, as pequenas enchem o máximo das sobras e brechas da mesma chapa e só o que não couber vai para a próxima, qualquer que seja a quantidade."
+    "Orçamento (vista 2D das chapas): a peça é pintada pelo contorno fechado real. Antes o vão entre abas aparecia como um triângulo pintado e a peça parecia cortada."
   ],
   "historico": [
+    {
+      "versao": "10.79",
+      "data": "2026-12-01",
+      "notas": [
+        "Orçamento (encaixe): padrão fixo para peças grandes com pequenas: as grandes ficam juntas em grade, as pequenas enchem o máximo das sobras e brechas da mesma chapa e só o que não couber vai para a próxima, qualquer que seja a quantidade."
+      ]
+    },
     {
       "versao": "10.78",
       "data": "2026-11-27",
@@ -110,19 +117,12 @@
       "notas": [
         "Projetista: o botão 🎬 Vídeo agora funciona também com projeto importado de STEP (o painel da montagem cobria o botão)."
       ]
-    },
-    {
-      "versao": "10.64",
-      "data": "2026-11-24",
-      "notas": [
-        "Projetista: tubos e barras redondas de arquivos STEP (inclusive com pontas cortadas em meia-esquadria) aparecem corretamente na montagem."
-      ]
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5112653,
-  "sha256": "e98e9a5c8dd7c19d672a1ca4624e46e299b2f69e34a593e6005e854f24888a2e",
-  "assinatura": "SRPioMbAYNcsFGe5gtxLS15GJs39+4eGbT1eiyFBwbmw/AIv8tCVcUKVhFfKJF3HE8VKcM+BRfgokuhTAD65xk0IqNK2ouRvWnHNKpdwaRHmQAe4upnBmpy2xBXi9LEu04GtvaoLZmj96LlmEaHXcMcJ/1wc1LtlgP4+azJ2QGZ+swW5+UOAc61rsxH2MwBP4x/UjfcJznmsecYs1gitH1LdLYZo59c7jL+UurCgFgy+6pSiD0kehmkGHgw28O6/hyh5yJ5nLFwVzWeUCjuojd+lk38mJ/s/iZD2dUF/wAZ05duL6ItutFzc3nVp77URE73y9TvzfyRQpm4onF0KDg==",
+  "tamanho": 5113865,
+  "sha256": "b430f9a1815e2c1d0ad0ff2feceabaf8e64c1f983f008893b2ee3d16aebf35e5",
+  "assinatura": "A8aW6n2PSrwjB9WA7cGr8yxvTMDKtRqG5tr6FOGA5bUQlB8ZAMcWH6m1n/m4tv5Y5wcNm444vR/g/yi6XTJmaHeHA/ML7IGY8y2YttrsttqEXczr2z8Fzo5GRQwodRtNDUemLXwMfZxx5r86DjujGhzmJ9Jenz84STu3JOjJtBN6b13ntPStiZ+qW1ZvvgK5hywaE8h77IvJCL1TYpx0X5mJ26k+wOQgnR/W8x8cBhihJ+zrVOA2CJvM0Mkrqj8KJFwNzWCJd97Ri3zrLRrJ1aWvGeXik6Hj2qpikivsptrxQtVDqdx1znQcx5ZbUFPqpJBrLGTCQPIqOX67cnjfeQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -145,5 +145,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "fJKiwPuYbHkpD0WclqWdfNivzaXjQLLnrbWCM4S/PZb7suymAzyoJEJ8Y8XhmMVCob9Q6Lb6WXhcZ5XN9IXyTkUsDNDcNihRjZAuD+585ebWcTUtGFyK4h9haE3gt8i2PyoOwnTCaUkYlvzbYWjqE92o6Hv8OD5tCjJsZXsDP119mnW9cya/FsL15ZVLn/UjareI7KEL0lY/7HpZMr9aD4zRER6EEx2JjOc8rkDxpSMxpKaGcQ7+SD/yFb4HF+iLAbAM4xibQUppyjC8t+NSOCP7PqeEQ1mODauGAmNkYzrHnpptwkMFDNx4URqnBVDvLm+11lvWD1JqC6rqRfIISg=="
+  "assinatura_extras": "a9Bz3k0k+ZnKDqEBLCj1RXuL+svIzGEq9k0sE2Focfpr4Ww0FMa4kKYzBJrlEaMoHRjv+5h8aoRurnRrZD7Ldmtj1jzoc75E6AarLycv89zBsPdLwqz2/bOKJ+Me9hLvXRlDzv6dK0kyapVFC1m2UrV4yPwC2ZzyXJ3+fM7T09V6XF+YWdXqL/SH+XD0St6Ys84EESSrazgtBN/pnXXzIjCfkqrgDsSV821xATDN3S/KSHQm06X6L1TYF6M90oGTiUhElk+asbV2Y0/tRT/sUS4rYiDrlGhSjhFXGSkYRqcqrYd7hc1AEgSeOc3e4KZK9vJ2vH80eO5wh0FmGc6o7w=="
 }
