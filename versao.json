@@ -1,10 +1,17 @@
 {
-  "versao": "10.80",
+  "versao": "10.81",
   "data": "2026-12-01",
   "notas": [
-    "Orçamento (vista 2D das chapas): a peça é pintada pelo contorno fechado real. Antes o vão entre abas aparecia como um triângulo pintado e a peça parecia cortada."
+    "Orçamento (vista 2D das chapas): o desenho da peça mantém as quinas (antes a redução de pontos pulava a quina do vão e aparecia uma diagonal cortando a peça). Testado na tela com o Suporte Mangueira GK."
   ],
   "historico": [
+    {
+      "versao": "10.80",
+      "data": "2026-12-01",
+      "notas": [
+        "Orçamento (vista 2D das chapas): a peça é pintada pelo contorno fechado real. Antes o vão entre abas aparecia como um triângulo pintado e a peça parecia cortada."
+      ]
+    },
     {
       "versao": "10.79",
       "data": "2026-12-01",
@@ -110,19 +117,12 @@
         "Projetista: tubos redondos de projeto STEP não aparecem mais como cone/gravata: ficam redondos do começo ao fim.",
         "Projetista: a 📷 Foto de projeto importado sai com o nome e as medidas dele (antes saía o nome do protótipo de fundo)."
       ]
-    },
-    {
-      "versao": "10.65",
-      "data": "2026-11-24",
-      "notas": [
-        "Projetista: o botão 🎬 Vídeo agora funciona também com projeto importado de STEP (o painel da montagem cobria o botão)."
-      ]
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5113865,
-  "sha256": "b430f9a1815e2c1d0ad0ff2feceabaf8e64c1f983f008893b2ee3d16aebf35e5",
-  "assinatura": "A8aW6n2PSrwjB9WA7cGr8yxvTMDKtRqG5tr6FOGA5bUQlB8ZAMcWH6m1n/m4tv5Y5wcNm444vR/g/yi6XTJmaHeHA/ML7IGY8y2YttrsttqEXczr2z8Fzo5GRQwodRtNDUemLXwMfZxx5r86DjujGhzmJ9Jenz84STu3JOjJtBN6b13ntPStiZ+qW1ZvvgK5hywaE8h77IvJCL1TYpx0X5mJ26k+wOQgnR/W8x8cBhihJ+zrVOA2CJvM0Mkrqj8KJFwNzWCJd97Ri3zrLRrJ1aWvGeXik6Hj2qpikivsptrxQtVDqdx1znQcx5ZbUFPqpJBrLGTCQPIqOX67cnjfeQ==",
+  "tamanho": 5115737,
+  "sha256": "d46f0559f6d560deca42401a7c99518dedc1c5668214f2378780eafa1254f3a1",
+  "assinatura": "iEObI9XE1CyiWDTdb/n2Mgwlu00IZMwTNUzbJ4jqAF//2Z4N7PjKPHu9loYvskn0avYJEctfXFESpWB3kpv74hkgPCrA0tXwsRok84kF2z3RcBUPqSu8G1mxAdNmEuphnU7yNcvgErqSPv1AefggUEo7ZMD+6Z6kaYhARlXdByArhG16Ee0Pk7YmqTlPM+YcQCyxxX0N04ZJl4X4dijrQql5iQqIeInRxazGn7wpj8Rf3nJeWp8/3udmM4t5zZMDo4tud42XOV8NRVZcD0HcGGczOWeyZQRr/oggENKrEcc5fvYKcU9DHhBTWNeIzMCG7EgsqVktdRR0DSeT7+5Q1Q==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -145,5 +145,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "a9Bz3k0k+ZnKDqEBLCj1RXuL+svIzGEq9k0sE2Focfpr4Ww0FMa4kKYzBJrlEaMoHRjv+5h8aoRurnRrZD7Ldmtj1jzoc75E6AarLycv89zBsPdLwqz2/bOKJ+Me9hLvXRlDzv6dK0kyapVFC1m2UrV4yPwC2ZzyXJ3+fM7T09V6XF+YWdXqL/SH+XD0St6Ys84EESSrazgtBN/pnXXzIjCfkqrgDsSV821xATDN3S/KSHQm06X6L1TYF6M90oGTiUhElk+asbV2Y0/tRT/sUS4rYiDrlGhSjhFXGSkYRqcqrYd7hc1AEgSeOc3e4KZK9vJ2vH80eO5wh0FmGc6o7w=="
+  "assinatura_extras": "fps+si6Hh7tpcyUX0AdFx3VjjXZmhkkkcNUr9F+Ow2+/vi/2BxQO1WK/irD5XDHf5Oh6IRpSn7gCJHktnx6yJHzxpnvB7n/e6rnw/0piMpO9SHfW8o2EaOoXpoprdtnT0t5KOp2cP7wQxo+UaulugaRyU8f7etYivwGbG2046IZEgzUicMRH4Er/9R3+kgUG4jwZMMTSrnTGQv9vQb3AgqjfCiUr/aWOPKtKshGWyvI+K+jSvSfUx7Bw/0BWSGYP1+4r7pfiB3AavuLQsczLxqyeW8O+bUJ9yaSEfPQuzyPVp/nuzjoSVIrQvvDlLfhqsfp/jgaLVOoUbi1SmQWG4A=="
 }
