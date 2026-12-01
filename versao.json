@@ -1,10 +1,17 @@
 {
-  "versao": "10.78",
-  "data": "2026-11-27",
+  "versao": "10.79",
+  "data": "2026-12-01",
   "notas": [
-    "Orçamento (encaixe): peças pequenas (arruelas) ficam nas sobras em volta das peças grandes; não entram mais nos recortes de dentro da peça (parecia peça cortada) e só usam os vãos entre elas se não couber em volta."
+    "Orçamento (encaixe): padrão fixo para peças grandes com pequenas: as grandes ficam juntas em grade, as pequenas enchem o máximo das sobras e brechas da mesma chapa e só o que não couber vai para a próxima, qualquer que seja a quantidade."
   ],
   "historico": [
+    {
+      "versao": "10.78",
+      "data": "2026-11-27",
+      "notas": [
+        "Orçamento (encaixe): peças pequenas (arruelas) ficam nas sobras em volta das peças grandes; não entram mais nos recortes de dentro da peça (parecia peça cortada) e só usam os vãos entre elas se não couber em volta."
+      ]
+    },
     {
       "versao": "10.77",
       "data": "2026-11-27",
@@ -110,21 +117,12 @@
       "notas": [
         "Projetista: tubos e barras redondas de arquivos STEP (inclusive com pontas cortadas em meia-esquadria) aparecem corretamente na montagem."
       ]
-    },
-    {
-      "versao": "10.63",
-      "data": "2026-11-06",
-      "notas": [
-        "Gerador: peça importada de DXF com orelhas (dobras parciais) agora dobra a orelha inteira na vista 3D: acabaram as lascas atravessando nas quinas.",
-        "Gerador: na quina onde duas dobras se cruzam, a vista 3D deixa o alívio de canto, como na peça real.",
-        "Projetista: botão 🎬 Vídeo, um 360° do projeto para o cliente, com as medidas e a ficha do que o projeto tem (Full HD, 60 fps)."
-      ]
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5111917,
-  "sha256": "3d42426c02eb0514b613bb204f2e24bfb50bd27da9fa0e2c3783a97335882fc5",
-  "assinatura": "XMZgQKBaT/CK0isaSSPYbXv53MQb4q3A4JCkmvjdRZfO2uGB9qu3aS0uGXFnJcarZX13gjg12IuDgMZ2XQATaW8PzfSpXtClvXeDEBu9W5gKEmFbUxXmIkT6k14SZXJtiFOG8usFf9IaqDhiYbqkQnp2WJJYipVVirQqyDksa+zdh0L7asLhBwAojtYO1NLIaNA5J2Xa+FLKIfdIU8fikosTpNrPBDxwUA/sTfyL35CC1++NKfRCJFDfH53QwCuTc5GbWyDVk5hEABaEUAYh+Gp9651VNNM5PiSJQXdStLiaMqmsWOcq7TUUepcvuq/o/Jb7P9R5OsqotP87l0Kf+A==",
+  "tamanho": 5112653,
+  "sha256": "e98e9a5c8dd7c19d672a1ca4624e46e299b2f69e34a593e6005e854f24888a2e",
+  "assinatura": "SRPioMbAYNcsFGe5gtxLS15GJs39+4eGbT1eiyFBwbmw/AIv8tCVcUKVhFfKJF3HE8VKcM+BRfgokuhTAD65xk0IqNK2ouRvWnHNKpdwaRHmQAe4upnBmpy2xBXi9LEu04GtvaoLZmj96LlmEaHXcMcJ/1wc1LtlgP4+azJ2QGZ+swW5+UOAc61rsxH2MwBP4x/UjfcJznmsecYs1gitH1LdLYZo59c7jL+UurCgFgy+6pSiD0kehmkGHgw28O6/hyh5yJ5nLFwVzWeUCjuojd+lk38mJ/s/iZD2dUF/wAZ05duL6ItutFzc3nVp77URE73y9TvzfyRQpm4onF0KDg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -147,5 +145,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "Nik2T3AUeBed2iYoMjsakdSLOaaaWb9x7jPP4r0SX/ZRpOryG2INKKAmVt+5JKTMVf96UNrzjveywext+yqTjrocZJN9z5lm9IafXaeZKDI+zr1ofh0lU+wmszALzSKlbOXfbRK8z7EQycYQdCEvrtpELVjJUJqUL4PoPGo6kE7Gqt6Fz14MZfftz27pAh3vXSIq3ovr5zVXd2JHaR2zYL+zUCykBDUy7jM/mWEpFmjP6WAZjFxewTUX5ig3kWplcnG2uvznHJVODHVI/iLL+matEGGuGfpNfw3uZJD6VqaXuajYiN4q/L9vj2m3taXyNVVulBEiDNJTqHe7J1iILQ=="
+  "assinatura_extras": "fJKiwPuYbHkpD0WclqWdfNivzaXjQLLnrbWCM4S/PZb7suymAzyoJEJ8Y8XhmMVCob9Q6Lb6WXhcZ5XN9IXyTkUsDNDcNihRjZAuD+585ebWcTUtGFyK4h9haE3gt8i2PyoOwnTCaUkYlvzbYWjqE92o6Hv8OD5tCjJsZXsDP119mnW9cya/FsL15ZVLn/UjareI7KEL0lY/7HpZMr9aD4zRER6EEx2JjOc8rkDxpSMxpKaGcQ7+SD/yFb4HF+iLAbAM4xibQUppyjC8t+NSOCP7PqeEQ1mODauGAmNkYzrHnpptwkMFDNx4URqnBVDvLm+11lvWD1JqC6rqRfIISg=="
 }
