@@ -1,10 +1,16 @@
 {
-  "versao": "10.90",
+  "versao": "10.91",
   "data": "2026-12-03",
   "notas": [
-    "Limpar: lê o padrão de nome \"CÓDIGO (QTD X CHAPA ESPESSURA MM)\" e preenche código, descrição, quantidade e espessura. Ex.: \"BT16 (1X CHAPA 15MM)\", \"SR3 ( 4X CHAPA 8MM)\", \"SHIMS 3 (48X ESPESSURA 0.5MM)\", \"Bandeira (2X CHAPA12MM)\", \"SI1 (4X CHAPA 12.7)\". Aceita x minúsculo, espaço sobrando, sem MM e parêntese faltando ou dobrado."
+    "Corrigido: o DXCORE podia travar ou fechar sozinho ao calcular o aproveitamento com muitas peças pequenas. O encaixe nos vãos agora usa bem menos memória e tem limite de tempo, deixando o cálculo cerca de 2x mais rápido."
   ],
   "historico": [
+    {
+      "versao": "10.90",
+      "notas": [
+        "Limpar: lê o padrão de nome \"CÓDIGO (QTD X CHAPA ESPESSURA MM)\" e preenche código, descrição, quantidade e espessura. Ex.: \"BT16 (1X CHAPA 15MM)\", \"SR3 ( 4X CHAPA 8MM)\", \"SHIMS 3 (48X ESPESSURA 0.5MM)\", \"Bandeira (2X CHAPA12MM)\", \"SI1 (4X CHAPA 12.7)\". Aceita x minúsculo, espaço sobrando, sem MM e parêntese faltando ou dobrado."
+      ]
+    },
     {
       "versao": "10.89",
       "data": "2026-12-03",
@@ -162,9 +168,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5216797,
-  "sha256": "b5407addab2e8d51c12b092132a3374c6e5eaea63ac06e3501c93e25ab2d1b9a",
-  "assinatura": "oNL4MBiODuAOTmM2Hy0+oZTvR/kxbArsumq3r8xNlA0ht8ldKGh35YuBUOnbHZks9HtPmbjlx4b+xkWPMeN+kynhVfRTsrAzuwsD/4VMrJKuX0lXYwRyt/FcwbTk4FCQ6PawVQ9kuOZM2VBNtgcuJYrnMNInxbLSGTVDzY0vhqn/1oFrnJZbR373p2Ud5+bUHJP+OOmMD+BJ3TzYzmEoX7VSelBhle1Pi0GVM6xqKVoX7p/87oVUs+7i7bRodfAoQy/46QX5wIRFQ8Rbae1o3x+QrkJoSJJI4w/zsq02ZYf7WPVDYB/kVPwxhbXmZIcCD+CxY7Ipgc8kmocXSgB9xg==",
+  "tamanho": 5217269,
+  "sha256": "40e6dcb587ec99fb27fcef7042f39a13cd95e7e1f1c18ae21924fb1b087a55a4",
+  "assinatura": "2qwCzL7iHpb5oU7fFFzNM3FvHMci8bnKBnPFVD0S6rxfRYwo2Rk5B5G/ZwWOqiX1wCxE3ndCqaz8nd6cNHdSALDICMy1QBQMbJEBFdadYPQLe2qSYJHKM2Y8hfvI7FFrdvpWdmKJMJp1HUIS9FNx7CdKCkqlFIItMnA8E7wNj8Lb53NAXCKJt6Jhx6lap4csdVVehfjFDCYJ19zBLoResjw/znEclCd3S2eHjZTlpz9AGVxJkjlw6Srnlq5QvZTB87/Z0wVAwPIYiFiotm7rWF8QXVF0vJ3qW+dLWAyypREow99I4iQq6R7dREUVOBHayJUw/3UY57Vi0s9H+SHeuQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -187,5 +193,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "ET0BAiI4ulpggDWr25XbRU2VMa6Oyy3n2q1JGUL6NUwHW53ONrEkQBCLn2wd5lBaAIhfQ9K+nOJbU6IdNgneQFaPuWtbjoHYQ00l1z4MVau0ky0vVVDRC2JIi43noNme7Kn/PLg6c822ekqr0j8cwvku1GgYjTMNYz6js/xbyVuYmxblw5dp5NYVkefJs25Ih/+xuZPRoyc+gdBF8ovPPZCZo/k5u8rwXZke2gjGzqy7sfmIlE50Wtwp1ulF25y2+jNdERwhiQYjpf2xtRIpnhFUNDNiPmvX3OP9UmcwAbofGawmEungoY71sDl8fw6zGmf7vkO8NxjzaX1Wu1OunA=="
+  "assinatura_extras": "cS/zqVStkwCquUPukW1hB+mvIIwJw4fNFWDaKfXkv3OUjedKe/DwtLjitQ1D3vP5xLCqJKrIaR30/cc6FrMQkoWMgF926eNru9AThl43Kq4+0OF6ms+fkfdO857xkU+/jV8WUq5J5xV2io2dsfvxrWWdIyXD2A7/uO/h/63wxuD2YiA9haNm2XM6UsmF+tO7pkvI744OOHd1ta5KVwYngycnBScsdTe1abbkQbQgPXQtUL+tUdwTwrtkyczLsMM6AcLDidM4ck6X3nAIxWYw4LC3qYlWWQb/+1I6kaVll1+SrR7afPjlD9YNUzxNaaBDSm20rc8Q+8ItCNZ/FthUDw=="
 }
