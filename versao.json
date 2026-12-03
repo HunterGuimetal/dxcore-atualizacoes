@@ -1,12 +1,18 @@
 {
-  "versao": "10.86",
+  "versao": "10.87",
   "data": "2026-12-03",
   "notas": [
-    "Chapas em 2D: o encaixe automático agora preenche os vãos. Depois de montar a chapa, as peças pequenas que ficaram de fora (numa fileira a mais ou num canto) procuram espaço livre entre as peças redondas, nos cantos e ao lado das tiras, pelo contorno de verdade e com a folga. Menos peça para arrastar à mão e mais retalho livre.",
-    "Microjuntas: a peça mandada do Limpar para o orçamento leva as microjuntas. O DXF da chapa (encaixe) sai com o contorno aberto nesses pontos, igual ao DXF salvo no Limpar.",
-    "Foto para DXF: no Tamanho da peça o comprimento e a largura agora são livres, um não acompanha mais o outro. O desenho estica para ficar exatamente na medida digitada (por exemplo, a chapa 2000 × 1000)."
+    "Chapas em 2D: o encaixe automático agora preenche os vãos. Depois de montar a chapa, as peças pequenas que ficaram de fora (numa fileira a mais ou num canto) procuram espaço livre entre as peças redondas, nos cantos e ao lado das tiras, pelo contorno de verdade e com a folga. Menos peça para arrastar à mão e mais retalho livre."
   ],
   "historico": [
+    {
+      "versao": "10.86",
+      "data": "2026-12-03",
+      "notas": [
+        "Microjuntas: a peça mandada do Limpar para o orçamento leva as microjuntas. O DXF da chapa (encaixe) sai com o contorno aberto nesses pontos, igual ao DXF salvo no Limpar.",
+        "Foto para DXF: no Tamanho da peça o comprimento e a largura agora são livres, um não acompanha mais o outro. O desenho estica para ficar exatamente na medida digitada (por exemplo, a chapa 2000 × 1000)."
+      ]
+    },
     {
       "versao": "10.85",
       "data": "2026-12-03",
@@ -136,8 +142,8 @@
   ],
   "arquivo": "DXCORE.html",
   "tamanho": 5140769,
-  "sha256": "b4fe1e1686073afcd8e68ca950837cea3e59b82a4a069252e50dadd413695063",
-  "assinatura": "Z3BFS364qphoqqGTfsnpu3prY96CFOQhYY0ki0jU/p6FOghmXtjA0ODCPc8oCd4fEOFUGXW8OkIUWTtfbmFc2p9bqGuBEZ2DU8rMfPUDe7yB3oK/mowCOccQAn/nJ6jcEkNlX5cdncOgtul6Vx+0/OfS1aaH0U5rC9NduDxgxrqNMMsbLWt8pNoN/p1lpaVW/2PJ2v4uDekR6KcaNbBkzLVTdx3j/SSMBI6CIVYcP5KCyVEvYtoo+5JconzMJZ+mYQp6hZBRIgcUDNgPdmOaSyjMYNDwTg7YPSqxjiMYu2ZPlSIi+CBS+QYsCZqSFjyfxgsJj59IR5pHgLKC+DtLDQ==",
+  "sha256": "09a3ddd4b2e0c8c019610bb87e3439e3b4331680e65b24777ff806722e7ad1da",
+  "assinatura": "jf7BjbN/ujxTpgUk5Jhltpqs9EPju23cChDhVSh70JBkjxwGjMUy9sXHQ/JoACoUzSt0qYgf0qXs89/QPvwaTry4Xjl3EaQiyGLIHEQS4IVJQJCNRt6Gog+lRFIfx6bAMUtgkzXYNtf/9GxRZzg/gYJIOWepiHb0MNn6qUdtUNWAbxH7UtzKK1XXi4ynMM41q9i7g22r4SwUMWNeyOYVhYATZItnGEx/3Q5StL52XX+Vrs1k1fnvF7osuh/Qsuql0A1WYFIxs93C3JleOCOiBmVWALkKOlAe2/giKlWeuAOg603y/bMr/0gwykSRqjvIR8NWmTcbsh+sHuWF1cDprg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -160,5 +166,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "d4tUESgv2c76xZy9zbPTyLY/vkWbtfaytX7vugoJS32V35AcdRHlnnM//rtS46poMfNdnMgpyPCMrVcO0pRHJ0B0spjsf6gKrgB+JWmNi3SL887NSigroBwmHay+0fvSZGSGe7lTsvatAx+h9H7SghUGlY0M5SUbF6fYQaj+dps5x4RBNFKdip/wUezrC9aIjfKMVgc8+Pw8mVyvm4EmlrFoNTIVo50g3HsypatUFOWFD2j9OdnpEAyJKkH/aWMgATZcGfm4uVpkN5RY5tYM+cw5xxs9s9ocAPRzP6fDaPQms5suqQHBcHqR0UJ102w5xz/2mwbJsNvx6Vtf5gKetA=="
+  "assinatura_extras": "vf2AEAHF1SLqrfer3aOUXflqz8yGR4RNxF5g7zbpB/pW4vkOAmzm/nya6S0W1N2QgaFBwSwE1jxatw9FXYMgSoxvl0/4x50901Jx5PcOFHsV1ueg2kr/nhq0O8MecLTfcNfvslkh/xi/XsQY5mHsdGVtkS8O+9VUjnn4ncnE4wyWA/d45c44leFbpPD+IXauUL62DMhAm12s+PtyoXxv3JvnUZOcez67nH4ytmI2UXEA0judUkaP8piR+lgBhoAtsLoqICuzAnmkKMjy9dYo5zvJVPJ2cidwkg43c9XME4AXXQYvgq4qOo5EuUyr7B0pSBfFQlapnIt+4VgbJk2sBA=="
 }
