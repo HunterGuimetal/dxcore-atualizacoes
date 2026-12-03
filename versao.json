@@ -1,11 +1,19 @@
 {
-  "versao": "10.85",
+  "versao": "10.86",
   "data": "2026-12-03",
   "notas": [
-    "Parâmetros: espessuras novas na tabela de corte: inox 0,5, 0,8 e 12,7 mm; alumínio 0,5 e 0,8 mm; aço carbono e galvanizado 0,5 mm (velocidade estimada, ajuste pelo CypCut).",
-    "Parâmetros: botão + Adicionar espessura em cada material, para cadastrar qualquer espessura, e × para tirar uma linha da tabela."
+    "Microjuntas: a peça mandada do Limpar para o orçamento leva as microjuntas. O DXF da chapa (encaixe) sai com o contorno aberto nesses pontos, igual ao DXF salvo no Limpar.",
+    "Foto para DXF: no Tamanho da peça o comprimento e a largura agora são livres, um não acompanha mais o outro. O desenho estica para ficar exatamente na medida digitada (por exemplo, a chapa 2000 × 1000)."
   ],
   "historico": [
+    {
+      "versao": "10.85",
+      "data": "2026-12-03",
+      "notas": [
+        "Parâmetros: espessuras novas na tabela de corte: inox 0,5, 0,8 e 12,7 mm; alumínio 0,5 e 0,8 mm; aço carbono e galvanizado 0,5 mm (velocidade estimada, ajuste pelo CypCut).",
+        "Parâmetros: botão + Adicionar espessura em cada material, para cadastrar qualquer espessura, e × para tirar uma linha da tabela."
+      ]
+    },
     {
       "versao": "10.84",
       "data": "2026-12-02",
@@ -126,9 +134,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5132265,
-  "sha256": "d21b290eb2ea303654acb53357b961b2cb80e53f9c3ab02ca3019b87bdba23cc",
-  "assinatura": "CAfNu00pkZzrOe94R7zA3nkuSp2i00m3djFFztrIv0SPYnrN796IIrmdrP2gVeAs3zTTajZPMj3VVnHoJeRijUOGCkY5M1fhh4cg9r5CwHFFvmuy01kHLrxHapJlvmd6MW+o4F5LmolY3r0XROaBBCcaRPpNfjBMccxGP6w4ldS75mLZMt74eXuAx0dBkef5mYYEgZwKJ2Rt/o4eNrLzl6ZX3cfrOIwGgbR4QMFv8VbMtik7iTytWBZdKDQLlugYGGbwkIWhUnbVpFOEIPljiDdgXK7ZHRYmwv9ziRrj7NGaqTvPuo5cPSy8UVFKLGKg2+0V4XfMqZPx3iDBJv+C5g==",
+  "tamanho": 5133805,
+  "sha256": "5550af0e2db15a8defe3df27c7ba382278e5b8006ddafa14827e7b602ff7febe",
+  "assinatura": "lWONuN188yyy2xEEUUrSvh+9Be//Fia4wc2mCZpxEgXH082HelF/icPQkRb8ip8kZECXS0j+JLStcqjGxLyGLExr/zzdksg7oL9TY0J+0Wsrx+ag5IHKx/vbBHfs37dbkzhIqxYLgLFaWaiwq7Gtu6Cfciahzrxn+MMIUXWMj4fztoKRN1EqulLs5JH9O+du1Dgc93pGzcTmGn1NYlRA66BfGAQxXQCBfo968O8YaOsn5IIVzfc9xq87g6bBkboga7SZKcZpyeLVebVDsXMoyOX+vbo264z2D14E1E1oDF6mtRGc0HE8n7yo2IldzrxS2uuMfsDon2Cy/fqihmQjNA==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -151,5 +159,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "tbHhktW1Qp6+4dQVnFZ+70x55WqFh44vO/Rf2fettynHtw6vJx++ZHmQeHoy7a77+KBQgGlom9RpxJ9xpmJJ0ETPL/59nGCvI0ZxWpHBggf8aR+AHwFN/tdXrJAnC73mwgdOvOk8RXWijHJ+88sh8VaCETCIBV79cDh1p/VHfaF6hK7bHMqH0cbb8UctjKZy/aRiLkk2zULyNLgHi7IlnMqBXAjNtJrRcF26AObvlsur3XNMH8B6rzB6J0pT8KEw8B/iP75kmbDVpcKyn9OrysxzSOWgGFoAv+TXbTLmQJE1Sb3drJc6EZqpB2SP/UOJox+ULP+bQQkuCoOeWxG28Q=="
+  "assinatura_extras": "d4tUESgv2c76xZy9zbPTyLY/vkWbtfaytX7vugoJS32V35AcdRHlnnM//rtS46poMfNdnMgpyPCMrVcO0pRHJ0B0spjsf6gKrgB+JWmNi3SL887NSigroBwmHay+0fvSZGSGe7lTsvatAx+h9H7SghUGlY0M5SUbF6fYQaj+dps5x4RBNFKdip/wUezrC9aIjfKMVgc8+Pw8mVyvm4EmlrFoNTIVo50g3HsypatUFOWFD2j9OdnpEAyJKkH/aWMgATZcGfm4uVpkN5RY5tYM+cw5xxs9s9ocAPRzP6fDaPQms5suqQHBcHqR0UJ102w5xz/2mwbJsNvx6Vtf5gKetA=="
 }
