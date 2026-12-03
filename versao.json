@@ -2,6 +2,7 @@
   "versao": "10.86",
   "data": "2026-12-03",
   "notas": [
+    "Chapas em 2D: o encaixe automático agora preenche os vãos. Depois de montar a chapa, as peças pequenas que ficaram de fora (numa fileira a mais ou num canto) procuram espaço livre entre as peças redondas, nos cantos e ao lado das tiras, pelo contorno de verdade e com a folga. Menos peça para arrastar à mão e mais retalho livre.",
     "Microjuntas: a peça mandada do Limpar para o orçamento leva as microjuntas. O DXF da chapa (encaixe) sai com o contorno aberto nesses pontos, igual ao DXF salvo no Limpar.",
     "Foto para DXF: no Tamanho da peça o comprimento e a largura agora são livres, um não acompanha mais o outro. O desenho estica para ficar exatamente na medida digitada (por exemplo, a chapa 2000 × 1000)."
   ],
@@ -134,9 +135,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5133805,
-  "sha256": "5550af0e2db15a8defe3df27c7ba382278e5b8006ddafa14827e7b602ff7febe",
-  "assinatura": "lWONuN188yyy2xEEUUrSvh+9Be//Fia4wc2mCZpxEgXH082HelF/icPQkRb8ip8kZECXS0j+JLStcqjGxLyGLExr/zzdksg7oL9TY0J+0Wsrx+ag5IHKx/vbBHfs37dbkzhIqxYLgLFaWaiwq7Gtu6Cfciahzrxn+MMIUXWMj4fztoKRN1EqulLs5JH9O+du1Dgc93pGzcTmGn1NYlRA66BfGAQxXQCBfo968O8YaOsn5IIVzfc9xq87g6bBkboga7SZKcZpyeLVebVDsXMoyOX+vbo264z2D14E1E1oDF6mtRGc0HE8n7yo2IldzrxS2uuMfsDon2Cy/fqihmQjNA==",
+  "tamanho": 5140769,
+  "sha256": "b4fe1e1686073afcd8e68ca950837cea3e59b82a4a069252e50dadd413695063",
+  "assinatura": "Z3BFS364qphoqqGTfsnpu3prY96CFOQhYY0ki0jU/p6FOghmXtjA0ODCPc8oCd4fEOFUGXW8OkIUWTtfbmFc2p9bqGuBEZ2DU8rMfPUDe7yB3oK/mowCOccQAn/nJ6jcEkNlX5cdncOgtul6Vx+0/OfS1aaH0U5rC9NduDxgxrqNMMsbLWt8pNoN/p1lpaVW/2PJ2v4uDekR6KcaNbBkzLVTdx3j/SSMBI6CIVYcP5KCyVEvYtoo+5JconzMJZ+mYQp6hZBRIgcUDNgPdmOaSyjMYNDwTg7YPSqxjiMYu2ZPlSIi+CBS+QYsCZqSFjyfxgsJj59IR5pHgLKC+DtLDQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
