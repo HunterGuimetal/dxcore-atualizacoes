@@ -1,11 +1,19 @@
 {
-  "versao": "10.84",
-  "data": "2026-12-02",
+  "versao": "10.85",
+  "data": "2026-12-03",
   "notas": [
-    "Chapas em 2D: botão Pedido de blank. Baixa um PDF com a medida que as peças usam em cada chapa (comprimento × largura, já com a margem do laser em volta), quantidade de cada tamanho, peso e o desenho de cada blank com as peças, para comprar a chapa cortada na medida.",
-    "A área usada agora conta a margem do laser dos dois lados."
+    "Parâmetros: espessuras novas na tabela de corte: inox 0,5, 0,8 e 12,7 mm; alumínio 0,5 e 0,8 mm; aço carbono e galvanizado 0,5 mm (velocidade estimada, ajuste pelo CypCut).",
+    "Parâmetros: botão + Adicionar espessura em cada material, para cadastrar qualquer espessura, e × para tirar uma linha da tabela."
   ],
   "historico": [
+    {
+      "versao": "10.84",
+      "data": "2026-12-02",
+      "notas": [
+        "Chapas em 2D: botão Pedido de blank. Baixa um PDF com a medida que as peças usam em cada chapa (comprimento × largura, já com a margem do laser em volta), quantidade de cada tamanho, peso e o desenho de cada blank com as peças, para comprar a chapa cortada na medida.",
+        "A área usada agora conta a margem do laser dos dois lados."
+      ]
+    },
     {
       "versao": "10.83",
       "data": "2026-12-02",
@@ -118,13 +126,13 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5128053,
-  "sha256": "0821968793c3bef2b48bfddf44031eec11279368bbdf13805c08ed80e1515978",
-  "assinatura": "kCfiYan2aBgZ48dqdLxntpQK3K2eWHOKkM9dDNbk1xwTMY0NIaASthkk99XsMfPhokW5VUQjRZQfXUYVbXMj/vOjbQoBeJEz1qRexdVoJbknvJpwQAeL+cmYzx5aDXQ0no1fEz0elbepEzFH96FxaAv+bW04LL/IVAyGbPIHnAxioFWiem7Oy11GhVzHNpMeEznZ//KtJJsBT6I72VrK2ZhTVXR7aowzO2jV0ehwyegfr2ZyXTIfY8vJOWS/WB3TmzK2f3NzeODhAvCsMiIsBsyz3M5uNW3yFQnuC5KQ5fej5F+kKX/HtJ/YUELS2KMHAyEqbGMXvkC8W9LNvhumAg==",
+  "tamanho": 5132265,
+  "sha256": "d21b290eb2ea303654acb53357b961b2cb80e53f9c3ab02ca3019b87bdba23cc",
+  "assinatura": "CAfNu00pkZzrOe94R7zA3nkuSp2i00m3djFFztrIv0SPYnrN796IIrmdrP2gVeAs3zTTajZPMj3VVnHoJeRijUOGCkY5M1fhh4cg9r5CwHFFvmuy01kHLrxHapJlvmd6MW+o4F5LmolY3r0XROaBBCcaRPpNfjBMccxGP6w4ldS75mLZMt74eXuAx0dBkef5mYYEgZwKJ2Rt/o4eNrLzl6ZX3cfrOIwGgbR4QMFv8VbMtik7iTytWBZdKDQLlugYGGbwkIWhUnbVpFOEIPljiDdgXK7ZHRYmwv9ziRrj7NGaqTvPuo5cPSy8UVFKLGKg2+0V4XfMqZPx3iDBJv+C5g==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
-      "sha256": "90d47c6d8f29bcce68d03dbb056adc7b4f6901b0459380b5be4df9e3b7d0b767"
+      "sha256": "391cd640b8308bc0ef89a79d509ccd05e8eec0b023fbd339454204eb0e01c93d"
     },
     {
       "arquivo": "abrir.vbs",
@@ -143,5 +151,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "jhGrmCVnzRD8TApG5D9M1UszuSW3EFrm8EPsTPIw7T+Iar+4y2L/B3ek+GwssF36ngwPN3pnA0gxV3GtiPnJrhO46c1DbswdwvHMQ4g3ja9db0W+NZ2dddZ1m1ODZS5ykqZB6o2VWrdEUdeuBkpzsWThXeHpUMjY2IdfAGo83MQE3qk3JIVK/grXa9B/mP76vKjl1/pkiG11wG7S9AqMvQg35q+6x2H0YPZuVOy7gy2BlbXh95ne+63BT3csf3TdbAOGNDvDH2Z+518wko/YObkAJWsAChK48wy7VJfjopfxqcXP90uSNNzVHemSPfyOMomcu+wLN48W89FkIxFRqw=="
+  "assinatura_extras": "tbHhktW1Qp6+4dQVnFZ+70x55WqFh44vO/Rf2fettynHtw6vJx++ZHmQeHoy7a77+KBQgGlom9RpxJ9xpmJJ0ETPL/59nGCvI0ZxWpHBggf8aR+AHwFN/tdXrJAnC73mwgdOvOk8RXWijHJ+88sh8VaCETCIBV79cDh1p/VHfaF6hK7bHMqH0cbb8UctjKZy/aRiLkk2zULyNLgHi7IlnMqBXAjNtJrRcF26AObvlsur3XNMH8B6rzB6J0pT8KEw8B/iP75kmbDVpcKyn9OrysxzSOWgGFoAv+TXbTLmQJE1Sb3drJc6EZqpB2SP/UOJox+ULP+bQQkuCoOeWxG28Q=="
 }

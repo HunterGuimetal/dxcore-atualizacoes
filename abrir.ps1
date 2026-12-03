@@ -5,7 +5,7 @@ $ErrorActionPreference = 'Stop'
 $dir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $html = Join-Path $dir 'DXCORE.html'
 $log = Join-Path $dir 'atualizacao.log'
-$PUB = '<RSAKeyValue><Modulus>k0tsld0x1hu5QGum+kDaiVKBW9lTapGPCDmliYDpOkv9LFTmDIoqv+XCYOoUZD9u7JoOzh/OMmgV9DKPR4Xz+1Pc+Z7B3+pwO7im4UBjpPjZstqr9t4Ggrq/OM06tIciFZbOJgZKAv7ZWSNStfkOBOQroqhsknn6Xp9XLcba03quK1xaoFG6Z3wcBqgQR6AnH0zWZBmObCbOBFjWz7QIhUhshrJ9Fpdou0iFPPWwZSZlmATgca2tcW1bCQpIC26/SDCAUJGKymK3QkJVpMTYD3vFEGmyLOAc9WJjg2eF1xR2TGyZLfq7XEWqS1W1STH1GGs/+ook5H52L5UasECi8w==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>'
+$PUB = '<RSAKeyValue><Modulus>3lFJNiUBBfZmkC2WJGLFSVOix2ti7MEpo7zhQZnWWJlIS2G69hyuAgaOP+jSj6JodFwC72HQ1OYn/1y/UL4BNt05k3KmigH8rhoY4ufDVk+8nXB/A/ZQtNE2T8ciMJmQ7juGEy9qcSRYw+jPtresXYI8/QwadDv7hU9WWvwP6EvGtn51wUSFg5xZr3fJQ/390J7J5XuL/QUQU3BwZXjC4VAB7ZtEO7jGmiIstZEO1jo3Zv7+EbKuu8oKfuHBHFqTxrfh2FYIrQkXXZxThgn2KFuzcDAzltmJw31JL5wXFDJdHrVlwD4XFVZpgN3S2SmmyoTsnFVrpyqzlpMuQTuw4w==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>'
 
 function Log([string]$m) {
   try {
