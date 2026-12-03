@@ -1,10 +1,17 @@
 {
-  "versao": "10.89",
+  "versao": "10.90",
   "data": "2026-12-03",
   "notas": [
-    "Tubos: o 🎬 Vídeo agora é o mesmo do Gerador de peças: Full HD a 60 fps, abertura com a marca, o laser cortando as pontas e os furos do tubo, as cotas aparecendo no 3D, a ficha (material, parede, perfil, corte a laser, comprimento) e o fechamento com o contato da empresa."
+    "Limpar: lê o padrão de nome \"CÓDIGO (QTD X CHAPA ESPESSURA MM)\" e preenche código, descrição, quantidade e espessura. Ex.: \"BT16 (1X CHAPA 15MM)\", \"SR3 ( 4X CHAPA 8MM)\", \"SHIMS 3 (48X ESPESSURA 0.5MM)\", \"Bandeira (2X CHAPA12MM)\", \"SI1 (4X CHAPA 12.7)\". Aceita x minúsculo, espaço sobrando, sem MM e parêntese faltando ou dobrado."
   ],
   "historico": [
+    {
+      "versao": "10.89",
+      "data": "2026-12-03",
+      "notas": [
+        "Tubos: o 🎬 Vídeo agora é o mesmo do Gerador de peças: Full HD a 60 fps, abertura com a marca, o laser cortando as pontas e os furos do tubo, as cotas aparecendo no 3D, a ficha (material, parede, perfil, corte a laser, comprimento) e o fechamento com o contato da empresa."
+      ]
+    },
     {
       "versao": "10.88",
       "data": "2026-12-03",
@@ -155,9 +162,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5215869,
-  "sha256": "b92e4513f544bec75431980b817bc2727eb2d9b6661ee3018c062c2d7536d706",
-  "assinatura": "e+A82gkUgBujGNXzNo0Xu4OGfg7CFev12/b9BnfaR656X0/p+T0FGaWTVMGzXoe4jmMz3VlDAMkjfhSYGpZdW2y6oBUvTA0LwfCdJx+EEGJbZnR7csTDr8dwPdq5mSZs8SUVKrVh9OrT4R+7dqB8h/8I9DWQEFnXxle/VLSPCTtfiwXC5yc2Tc2NROdXzwa63xmO2NjFG9rRWEKyOgcXTkamjbgXjOI5IQ7NV3I0FKP3t9QlVRVZwjBDufxBCPf9f2zZFNAcSfoDfGJOgj0LrgWtMGaUizc0EULlXP3gcquBHaBZFCgaaiYNAztMinMVpmoCG1Krba+vrBCX9DNRhQ==",
+  "tamanho": 5216797,
+  "sha256": "b5407addab2e8d51c12b092132a3374c6e5eaea63ac06e3501c93e25ab2d1b9a",
+  "assinatura": "oNL4MBiODuAOTmM2Hy0+oZTvR/kxbArsumq3r8xNlA0ht8ldKGh35YuBUOnbHZks9HtPmbjlx4b+xkWPMeN+kynhVfRTsrAzuwsD/4VMrJKuX0lXYwRyt/FcwbTk4FCQ6PawVQ9kuOZM2VBNtgcuJYrnMNInxbLSGTVDzY0vhqn/1oFrnJZbR373p2Ud5+bUHJP+OOmMD+BJ3TzYzmEoX7VSelBhle1Pi0GVM6xqKVoX7p/87oVUs+7i7bRodfAoQy/46QX5wIRFQ8Rbae1o3x+QrkJoSJJI4w/zsq02ZYf7WPVDYB/kVPwxhbXmZIcCD+CxY7Ipgc8kmocXSgB9xg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -180,5 +187,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "k258J3+gFsKFQAVTdVYBM3XbwfqF+jR+zU5gBm34gIWnvh3ZmtJnnzyRIavS/BpIppucfVN6A4HNXu4zwRQzmE4VufTz5g4UJ4oYQXhyRWmAclMsCWiiqi2x2sTHFaqHUZZ+uFX4mXKLveugZMU/qTosnwMI9rZ0KYeHnIY/i9LDZaUJRLKf6AUlLBRASQ1WPgImn1UShFNCZVtdd+oG3KM93zZRkNw89UrbFKjICx8Kp9GZyzuVqgiTPPR4c5pv8lLI0ua45v1uxpxoK9K7hIhU2o6Mo4JH9LvOCFwXgk4mTMDQ6+FLG9DWFbcZttuD9N7oQJgNM/HwrzQaKLszMA=="
+  "assinatura_extras": "ET0BAiI4ulpggDWr25XbRU2VMa6Oyy3n2q1JGUL6NUwHW53ONrEkQBCLn2wd5lBaAIhfQ9K+nOJbU6IdNgneQFaPuWtbjoHYQ00l1z4MVau0ky0vVVDRC2JIi43noNme7Kn/PLg6c822ekqr0j8cwvku1GgYjTMNYz6js/xbyVuYmxblw5dp5NYVkefJs25Ih/+xuZPRoyc+gdBF8ovPPZCZo/k5u8rwXZke2gjGzqy7sfmIlE50Wtwp1ulF25y2+jNdERwhiQYjpf2xtRIpnhFUNDNiPmvX3OP9UmcwAbofGawmEungoY71sDl8fw6zGmf7vkO8NxjzaX1Wu1OunA=="
 }
