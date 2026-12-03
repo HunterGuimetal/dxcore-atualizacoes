@@ -1,10 +1,17 @@
 {
-  "versao": "10.87",
+  "versao": "10.88",
   "data": "2026-12-03",
   "notas": [
-    "Chapas em 2D: o encaixe automático agora preenche os vãos. Depois de montar a chapa, as peças pequenas que ficaram de fora (numa fileira a mais ou num canto) procuram espaço livre entre as peças redondas, nos cantos e ao lado das tiras, pelo contorno de verdade e com a folga. Menos peça para arrastar à mão e mais retalho livre."
+    "Tubos: botões 📷 Foto e 🎬 Vídeo na vista 3D, igual no Projetista. A foto sai em alta (2400 × 1650) e o vídeo gira 360° em volta do tubo (MP4 Full HD), os dois com a faixa da empresa, o perfil, as medidas e o material. É só mandar para o cliente."
   ],
   "historico": [
+    {
+      "versao": "10.87",
+      "data": "2026-12-03",
+      "notas": [
+        "Chapas em 2D: o encaixe automático agora preenche os vãos. Depois de montar a chapa, as peças pequenas que ficaram de fora (numa fileira a mais ou num canto) procuram espaço livre entre as peças redondas, nos cantos e ao lado das tiras, pelo contorno de verdade e com a folga. Menos peça para arrastar à mão e mais retalho livre."
+      ]
+    },
     {
       "versao": "10.86",
       "data": "2026-12-03",
@@ -141,9 +148,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5140769,
-  "sha256": "09a3ddd4b2e0c8c019610bb87e3439e3b4331680e65b24777ff806722e7ad1da",
-  "assinatura": "jf7BjbN/ujxTpgUk5Jhltpqs9EPju23cChDhVSh70JBkjxwGjMUy9sXHQ/JoACoUzSt0qYgf0qXs89/QPvwaTry4Xjl3EaQiyGLIHEQS4IVJQJCNRt6Gog+lRFIfx6bAMUtgkzXYNtf/9GxRZzg/gYJIOWepiHb0MNn6qUdtUNWAbxH7UtzKK1XXi4ynMM41q9i7g22r4SwUMWNeyOYVhYATZItnGEx/3Q5StL52XX+Vrs1k1fnvF7osuh/Qsuql0A1WYFIxs93C3JleOCOiBmVWALkKOlAe2/giKlWeuAOg603y/bMr/0gwykSRqjvIR8NWmTcbsh+sHuWF1cDprg==",
+  "tamanho": 5146061,
+  "sha256": "e9b41031480987b61aa4d3e63281be2cae5e414e565147e228c7f2f4a1c7f4b1",
+  "assinatura": "oSP+osMcfVglgMKoz1KY7kLukIHRchW/yDOPmZWoZBILQUF1S9t8Rc58P8J/2Psfjka/2wey1v4vT2elEULmAYayMde17hHKqVX6+rQ0O69XkryL7lqEPZokdZr9Bzr4p5Est1P/DXDH0LHv/Ayw3nqZ04r5B6NuWpt6T7HovuMzJnDT5sIbLtv5zVvXqw6AwNCeb2RYjgSmF78t2bbye5gPNsX6ypMbd9oS7EKnbyGEC3apu3D36Mu9S4+vArb+lAhQHZknv1wPDxVnxmo7dkH4o8rZGrhdMMB05RrPG5t0wulr7OQEBkkK4nRVDe1QfcDfBuw7I4fAhaQIgsWzIQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -166,5 +173,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "vf2AEAHF1SLqrfer3aOUXflqz8yGR4RNxF5g7zbpB/pW4vkOAmzm/nya6S0W1N2QgaFBwSwE1jxatw9FXYMgSoxvl0/4x50901Jx5PcOFHsV1ueg2kr/nhq0O8MecLTfcNfvslkh/xi/XsQY5mHsdGVtkS8O+9VUjnn4ncnE4wyWA/d45c44leFbpPD+IXauUL62DMhAm12s+PtyoXxv3JvnUZOcez67nH4ytmI2UXEA0judUkaP8piR+lgBhoAtsLoqICuzAnmkKMjy9dYo5zvJVPJ2cidwkg43c9XME4AXXQYvgq4qOo5EuUyr7B0pSBfFQlapnIt+4VgbJk2sBA=="
+  "assinatura_extras": "jJ0n64JuwloClEGybDFxu9r4VVi6CwMXjKSegF1k/6nmktZubh2Ib08Xiqxc3mEZjDAZeDTaR3rpkZYUtviAxFAbyKe8jskG5xRoL+MmcsBEKE994CTJgZ8KF1iR/RCmMhwgtmPoQMHG86X26qz/r3ScmAmn1aHO+EwpVPFzp/CTtlAeI6I9tjNXt1g1jw2fbtAWS+8SMEcIMQq25nq1J3ZUrBLyF9X17Pm2psKspRl4kwUxPht0NGJkoyIxNNWkYyQ1ItRLmEh/zEkVqlcXkjB++/zTo9U/NMvBvX72/wc97lHZ9AvDTXXoWi+28D2ObrtxYrqKecX8BKU6BfTysQ=="
 }
