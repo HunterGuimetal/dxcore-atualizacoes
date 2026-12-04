@@ -1,11 +1,18 @@
 {
-  "versao": "10.92",
+  "versao": "10.93",
   "data": "2026-12-03",
   "notas": [
-    "Gerador/Editor de peças: novo Padrão em linha / grade (ferramenta Padrão › Em linha / grade). Colunas e linhas, medida por passo (centro a centro), vão entre bordas ou distância total, direção (direita/esquerda, cima/baixo), linhas desencontradas (colmeia) e botão Preencher até a borda da peça. Mostra a prévia na peça enquanto você digita e marca em vermelho as cópias que saem da peça.",
-    "Orçamento: o encaixe em segundo plano usa menos memória (evita a mensagem \"Out of Memory\") e voltou a funcionar com peça encaixada dentro de furo de outra."
+    "Gerador/Editor de peças: o Padrão em linha / grade agora não tem limite de cópias. Chapa com milhares de furos ficou rápida: 3 mil furos em menos de 2 s e 18 mil em cerca de 6 s (antes travava).",
+    "A prévia do padrão fica leve mesmo com muitas cópias, e a lista da peça agrupa sequências grandes de furos numa linha só (clique para abrir)."
   ],
   "historico": [
+    {
+      "versao": "10.92",
+      "notas": [
+        "Gerador/Editor de peças: novo Padrão em linha / grade (ferramenta Padrão › Em linha / grade). Colunas e linhas, medida por passo (centro a centro), vão entre bordas ou distância total, direção (direita/esquerda, cima/baixo), linhas desencontradas (colmeia) e botão Preencher até a borda da peça. Mostra a prévia na peça enquanto você digita e marca em vermelho as cópias que saem da peça.",
+        "Orçamento: o encaixe em segundo plano usa menos memória (evita a mensagem \"Out of Memory\") e voltou a funcionar com peça encaixada dentro de furo de outra."
+      ]
+    },
     {
       "versao": "10.91",
       "notas": [
@@ -175,9 +182,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5227821,
-  "sha256": "569cedef1aeb4fa6d7d4d72b6ca659431422cc49e609d8070941da4d1c87256d",
-  "assinatura": "A6yhbTJ2taV24EH0weBwmhHdKneO2BMdcMzvOzaO0ucxKRY7rIkM9XnpCIk0mJL13BPP3ZT/pLyTztjsfEueG2X9KxUs/LAluHCRcSzB1cyyJUExEMOdM4Q0mmAHBdsuLWgBx7uFDBROP6j6ykRTKiNp+XSWRRpe6GxpYn07AsTDj8X58BX/+4wLxCghPeChUIAruuQiL67b99kNPlsohFtsXG3BYFPw+hJXqJmrLKEx5+P1dHpp3GCV7YYHhM8Qcl32TBTjuawSjnbVqUuY/enKoUPgGVMqszRLXup53vn00YMYBC+pQD7AreVFHtUOPP9yz5R/AEjP0KCW15e5Pw==",
+  "tamanho": 5234357,
+  "sha256": "7cf8135227852f249208d06291583804f58642cb4b873749c1edf82e045591b0",
+  "assinatura": "X69Q6IZo4s54665Zgntzle1BaRAOUomwhzUXTaNqM6ld2tYD/gu1iPIHvK+QcNGR9ONWoDlvJA3uYvph1U9FDDxmewShhJTouwXgspSs7MIwMmWkiV5unUf6F1SKXtW5d9mEzaPO7rYqGy6ytKaOGAW4o4pN8kXdTPOJcTPrhDLUga0x0BGTnhJ+YV0MUlhbB5nKmSnYubFS9QWBYnXOPChuOS09/HVZ7qmiZrcLkoouzfjNqywPXJPgNKujfiTuH0fnVcKr1nmM97MpnguNXLJ7VKRFExry5Q1kzWSp1zBJXpG5m9LzKXpnwpWw9Ci2vFJsAh7JK2pc6FbeWVcx2w==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -200,5 +207,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "pQSB7ossBdvSEv24eqegXdGFaDRvNJcHCevu7h0DCDve3k30qQZjuE6p8onBHt8/yyZ/483zXSsDfKYc1OdfF2gX7i/+MAD6zpNxagcODompAwc2CUPg3QueRjawGTiBxQRXadJ0mkMx4QL1jIIT+ItjNddqZLqENNqq3LAaxD1BWb14g22mTdlwCaiWbRY087syYHzMdsCAqx9X4GlVVtpK+tA/fPKnBsby7pflDReguo2oU8xxNKK5cIm/5iD8N2Q2ojHrExUz9e02usuZwfirVrzvRDF0I75TnkfbCsmUKs1wqOrhZdVauxNCxgQhsXWLk4PnkKt8bYCYp125rw=="
+  "assinatura_extras": "Y8l0oQ+aI7BSk2fJx2KTaJpYFqbZSOxI0Wr8VayA4fQ9huo4tttas//QcLbg9rW4CNbeSAgf3bfteHRd0qMK+fIPz4EKOGTilwDEEgGliA5euZdAemjVLup6pgW+3DNIB9zTtQ6/9WVLOsXiWcCEMNp59/UY61+z9swQSFXRhB8hywFnrHUPap3o44oDvZb2eclLaOs1Wydb8XHNrz2EUN9AmJjHT5uo/HqVlSFQUCOMUwkR+P7rYOgTvQcf3+trt3ixmtCJecr8QDnXqPVsp4d2f1czmvovYbDWJ6uGTOh1cas0HVnbP44TZAGRxMQxuTlXImRKi4g6COQszzA75A=="
 }
