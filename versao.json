@@ -1,10 +1,17 @@
 {
-  "versao": "10.91",
+  "versao": "10.92",
   "data": "2026-12-03",
   "notas": [
-    "Corrigido: o DXCORE podia travar ou fechar sozinho ao calcular o aproveitamento com muitas peças pequenas. O encaixe nos vãos agora usa bem menos memória e tem limite de tempo, deixando o cálculo cerca de 2x mais rápido."
+    "Gerador/Editor de peças: novo Padrão em linha / grade (ferramenta Padrão › Em linha / grade). Colunas e linhas, medida por passo (centro a centro), vão entre bordas ou distância total, direção (direita/esquerda, cima/baixo), linhas desencontradas (colmeia) e botão Preencher até a borda da peça. Mostra a prévia na peça enquanto você digita e marca em vermelho as cópias que saem da peça.",
+    "Orçamento: o encaixe em segundo plano usa menos memória (evita a mensagem \"Out of Memory\") e voltou a funcionar com peça encaixada dentro de furo de outra."
   ],
   "historico": [
+    {
+      "versao": "10.91",
+      "notas": [
+        "Corrigido: o DXCORE podia travar ou fechar sozinho ao calcular o aproveitamento com muitas peças pequenas. O encaixe nos vãos agora usa bem menos memória e tem limite de tempo, deixando o cálculo cerca de 2x mais rápido."
+      ]
+    },
     {
       "versao": "10.90",
       "notas": [
@@ -168,9 +175,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5217269,
-  "sha256": "40e6dcb587ec99fb27fcef7042f39a13cd95e7e1f1c18ae21924fb1b087a55a4",
-  "assinatura": "2qwCzL7iHpb5oU7fFFzNM3FvHMci8bnKBnPFVD0S6rxfRYwo2Rk5B5G/ZwWOqiX1wCxE3ndCqaz8nd6cNHdSALDICMy1QBQMbJEBFdadYPQLe2qSYJHKM2Y8hfvI7FFrdvpWdmKJMJp1HUIS9FNx7CdKCkqlFIItMnA8E7wNj8Lb53NAXCKJt6Jhx6lap4csdVVehfjFDCYJ19zBLoResjw/znEclCd3S2eHjZTlpz9AGVxJkjlw6Srnlq5QvZTB87/Z0wVAwPIYiFiotm7rWF8QXVF0vJ3qW+dLWAyypREow99I4iQq6R7dREUVOBHayJUw/3UY57Vi0s9H+SHeuQ==",
+  "tamanho": 5227821,
+  "sha256": "569cedef1aeb4fa6d7d4d72b6ca659431422cc49e609d8070941da4d1c87256d",
+  "assinatura": "A6yhbTJ2taV24EH0weBwmhHdKneO2BMdcMzvOzaO0ucxKRY7rIkM9XnpCIk0mJL13BPP3ZT/pLyTztjsfEueG2X9KxUs/LAluHCRcSzB1cyyJUExEMOdM4Q0mmAHBdsuLWgBx7uFDBROP6j6ykRTKiNp+XSWRRpe6GxpYn07AsTDj8X58BX/+4wLxCghPeChUIAruuQiL67b99kNPlsohFtsXG3BYFPw+hJXqJmrLKEx5+P1dHpp3GCV7YYHhM8Qcl32TBTjuawSjnbVqUuY/enKoUPgGVMqszRLXup53vn00YMYBC+pQD7AreVFHtUOPP9yz5R/AEjP0KCW15e5Pw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -193,5 +200,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "cS/zqVStkwCquUPukW1hB+mvIIwJw4fNFWDaKfXkv3OUjedKe/DwtLjitQ1D3vP5xLCqJKrIaR30/cc6FrMQkoWMgF926eNru9AThl43Kq4+0OF6ms+fkfdO857xkU+/jV8WUq5J5xV2io2dsfvxrWWdIyXD2A7/uO/h/63wxuD2YiA9haNm2XM6UsmF+tO7pkvI744OOHd1ta5KVwYngycnBScsdTe1abbkQbQgPXQtUL+tUdwTwrtkyczLsMM6AcLDidM4ck6X3nAIxWYw4LC3qYlWWQb/+1I6kaVll1+SrR7afPjlD9YNUzxNaaBDSm20rc8Q+8ItCNZ/FthUDw=="
+  "assinatura_extras": "pQSB7ossBdvSEv24eqegXdGFaDRvNJcHCevu7h0DCDve3k30qQZjuE6p8onBHt8/yyZ/483zXSsDfKYc1OdfF2gX7i/+MAD6zpNxagcODompAwc2CUPg3QueRjawGTiBxQRXadJ0mkMx4QL1jIIT+ItjNddqZLqENNqq3LAaxD1BWb14g22mTdlwCaiWbRY087syYHzMdsCAqx9X4GlVVtpK+tA/fPKnBsby7pflDReguo2oU8xxNKK5cIm/5iD8N2Q2ojHrExUz9e02usuZwfirVrzvRDF0I75TnkfbCsmUKs1wqOrhZdVauxNCxgQhsXWLk4PnkKt8bYCYp125rw=="
 }
