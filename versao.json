@@ -1,11 +1,18 @@
 {
-  "versao": "10.93",
+  "versao": "10.94",
   "data": "2026-12-03",
   "notas": [
-    "Gerador/Editor de peças: o Padrão em linha / grade agora não tem limite de cópias. Chapa com milhares de furos ficou rápida: 3 mil furos em menos de 2 s e 18 mil em cerca de 6 s (antes travava).",
-    "A prévia do padrão fica leve mesmo com muitas cópias, e a lista da peça agrupa sequências grandes de furos numa linha só (clique para abrir)."
+    "Gerador/Editor de peças: a vista Dobrada não trava mais com chapa de dezenas de milhares de furos. Com 40 mil furos e dobra ela abre em cerca de 15 s (antes travava e fechava o programa).",
+    "Com muitos furos, a peça dobrada é calculada uma vez só e usa bem menos memória; o arredondado de enfeite nas quinas é desligado nesses casos. O DXF e o corte continuam exatos."
   ],
   "historico": [
+    {
+      "versao": "10.93",
+      "notas": [
+        "Gerador/Editor de peças: o Padrão em linha / grade agora não tem limite de cópias. Chapa com milhares de furos ficou rápida: 3 mil furos em menos de 2 s e 18 mil em cerca de 6 s (antes travava).",
+        "A prévia do padrão fica leve mesmo com muitas cópias, e a lista da peça agrupa sequências grandes de furos numa linha só (clique para abrir)."
+      ]
+    },
     {
       "versao": "10.92",
       "notas": [
@@ -182,9 +189,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5234357,
-  "sha256": "7cf8135227852f249208d06291583804f58642cb4b873749c1edf82e045591b0",
-  "assinatura": "X69Q6IZo4s54665Zgntzle1BaRAOUomwhzUXTaNqM6ld2tYD/gu1iPIHvK+QcNGR9ONWoDlvJA3uYvph1U9FDDxmewShhJTouwXgspSs7MIwMmWkiV5unUf6F1SKXtW5d9mEzaPO7rYqGy6ytKaOGAW4o4pN8kXdTPOJcTPrhDLUga0x0BGTnhJ+YV0MUlhbB5nKmSnYubFS9QWBYnXOPChuOS09/HVZ7qmiZrcLkoouzfjNqywPXJPgNKujfiTuH0fnVcKr1nmM97MpnguNXLJ7VKRFExry5Q1kzWSp1zBJXpG5m9LzKXpnwpWw9Ci2vFJsAh7JK2pc6FbeWVcx2w==",
+  "tamanho": 5235685,
+  "sha256": "83b933707159b20e6b710606684c2ebbf4f5974e322f51dde7275901af3d51fc",
+  "assinatura": "0bl3IKRxPg1jSyzzgi7HXguq5sCLkbsb8FIpFomTVIOb70jYMzPESgydcnjEHpzdf0yBvfCY+IV8JTGPeuk7B6CyghTI1VZb3LOaZiuwWsTQgk4xgpqKZfY8eCLrRMKvboRJpOUAGFjyKizzY3efY41gcWU7nW5RKLtXQ9UUVDGs44mSI6LFB05XoZdG7AYYsZGL9RrGxFdjlHjTj6DLtQ7WCEiJldvgOYyBsIyW07N1dU/JKSIdCwkkJl26h6/Dy2O959kfSlziGgk8zNLE75Bxr2EUKTWsUy6uDu/ABSjO2J2lxaeD4LG1gSzRUJvIfWI77tx7NeZdMgYOnBedag==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -207,5 +214,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "Y8l0oQ+aI7BSk2fJx2KTaJpYFqbZSOxI0Wr8VayA4fQ9huo4tttas//QcLbg9rW4CNbeSAgf3bfteHRd0qMK+fIPz4EKOGTilwDEEgGliA5euZdAemjVLup6pgW+3DNIB9zTtQ6/9WVLOsXiWcCEMNp59/UY61+z9swQSFXRhB8hywFnrHUPap3o44oDvZb2eclLaOs1Wydb8XHNrz2EUN9AmJjHT5uo/HqVlSFQUCOMUwkR+P7rYOgTvQcf3+trt3ixmtCJecr8QDnXqPVsp4d2f1czmvovYbDWJ6uGTOh1cas0HVnbP44TZAGRxMQxuTlXImRKi4g6COQszzA75A=="
+  "assinatura_extras": "OIu4P7A7DsqXsL8rrN8Gm7+Zu9hJSw3M+53WNZXK2RMYbnALY2IXmALDcKhS83V6GaSlaqj5HNSlJD7Z9lA0Lo1R96mF4xkbo2w7atxIa9DanDdvKsEMO6DNubseq21cMcyf2CsGy6+MjoLP1WGC9y9RF1qwqCjESTdoYl3cXpwpsSeQiv6BmQk17OWgOsnresqkWAh5uiMKZtzPknBEFCNrvIfWyODyPgSEpaSQjOtVSFZ7D47uLuWAXi4MxS7iOto253lrn1Rpd23nNRXhmMxMoKXrgHQMZ2SlswFwQ5JvCoV09Kgwijd/as+heYf3Mt/XDyMc77v8fLf0hPZA5w=="
 }
