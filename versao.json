@@ -1,10 +1,18 @@
 {
-  "versao": "10.96",
+  "versao": "10.97",
   "data": "2026-12-08",
   "notas": [
-    "Limpar DXF: quando o desenho tem marcação de furo (cruz de centro) sem furo, o aviso agora tem o botão \"Transformar em furos\". Você diz o diâmetro de cada tamanho de cruz (ou deixa vazio para não furar) e os furos entram no corte."
+    "Orçamento de tubo redondo: as peças com ponta recortada (boca de lobo, meia-cana, ponta inclinada) agora se encaixam pelas pontas na barra, giradas ou viradas para o recorte de uma entrar no da outra, como no Tubest. Na peça de teste Ø44,45 com 280 peças: de 7 para 5 barras.",
+    "Revisão para fabricação: furo com a medida de broca de rosca (M4 = 3,3, M6 = 5, M8 = 6,8, M12 = 10,2…) não pede mais para aumentar o furo: avisa que é furo de rosca e sugere furar e roscar depois."
   ],
   "historico": [
+    {
+      "versao": "10.96",
+      "data": "2026-12-08",
+      "notas": [
+        "Limpar DXF: quando o desenho tem marcação de furo (cruz de centro) sem furo, o aviso agora tem o botão \"Transformar em furos\". Você diz o diâmetro de cada tamanho de cruz (ou deixa vazio para não furar) e os furos entram no corte."
+      ]
+    },
     {
       "versao": "10.95",
       "data": "2026-12-08",
@@ -204,9 +212,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5250341,
-  "sha256": "1afb2fee507becd1ad5254463eab44e10f9409f50ac39da485e5d4bc446d6ed3",
-  "assinatura": "1G4DKvdCFc6MzV0vHGDIXIBV62DAC7Hh07WGLcCSRX6OscBunRxjFpIaR/ORlSoOcSpKbp3KwTNlIA97D3SFAsypJj/nsgMzC9NCC04st25vxLY7g3+R+I90N7c1B2cIWAnN6m1Psj7SsiKTD5ao8d2LMK9TdPmTaUIi/z7Gj3LfK/UJa8SsIOIazN1ckEcU9bGw15DH0pjQdj2h1awXdoEPWHvAvRQnuueyVRo1Los8+LvH/8ynZPJ0RQOYN6X7VwWwZnVdpxccQDQRVpt8CfAxx6NdO89K5SSRyaxHKAyHbSUqr3WSmV7cHtC9NJCbjFIV3/MIMaUp2sUAR6spVw==",
+  "tamanho": 5257361,
+  "sha256": "1d38e7be8442d23fa4d017ceef979e84f43d622d9ad427b795f2fabffec866f5",
+  "assinatura": "vk9eG9+SyVVfFQc/fWTFHHKf7+u/2sB1LvfCHN/K9BFPy0XSjOqiqpiXchW0TXA1oe3bk8eJoTjl6AnUjT+9F1ciWFl6yyBc4II8IaxVpQ4aFuraodKVBimwDcrRp8aZyae1RCxzdYERGYUvpGMiB7JSd0EK/3J5ozXUS1sr5AOY2/a+iimHPK4gjHqaVIMgeQhU+wYedQoAIh8XPgzLncx9hdlcE0bGFG4taPIl6QJCA/tFO4WIBADgqS/o+5yTXgsygK/EGpPTsScUlhfj1vl08YNT0AN+Ui3U8HC0cDoHQj4lS+dYsV1FaDWuZVVG8LmAIsNa5gq1izmjsRD4mw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -229,5 +237,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "TIDx5XbaNYY+bC5G16nWmwPgOoTdxoi2xcsHAlQnixy7wMHYMTQ6lpSFq5c7nXaZr0m+eG1qSAdwiOfJGAHz3NE/ajDIrcVAwEsi02CciPCeyu4FFhhlpTBRiX6NBKAo0Mkldd+f0aA+gH0w/PoKI1YATIn9KosLQ5OSoU52wdPk2AnHzamzp8zT4+qoRq/O1dQFwOabguvgQCmtIr4ndcVMc3QVcBYjB3WQcNlfRz6gfq2fEtaHx8pOxVVKW1iVACv6V58EB8hAwsVVXF5EXxpMCpRkWAO4Fxjh60FYdNET/hC7wUhwpY8C55EM6Ba3TgiOTS8j4kzASPFpb8j1zA=="
+  "assinatura_extras": "GwscYDu2mHlzbCY0afnyeKGvC3wDra+TpeUoOAIkFiuiCzu68y8LbzsjA/wDrAsAgjc3Gl1F43HYYsKjcbEMviWbF+KTHPq+HYTET0umAo4vJlqFJE4tZ11LJCCE1ZMiSoWcWthDbF+LnQ4tubaWg4r/2Z5jY5CEEG7CaiGqE4UKg3AvNCl0wVqQ20LE5WuNvUmfTRPWvoYWnU90FdKZbEsXr1e3wPxqopdXZlVzxYx13ouyaBcwE1T4c+oQmw5VgOBupDfEaalgBaAkq84+1+wh5n7vEjN5VvsRr/yAXO6YkM3b/2qLjStGkJyADtjMGQYFJATEOvRsqcnEcLn7/A=="
 }
