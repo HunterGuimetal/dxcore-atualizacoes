@@ -1,12 +1,19 @@
 {
-  "versao": "10.95",
+  "versao": "10.96",
   "data": "2026-12-08",
   "notas": [
-    "Limpar DXF: DWG antigo (AutoCAD R12) agora abre direto e sem internet. Antes a maioria desses arquivos não abria.",
-    "Marcação de furo (cruz de centro sem furo, comum em desenho do SolidWorks) não vira mais corte: antes o laser cortava uma cruzinha em cada marcação e o orçamento contava as perfurações. O DXCORE avisa quantas cruzes achou e de que tamanho, para você desenhar os furos.",
-    "DXF gravado em metros (ou cm, pés) com medidas de mm: o DXCORE percebe que a peça ficaria com dezenas de metros, lê em mm e avisa."
+    "Limpar DXF: quando o desenho tem marcação de furo (cruz de centro) sem furo, o aviso agora tem o botão \"Transformar em furos\". Você diz o diâmetro de cada tamanho de cruz (ou deixa vazio para não furar) e os furos entram no corte."
   ],
   "historico": [
+    {
+      "versao": "10.95",
+      "data": "2026-12-08",
+      "notas": [
+        "Limpar DXF: DWG antigo (AutoCAD R12) agora abre direto e sem internet. Antes a maioria desses arquivos não abria.",
+        "Marcação de furo (cruz de centro sem furo, comum em desenho do SolidWorks) não vira mais corte: antes o laser cortava uma cruzinha em cada marcação e o orçamento contava as perfurações. O DXCORE avisa quantas cruzes achou e de que tamanho, para você desenhar os furos.",
+        "DXF gravado em metros (ou cm, pés) com medidas de mm: o DXCORE percebe que a peça ficaria com dezenas de metros, lê em mm e avisa."
+      ]
+    },
     {
       "versao": "10.94",
       "notas": [
@@ -197,9 +204,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5247305,
-  "sha256": "b3df5a5bf5886e65d9f00d1e0b3796510248a3c9f4051c39289d2931de1d1180",
-  "assinatura": "a4P3//9qPupy+93/ovbbVXO4LUb0iRLOa6VnEAiGT4HhG6Qs6TwhLZlFWY7ye7S5SJFMwarjOohBtvhWl18NkKGVVoAtQ+ZVZsVgEFPiCy0oUSXkKQkD0cfk+ibC2w5pafYGJVIm8YgUsqsvImp6pPUNBShxE3MQlAtiMZu8yHnDPJGCha/Wehrhdj+eYIDe04VMtxXVknic6LBxy/jY1xdiMDCxDehjbvbcFd7XNil9kC0uT0pMQfi7H8R6LR2WKF/ZDU5qhFRKNnNpLjOKLbxjQHRQtxqYq4j6xuy21q6aVWA4qfVduKH901lfwp/mU2hHMoIRtY1grEY0AogQ/w==",
+  "tamanho": 5250341,
+  "sha256": "1afb2fee507becd1ad5254463eab44e10f9409f50ac39da485e5d4bc446d6ed3",
+  "assinatura": "1G4DKvdCFc6MzV0vHGDIXIBV62DAC7Hh07WGLcCSRX6OscBunRxjFpIaR/ORlSoOcSpKbp3KwTNlIA97D3SFAsypJj/nsgMzC9NCC04st25vxLY7g3+R+I90N7c1B2cIWAnN6m1Psj7SsiKTD5ao8d2LMK9TdPmTaUIi/z7Gj3LfK/UJa8SsIOIazN1ckEcU9bGw15DH0pjQdj2h1awXdoEPWHvAvRQnuueyVRo1Los8+LvH/8ynZPJ0RQOYN6X7VwWwZnVdpxccQDQRVpt8CfAxx6NdO89K5SSRyaxHKAyHbSUqr3WSmV7cHtC9NJCbjFIV3/MIMaUp2sUAR6spVw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -222,5 +229,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "zDmD5fQ+Fin9+m7zfdVnj95q0gaClEh2rd7kHga5QlZrkQuhk9Dx/Ad1onuexJAOMCWfX4z0UrQnEzIUj8RinQiQs5I5gnvrkoOj4b0zb568rinkFXs/1De6uNnnB5QuR8Jpxy+FNF9bU1hEnClie7OL+FM/TXxwN3vEwbJ4+q6e97xjxeMHQKPzvZtSztEPyfW38+wqQAdbDI7SsHMIPUHosm0NK7J04FKMGyT6fRNHcLwkM2GjbraGnK2/+LCRjui6ihFpI48hVQOxKR+l7HSVFbcVRALD4GC86XbA2Rvy/Jc8qKx9S52L8f6tXcjvMtUjOqtfu0zQGxmIGx044A=="
+  "assinatura_extras": "TIDx5XbaNYY+bC5G16nWmwPgOoTdxoi2xcsHAlQnixy7wMHYMTQ6lpSFq5c7nXaZr0m+eG1qSAdwiOfJGAHz3NE/ajDIrcVAwEsi02CciPCeyu4FFhhlpTBRiX6NBKAo0Mkldd+f0aA+gH0w/PoKI1YATIn9KosLQ5OSoU52wdPk2AnHzamzp8zT4+qoRq/O1dQFwOabguvgQCmtIr4ndcVMc3QVcBYjB3WQcNlfRz6gfq2fEtaHx8pOxVVKW1iVACv6V58EB8hAwsVVXF5EXxpMCpRkWAO4Fxjh60FYdNET/hC7wUhwpY8C55EM6Ba3TgiOTS8j4kzASPFpb8j1zA=="
 }
