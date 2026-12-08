@@ -1,11 +1,19 @@
 {
-  "versao": "10.94",
-  "data": "2026-12-03",
+  "versao": "10.95",
+  "data": "2026-12-08",
   "notas": [
-    "Gerador/Editor de peças: a vista Dobrada não trava mais com chapa de dezenas de milhares de furos. Com 40 mil furos e dobra ela abre em cerca de 15 s (antes travava e fechava o programa).",
-    "Com muitos furos, a peça dobrada é calculada uma vez só e usa bem menos memória; o arredondado de enfeite nas quinas é desligado nesses casos. O DXF e o corte continuam exatos."
+    "Limpar DXF: DWG antigo (AutoCAD R12) agora abre direto e sem internet. Antes a maioria desses arquivos não abria.",
+    "Marcação de furo (cruz de centro sem furo, comum em desenho do SolidWorks) não vira mais corte: antes o laser cortava uma cruzinha em cada marcação e o orçamento contava as perfurações. O DXCORE avisa quantas cruzes achou e de que tamanho, para você desenhar os furos.",
+    "DXF gravado em metros (ou cm, pés) com medidas de mm: o DXCORE percebe que a peça ficaria com dezenas de metros, lê em mm e avisa."
   ],
   "historico": [
+    {
+      "versao": "10.94",
+      "notas": [
+        "Gerador/Editor de peças: a vista Dobrada não trava mais com chapa de dezenas de milhares de furos. Com 40 mil furos e dobra ela abre em cerca de 15 s (antes travava e fechava o programa).",
+        "Com muitos furos, a peça dobrada é calculada uma vez só e usa bem menos memória; o arredondado de enfeite nas quinas é desligado nesses casos. O DXF e o corte continuam exatos."
+      ]
+    },
     {
       "versao": "10.93",
       "notas": [
@@ -189,9 +197,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5235685,
-  "sha256": "83b933707159b20e6b710606684c2ebbf4f5974e322f51dde7275901af3d51fc",
-  "assinatura": "0bl3IKRxPg1jSyzzgi7HXguq5sCLkbsb8FIpFomTVIOb70jYMzPESgydcnjEHpzdf0yBvfCY+IV8JTGPeuk7B6CyghTI1VZb3LOaZiuwWsTQgk4xgpqKZfY8eCLrRMKvboRJpOUAGFjyKizzY3efY41gcWU7nW5RKLtXQ9UUVDGs44mSI6LFB05XoZdG7AYYsZGL9RrGxFdjlHjTj6DLtQ7WCEiJldvgOYyBsIyW07N1dU/JKSIdCwkkJl26h6/Dy2O959kfSlziGgk8zNLE75Bxr2EUKTWsUy6uDu/ABSjO2J2lxaeD4LG1gSzRUJvIfWI77tx7NeZdMgYOnBedag==",
+  "tamanho": 5247305,
+  "sha256": "b3df5a5bf5886e65d9f00d1e0b3796510248a3c9f4051c39289d2931de1d1180",
+  "assinatura": "a4P3//9qPupy+93/ovbbVXO4LUb0iRLOa6VnEAiGT4HhG6Qs6TwhLZlFWY7ye7S5SJFMwarjOohBtvhWl18NkKGVVoAtQ+ZVZsVgEFPiCy0oUSXkKQkD0cfk+ibC2w5pafYGJVIm8YgUsqsvImp6pPUNBShxE3MQlAtiMZu8yHnDPJGCha/Wehrhdj+eYIDe04VMtxXVknic6LBxy/jY1xdiMDCxDehjbvbcFd7XNil9kC0uT0pMQfi7H8R6LR2WKF/ZDU5qhFRKNnNpLjOKLbxjQHRQtxqYq4j6xuy21q6aVWA4qfVduKH901lfwp/mU2hHMoIRtY1grEY0AogQ/w==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -214,5 +222,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "OIu4P7A7DsqXsL8rrN8Gm7+Zu9hJSw3M+53WNZXK2RMYbnALY2IXmALDcKhS83V6GaSlaqj5HNSlJD7Z9lA0Lo1R96mF4xkbo2w7atxIa9DanDdvKsEMO6DNubseq21cMcyf2CsGy6+MjoLP1WGC9y9RF1qwqCjESTdoYl3cXpwpsSeQiv6BmQk17OWgOsnresqkWAh5uiMKZtzPknBEFCNrvIfWyODyPgSEpaSQjOtVSFZ7D47uLuWAXi4MxS7iOto253lrn1Rpd23nNRXhmMxMoKXrgHQMZ2SlswFwQ5JvCoV09Kgwijd/as+heYf3Mt/XDyMc77v8fLf0hPZA5w=="
+  "assinatura_extras": "zDmD5fQ+Fin9+m7zfdVnj95q0gaClEh2rd7kHga5QlZrkQuhk9Dx/Ad1onuexJAOMCWfX4z0UrQnEzIUj8RinQiQs5I5gnvrkoOj4b0zb568rinkFXs/1De6uNnnB5QuR8Jpxy+FNF9bU1hEnClie7OL+FM/TXxwN3vEwbJ4+q6e97xjxeMHQKPzvZtSztEPyfW38+wqQAdbDI7SsHMIPUHosm0NK7J04FKMGyT6fRNHcLwkM2GjbraGnK2/+LCRjui6ihFpI48hVQOxKR+l7HSVFbcVRALD4GC86XbA2Rvy/Jc8qKx9S52L8f6tXcjvMtUjOqtfu0zQGxmIGx044A=="
 }
