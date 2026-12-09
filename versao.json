@@ -1,12 +1,20 @@
 {
-  "versao": "10.99",
+  "versao": "11.00",
   "data": "2026-12-09",
   "notas": [
-    "Limpar DXF: arquivo com milhares de furos desenhados como spline (chapa perfurada, peças de arte) não trava mais: cada spline que é um círculo vira círculo e as curvas ficam com menos pontos.",
-    "Desenho com várias peças: as peças separadas usam a leitura do arquivo em vez de ler tudo de novo para cada uma. No arquivo de teste (62 itens, 83 peças) caiu de quase 2 minutos (e travar) para 13 segundos. Agora separa até 150 peças (antes, 60).",
-    "Chapa de corte com muitas peças soltas, sem cota nem moldura, não tem mais peça de curva confundida com vista isométrica e tirada do corte."
+    "Limpar DXF: a mesma peça repetida no arquivo agora é contada também quando está girada em qualquer ângulo ou espelhada (antes só contava as que estavam na mesma posição). Fica uma no desenho, com a quantidade preenchida.",
+    "O resultado avisa: \"A mesma peça aparece N vezes no arquivo\". Se a quantidade do PDF ou do carimbo for outra, avisa para conferir qual vale."
   ],
   "historico": [
+    {
+      "versao": "10.99",
+      "data": "2026-12-09",
+      "notas": [
+        "Limpar DXF: arquivo com milhares de furos desenhados como spline (chapa perfurada, peças de arte) não trava mais: cada spline que é um círculo vira círculo e as curvas ficam com menos pontos.",
+        "Desenho com várias peças: as peças separadas usam a leitura do arquivo em vez de ler tudo de novo para cada uma. No arquivo de teste (62 itens, 83 peças) caiu de quase 2 minutos (e travar) para 13 segundos. Agora separa até 150 peças (antes, 60).",
+        "Chapa de corte com muitas peças soltas, sem cota nem moldura, não tem mais peça de curva confundida com vista isométrica e tirada do corte."
+      ]
+    },
     {
       "versao": "10.98",
       "data": "2026-12-09",
@@ -228,9 +236,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5262677,
-  "sha256": "e30dc82735a4ab7932c1e7181025aa1c54ce715059b8e1855920adb8c6e5befd",
-  "assinatura": "RMEbt/KG9lI3BNQ6md4dHJl32PhuhT+OZA8LNIgzmvVoKu3l1XWebbOyNxIYIkQekTo2VB8J4dy+u6c12jLuCgSDB1fyf2uOEB3oypCvCtaJyjbLcX+tj/Qk4JdYO7JtDr91z1fHGuBb9whfRsxTrOpNEVmd28E5WOCRT+r5KQy+dpDjIoF19WGSI7AQlCBKFLmoMHtfIRR6SH9IS5QZDVyWgRonuwsxOdirvqCs8r5+ioInP0j6RXT0ABnTt+i40QfXEGtKc7kNkqBCbiDOfsrypVCYvhdoC/pFYwI8wfUx2TyidUoTI3URsHkzjKPzjHyNbhnroSiXSTDz7hHhiQ==",
+  "tamanho": 5266385,
+  "sha256": "2b3967ac45d376651dec23f6a220b4ec7e8bbf0747ca822b1d54444b69018db1",
+  "assinatura": "FnCoW7cVzGNtk6PJxYDosFCSLmM1Ex/1IpxghqnsXnSWUgqVatIh0RStFl7Q+N1mmKi+wOeJOh+VRGg6Q4Q7XqWeVz8DaMCuLOVMQvpabMeQZYc1nUttyZQzqwGaJMrbuZHGowe6g5KL7elaDeWTHDSzxJEvghpdq7wL8EkgF8HgJvMPpNguBqtmCKPsNjPs39pyfqW/x/8wtfM8MuQ4b5qzy39u7eIa1/tXtPlivdV80hsEh5SmYSfVbJEiUPbTROW5MAgwDdL8OTZD69+4qvFpUksMQK4ICtoeGq7xhW4ENB3L7LEmnJo2EZIabPJJP1+LwQd1PAorD5QvPxSUiQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -253,5 +261,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "V+4zp+4+RPv/ZwXCVQrrkGhRO53NPEMrQZAbkLVs/qGVloLbonqf9PqID0qx81a+S7OSU95fOiHZL/CcID+W8jsUzpZxeXeOsmsfFVqVGW7/MwuD8gYJO4iDW13iRNaqFgEJ2OgNQV2bsZrS7VXDPhe0DAivTc6vuKvZELPclsJ+T/Ej7Oca6/MFgn+Va2hMBfxaCmbIsuezwgw2k4z6EqlNHtwVTwLyphQDlxmuzTM29ykYeRmsu0detwyzIjoZUXbiKj9mnj/+o46QngwkLLQrlGNBHzsqOwq00ECIkhZHY6EdZm3OaDzSruTaApFpvpus5A8Gg9kJMFLgXNeFRw=="
+  "assinatura_extras": "1n/3Rn9q/T7zPVENg6Rm/E+P5W/Uy48Vuv5aGXI0JEBMf5Sm6hY8W6kjZb8p1ShhHke489RN8KD4k6p4v1jYNk8smeT5RjoDynH+xcQso6KtXdfWdKc3bAJx1hXB54Ulcn54u88rC2agZCFR5/8UngbG62oBWyy86ueR9CxxsVFxvH5e3RyydvEF9Ee66Y8BT6Gpi46+p4UQqFlwW06yCSZeXX8mJUnWxWXYEyUbe9KAavm2pLdEqla8CWY97bwtEFxK/uwzP6QfCALMKufAaE4gO7k0zVbOtwI+8tYUxUCbeFDMUMF0+Yh5FsW7K8cw+dAgAtqthqL5rAJgIA188w=="
 }
