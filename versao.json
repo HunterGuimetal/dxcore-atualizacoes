@@ -1,11 +1,18 @@
 {
-  "versao": "10.97",
-  "data": "2026-12-08",
+  "versao": "10.98",
+  "data": "2026-12-09",
   "notas": [
-    "Orçamento de tubo redondo: as peças com ponta recortada (boca de lobo, meia-cana, ponta inclinada) agora se encaixam pelas pontas na barra, giradas ou viradas para o recorte de uma entrar no da outra, como no Tubest. Na peça de teste Ø44,45 com 280 peças: de 7 para 5 barras.",
-    "Revisão para fabricação: furo com a medida de broca de rosca (M4 = 3,3, M6 = 5, M8 = 6,8, M12 = 10,2…) não pede mais para aumentar o furo: avisa que é furo de rosca e sugere furar e roscar depois."
+    "STEP: perfil U enrijecido (e cartola) não é mais lido como tubo retangular fechado. Fica de fora da leitura de tubo, com o aviso para orçar em + Perfil U."
   ],
   "historico": [
+    {
+      "versao": "10.97",
+      "data": "2026-12-08",
+      "notas": [
+        "Orçamento de tubo redondo: as peças com ponta recortada (boca de lobo, meia-cana, ponta inclinada) agora se encaixam pelas pontas na barra, giradas ou viradas para o recorte de uma entrar no da outra, como no Tubest. Na peça de teste Ø44,45 com 280 peças: de 7 para 5 barras.",
+        "Revisão para fabricação: furo com a medida de broca de rosca (M4 = 3,3, M6 = 5, M8 = 6,8, M12 = 10,2…) não pede mais para aumentar o furo: avisa que é furo de rosca e sugere furar e roscar depois."
+      ]
+    },
     {
       "versao": "10.96",
       "data": "2026-12-08",
@@ -212,9 +219,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5257361,
-  "sha256": "1d38e7be8442d23fa4d017ceef979e84f43d622d9ad427b795f2fabffec866f5",
-  "assinatura": "vk9eG9+SyVVfFQc/fWTFHHKf7+u/2sB1LvfCHN/K9BFPy0XSjOqiqpiXchW0TXA1oe3bk8eJoTjl6AnUjT+9F1ciWFl6yyBc4II8IaxVpQ4aFuraodKVBimwDcrRp8aZyae1RCxzdYERGYUvpGMiB7JSd0EK/3J5ozXUS1sr5AOY2/a+iimHPK4gjHqaVIMgeQhU+wYedQoAIh8XPgzLncx9hdlcE0bGFG4taPIl6QJCA/tFO4WIBADgqS/o+5yTXgsygK/EGpPTsScUlhfj1vl08YNT0AN+Ui3U8HC0cDoHQj4lS+dYsV1FaDWuZVVG8LmAIsNa5gq1izmjsRD4mw==",
+  "tamanho": 5259073,
+  "sha256": "c7427a1e9aedcea1687f7d6ebf165d77ec65251b271299540e0bb6d208e702b9",
+  "assinatura": "qTxY9rxMvHOxfxOWQF6ni8wWBn0s0n7WkomYxgSPmTtMRrMOHphl4KZsLQKSCDQuS9qLQ2JwGv3cACJOEL+Eg2KadRIs7JedXSn6jBoJjOxvzCzgeF6NnNPGFWKgwOmpZC8ssfNOGDD3o9IalBja/ykTJmUc9xrA/GzwCXZ+MFCy2yMIFa7tNS+ls8k3mDuby2Yi1P9YMsjv0NhmxoJnRYxn7oZYOCnHXuokqf4f5lGHtr4DITHQsTjD7rwdLSydSQzo9wJV6JVtiABYc5grpFiwR/XTOaT4kOdnL5ynwiJB+1YMSelPq+dRxQBKl7KC7rY02lR15zx8agG13EQKpw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -237,5 +244,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "GwscYDu2mHlzbCY0afnyeKGvC3wDra+TpeUoOAIkFiuiCzu68y8LbzsjA/wDrAsAgjc3Gl1F43HYYsKjcbEMviWbF+KTHPq+HYTET0umAo4vJlqFJE4tZ11LJCCE1ZMiSoWcWthDbF+LnQ4tubaWg4r/2Z5jY5CEEG7CaiGqE4UKg3AvNCl0wVqQ20LE5WuNvUmfTRPWvoYWnU90FdKZbEsXr1e3wPxqopdXZlVzxYx13ouyaBcwE1T4c+oQmw5VgOBupDfEaalgBaAkq84+1+wh5n7vEjN5VvsRr/yAXO6YkM3b/2qLjStGkJyADtjMGQYFJATEOvRsqcnEcLn7/A=="
+  "assinatura_extras": "tL60nY3FNSMYXWw9nyHv7/VfAyg8A0t1RalV1bdJbO6HTQeb18mfbR8IkslWl7b5eR/C/Amit5CIigcrQchzwvx4bwK4MSUoMlAoiprETwuYRTa0izXTgfdCiOxwAiee1M7JMvEZLx8NFFW1tsVaYuHX51dgmWTZ1VTdkt8tO+C9qMx18ztuHgRciE3whGKhALJ7IbpFcYgyzwiOvuGLgQ6Droi9Nycjc03KIDDcpQHY3R3DwYvob6SxvGB7LPnEQluPWQj14W8RzzXQUr/DXfdsJHoIP9B9dSwqUPZ8x/M2HtS658RH+idURF6NA1A6DEUbzZzRM96GKJ0ntDsKQA=="
 }
