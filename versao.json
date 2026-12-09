@@ -1,7 +1,9 @@
 {
   "versao": "11.03",
   "data": "2026-12-09",
-  "notas": "Orçamento: preço manual por peça em cada item (o valor digitado substitui o calculado; o resumo mostra o ajuste).",
+  "notas": [
+    "Orçamento: preço manual por peça em cada item (o valor digitado substitui o calculado; o resumo mostra o ajuste)."
+  ],
   "historico": [
     {
       "versao": "11.02",
@@ -256,8 +258,8 @@
   ],
   "arquivo": "DXCORE.html",
   "tamanho": 5273469,
-  "sha256": "54b0c65016f3472aa9c4c7e86aeda02a82912116f23ab5dc0675c41c083f8f6c",
-  "assinatura": "T73nxU/rKTpNYV+AfNKt1LoK0UvdhAOvEYaqMsOP3V7Mni5ArmNdc9MjqjCvoR6aaXKBV0zx6JqLchs4BurfWXPipNQ479S8gUGZScMED7X5y7rAfDpHbPT4sDofHa2CY0fXp+DNTqQteF7377THfsV3S1a6PR+tiGt+TvbByPw4zvdEOJN4ZJZ/qbZmX8GbSoU8kokY2zik0fn10dx2T9yxPpbvgwmZXVgC2vBGoCaovGigfrunQjusAjj5W07IIrbWWOuL1++ZUJZs/NQCPOSfTpIT0d0uIcbbOPAHIzSYTQcDQw+tfskYkQgLHL/epZqDt5RRL90CXPR+eEVGUg==",
+  "sha256": "dea96e736e77533323c98f0b37b180695f345e1ef1d7510ceebbdf3244ce0096",
+  "assinatura": "XXQBgAkf0szc6CzycNqU8f17BFx/dwhxGcBTCabwLrcBCIBJVeSLSJD5mZbEnTU0zU2UeO3NkUPbF8HzDFg4O/ihSFwAd0sjHLsyz9n8W4SbimMTW25chYi2Wp7FdP7TAcE24SpHmu9TQ/iiGPvNrt70RPBAE5c6fzi3bwn/ru4An9wR8StjW+pw8IyTBxfuSy3VtA8FbHTEHSY6H75xwSl8032MZLP2329N4wEQ8JHbVQAtWQ7Tqfug2eGar6f+GnsFeFlEYws0/PJusF95tNFATBTCZL1FYmh4lKtk5+/LHM9MmQyoIviTOid803OPUlDNRaovHSeMdLF/OsDqEA==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
