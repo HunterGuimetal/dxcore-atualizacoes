@@ -1,9 +1,120 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.02** (2026-12-09)
+Versão atual: **11.03** (2026-12-09)
 
-- Orçamento: solda por peça. Cada peça (chapa ou tubo) tem o botão "+ Solda": cria uma linha de solda só daquela peça, com a quantidade da peça (muda junto se a quantidade da peça mudar). O card da peça mostra quanto a solda soma por peça. As outras peças do orçamento ficam sem solda.
-- Ao apagar a peça, a solda dela sai junto. Na OS, a linha aparece como "Solda: nome da peça".
+- O
+- r
+- ç
+- a
+- m
+- e
+- n
+- t
+- o
+- :
+-  
+- p
+- r
+- e
+- ç
+- o
+-  
+- m
+- a
+- n
+- u
+- a
+- l
+-  
+- p
+- o
+- r
+-  
+- p
+- e
+- ç
+- a
+-  
+- e
+- m
+-  
+- c
+- a
+- d
+- a
+-  
+- i
+- t
+- e
+- m
+-  
+- (
+- o
+-  
+- v
+- a
+- l
+- o
+- r
+-  
+- d
+- i
+- g
+- i
+- t
+- a
+- d
+- o
+-  
+- s
+- u
+- b
+- s
+- t
+- i
+- t
+- u
+- i
+-  
+- o
+-  
+- c
+- a
+- l
+- c
+- u
+- l
+- a
+- d
+- o
+- ;
+-  
+- o
+-  
+- r
+- e
+- s
+- u
+- m
+- o
+-  
+- m
+- o
+- s
+- t
+- r
+- a
+-  
+- o
+-  
+- a
+- j
+- u
+- s
+- t
+- e
+- )
+- .
 
 O arquivo do programa é cifrado e a atualização é assinada. Não edite estes arquivos à mão.

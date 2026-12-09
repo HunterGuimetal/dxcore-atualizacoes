@@ -1,11 +1,15 @@
 {
-  "versao": "11.02",
+  "versao": "11.03",
   "data": "2026-12-09",
-  "notas": [
-    "Orçamento: solda por peça. Cada peça (chapa ou tubo) tem o botão \"+ Solda\": cria uma linha de solda só daquela peça, com a quantidade da peça (muda junto se a quantidade da peça mudar). O card da peça mostra quanto a solda soma por peça. As outras peças do orçamento ficam sem solda.",
-    "Ao apagar a peça, a solda dela sai junto. Na OS, a linha aparece como \"Solda: nome da peça\"."
-  ],
+  "notas": "Orçamento: preço manual por peça em cada item (o valor digitado substitui o calculado; o resumo mostra o ajuste).",
   "historico": [
+    {
+      "versao": "11.02",
+      "notas": [
+        "Orçamento: solda por peça. Cada peça (chapa ou tubo) tem o botão \"+ Solda\": cria uma linha de solda só daquela peça, com a quantidade da peça (muda junto se a quantidade da peça mudar). O card da peça mostra quanto a solda soma por peça. As outras peças do orçamento ficam sem solda.",
+        "Ao apagar a peça, a solda dela sai junto. Na OS, a linha aparece como \"Solda: nome da peça\"."
+      ]
+    },
     {
       "versao": "11.01",
       "data": "2026-12-09",
@@ -251,9 +255,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5271165,
-  "sha256": "53c63b8c073903ddacfd5a514d5455d4ff5282aab35dd890b2d6167b1ceee7c2",
-  "assinatura": "F1JRFNbEzQ8i6VTnLRFwoFnMfewyK5B5PFg5igSaT9/l+spYcXdk4c3uys3TkJRFHRSsdU+PUf6wT9DjbAikgIUos+FzHdMiKSNaoVVGthoKN8wREzmh/LbGoL45FY2ysW/AH9X2Fokown25x/idFMQAmKVRFmaLmI+pZN+W69iGXYTSGwm1K3LFYb427RRCT2EOtG1BNuuC6cVDc4RTFd2UHBOcxlszNTJz/vzEd+6ZU5C9eEk5EP+XqTwvG6dKOMj3xmm+QG50tKu+fRfhh8kfqmus321mcTDGpiDauM2C6XvQQnBu9tOcPfRdm9Z7KlXjunBir1PV5ZVzah2j2g==",
+  "tamanho": 5273469,
+  "sha256": "54b0c65016f3472aa9c4c7e86aeda02a82912116f23ab5dc0675c41c083f8f6c",
+  "assinatura": "T73nxU/rKTpNYV+AfNKt1LoK0UvdhAOvEYaqMsOP3V7Mni5ArmNdc9MjqjCvoR6aaXKBV0zx6JqLchs4BurfWXPipNQ479S8gUGZScMED7X5y7rAfDpHbPT4sDofHa2CY0fXp+DNTqQteF7377THfsV3S1a6PR+tiGt+TvbByPw4zvdEOJN4ZJZ/qbZmX8GbSoU8kokY2zik0fn10dx2T9yxPpbvgwmZXVgC2vBGoCaovGigfrunQjusAjj5W07IIrbWWOuL1++ZUJZs/NQCPOSfTpIT0d0uIcbbOPAHIzSYTQcDQw+tfskYkQgLHL/epZqDt5RRL90CXPR+eEVGUg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -276,5 +280,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "Dxaya2zJgUL9VmhzXEhIzbiizVHatwF2q6K53JxwStppelVuJL/lyqGTF9azUWwmuQCl/DQT2WRD4qQDjQ1CXAkoLIwB3E8TB29yaUW0e/9LYflcrtiAgJxrB8eGlASsaFRKYQAOgQ10KbncRiTC7SBeiYNk3OEyUh5bkvwy+StWusqPpGaSMajyzERLoWNS2fxLvbIc1GkkX6llm5oNUOIqA6u3IS+36gNCeGemKHeoqfdojADm0/t0rIPTMHz0/pvk52+u4s+7mTtyeKa42vKtHf4s+YRr1JzTR96beK0haqcEWd1S5iS5HDahcoyEAi1xt9ypnitD2AmO/a8UVw=="
+  "assinatura_extras": "xdAIyM4VhtXUto80O7S2QAYlg1vYgOAArIij0y0THhXZbOO3Ptgul9Bk6r2Dy8RSGWOqsM9TACJgOjjU3RgCbPXGXtNm69cKLhgywPVgLU9j3zEUXNYPFYG4odTYb28l8ZUM2s1IR4MZt3ls3dgOqAkNjG5PPstL9rR67A+9P9sZL8VAafAIhHPZ7MPzcib0zQTv7bLlZIyY8tS4kO/tyELp5uRHS+t3XAxXGzpvt521FlZcqPuJe8JL4Pk8cZNpywdn1Onx7IkuKDGUnsJXkrvr/7HWLpcNA62K8FpjRlv6GNQitRsalr2PNzybrZyvfQ1/WQX0s9Hv2Xkju8HDig=="
 }
