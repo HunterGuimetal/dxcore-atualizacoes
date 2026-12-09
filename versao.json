@@ -1,10 +1,19 @@
 {
-  "versao": "10.98",
+  "versao": "10.99",
   "data": "2026-12-09",
   "notas": [
-    "STEP: perfil U enrijecido (e cartola) não é mais lido como tubo retangular fechado. Fica de fora da leitura de tubo, com o aviso para orçar em + Perfil U."
+    "Limpar DXF: arquivo com milhares de furos desenhados como spline (chapa perfurada, peças de arte) não trava mais: cada spline que é um círculo vira círculo e as curvas ficam com menos pontos.",
+    "Desenho com várias peças: as peças separadas usam a leitura do arquivo em vez de ler tudo de novo para cada uma. No arquivo de teste (62 itens, 83 peças) caiu de quase 2 minutos (e travar) para 13 segundos. Agora separa até 150 peças (antes, 60).",
+    "Chapa de corte com muitas peças soltas, sem cota nem moldura, não tem mais peça de curva confundida com vista isométrica e tirada do corte."
   ],
   "historico": [
+    {
+      "versao": "10.98",
+      "data": "2026-12-09",
+      "notas": [
+        "STEP: perfil U enrijecido (e cartola) não é mais lido como tubo retangular fechado. Fica de fora da leitura de tubo, com o aviso para orçar em + Perfil U."
+      ]
+    },
     {
       "versao": "10.97",
       "data": "2026-12-08",
@@ -219,9 +228,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5259073,
-  "sha256": "c7427a1e9aedcea1687f7d6ebf165d77ec65251b271299540e0bb6d208e702b9",
-  "assinatura": "qTxY9rxMvHOxfxOWQF6ni8wWBn0s0n7WkomYxgSPmTtMRrMOHphl4KZsLQKSCDQuS9qLQ2JwGv3cACJOEL+Eg2KadRIs7JedXSn6jBoJjOxvzCzgeF6NnNPGFWKgwOmpZC8ssfNOGDD3o9IalBja/ykTJmUc9xrA/GzwCXZ+MFCy2yMIFa7tNS+ls8k3mDuby2Yi1P9YMsjv0NhmxoJnRYxn7oZYOCnHXuokqf4f5lGHtr4DITHQsTjD7rwdLSydSQzo9wJV6JVtiABYc5grpFiwR/XTOaT4kOdnL5ynwiJB+1YMSelPq+dRxQBKl7KC7rY02lR15zx8agG13EQKpw==",
+  "tamanho": 5262677,
+  "sha256": "e30dc82735a4ab7932c1e7181025aa1c54ce715059b8e1855920adb8c6e5befd",
+  "assinatura": "RMEbt/KG9lI3BNQ6md4dHJl32PhuhT+OZA8LNIgzmvVoKu3l1XWebbOyNxIYIkQekTo2VB8J4dy+u6c12jLuCgSDB1fyf2uOEB3oypCvCtaJyjbLcX+tj/Qk4JdYO7JtDr91z1fHGuBb9whfRsxTrOpNEVmd28E5WOCRT+r5KQy+dpDjIoF19WGSI7AQlCBKFLmoMHtfIRR6SH9IS5QZDVyWgRonuwsxOdirvqCs8r5+ioInP0j6RXT0ABnTt+i40QfXEGtKc7kNkqBCbiDOfsrypVCYvhdoC/pFYwI8wfUx2TyidUoTI3URsHkzjKPzjHyNbhnroSiXSTDz7hHhiQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -244,5 +253,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "tL60nY3FNSMYXWw9nyHv7/VfAyg8A0t1RalV1bdJbO6HTQeb18mfbR8IkslWl7b5eR/C/Amit5CIigcrQchzwvx4bwK4MSUoMlAoiprETwuYRTa0izXTgfdCiOxwAiee1M7JMvEZLx8NFFW1tsVaYuHX51dgmWTZ1VTdkt8tO+C9qMx18ztuHgRciE3whGKhALJ7IbpFcYgyzwiOvuGLgQ6Droi9Nycjc03KIDDcpQHY3R3DwYvob6SxvGB7LPnEQluPWQj14W8RzzXQUr/DXfdsJHoIP9B9dSwqUPZ8x/M2HtS658RH+idURF6NA1A6DEUbzZzRM96GKJ0ntDsKQA=="
+  "assinatura_extras": "V+4zp+4+RPv/ZwXCVQrrkGhRO53NPEMrQZAbkLVs/qGVloLbonqf9PqID0qx81a+S7OSU95fOiHZL/CcID+W8jsUzpZxeXeOsmsfFVqVGW7/MwuD8gYJO4iDW13iRNaqFgEJ2OgNQV2bsZrS7VXDPhe0DAivTc6vuKvZELPclsJ+T/Ej7Oca6/MFgn+Va2hMBfxaCmbIsuezwgw2k4z6EqlNHtwVTwLyphQDlxmuzTM29ykYeRmsu0detwyzIjoZUXbiKj9mnj/+o46QngwkLLQrlGNBHzsqOwq00ECIkhZHY6EdZm3OaDzSruTaApFpvpus5A8Gg9kJMFLgXNeFRw=="
 }
