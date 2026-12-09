@@ -1,10 +1,18 @@
 {
-  "versao": "11.01",
+  "versao": "11.02",
   "data": "2026-12-09",
   "notas": [
-    "Limpar DXF: ao mudar a espessura (ou ligar e desligar uma layer) de uma peça separada de um desenho com várias peças ou com cópias, o DXCORE voltava a mostrar o arquivo inteiro e a peça escolhida sumia. Agora continua só ela, com a quantidade."
+    "Orçamento: solda por peça. Cada peça (chapa ou tubo) tem o botão \"+ Solda\": cria uma linha de solda só daquela peça, com a quantidade da peça (muda junto se a quantidade da peça mudar). O card da peça mostra quanto a solda soma por peça. As outras peças do orçamento ficam sem solda.",
+    "Ao apagar a peça, a solda dela sai junto. Na OS, a linha aparece como \"Solda: nome da peça\"."
   ],
   "historico": [
+    {
+      "versao": "11.01",
+      "data": "2026-12-09",
+      "notas": [
+        "Limpar DXF: ao mudar a espessura (ou ligar e desligar uma layer) de uma peça separada de um desenho com várias peças ou com cópias, o DXCORE voltava a mostrar o arquivo inteiro e a peça escolhida sumia. Agora continua só ela, com a quantidade."
+      ]
+    },
     {
       "versao": "11.00",
       "data": "2026-12-09",
@@ -243,9 +251,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5267153,
-  "sha256": "2f30195e2da558788897a83dff24efad2c83b9a05fbba4b6a674c9bdbc7ca890",
-  "assinatura": "q6G9zcVVXwqHoDaJcmn1JU7cHnXZaKZCXDZ5AChZtd+rxBxjSN7kAI3/Oa7brEXeAccWbMWO1qB2eH5a/K11zDnh9c3BFl/0gVUw7BrZ2S1IJqqdLbhDH+T32eNU30/JZDv/W1aXJTJfToGHxlo19t8twRs89qlFTk5SGCnzLyZ1lTon76T2M+TzkgK8ggSYWpi82M4nYjZySpQ7OEymZdE/p8WRmIn28xsyWPyaJ8F7p0Ezh2QzZPfFSyKLEPAPEI/A6VWoUmc5Khvuu4RyH/dK2HTF/GqWMdXegdD0IqN8h82VLhCzAlIW/mlKf/+5+M8K+/r+1xq+QWi99JUPAQ==",
+  "tamanho": 5271165,
+  "sha256": "53c63b8c073903ddacfd5a514d5455d4ff5282aab35dd890b2d6167b1ceee7c2",
+  "assinatura": "F1JRFNbEzQ8i6VTnLRFwoFnMfewyK5B5PFg5igSaT9/l+spYcXdk4c3uys3TkJRFHRSsdU+PUf6wT9DjbAikgIUos+FzHdMiKSNaoVVGthoKN8wREzmh/LbGoL45FY2ysW/AH9X2Fokown25x/idFMQAmKVRFmaLmI+pZN+W69iGXYTSGwm1K3LFYb427RRCT2EOtG1BNuuC6cVDc4RTFd2UHBOcxlszNTJz/vzEd+6ZU5C9eEk5EP+XqTwvG6dKOMj3xmm+QG50tKu+fRfhh8kfqmus321mcTDGpiDauM2C6XvQQnBu9tOcPfRdm9Z7KlXjunBir1PV5ZVzah2j2g==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -268,5 +276,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "NXCOyh0Oepo/1ZurfE6niZZiEx1H90SkkMDJZdd6ET4zWx7wXAnnd1EliS3j1VTgUb4cqtXuA83AugxeH0KVWvATa+9JCq9P+fTLmDEZdl8z1fbnQdHg+Mx5q0bVQaB5ce7rA1MkJz3G5eM9PeBhnYPdUzX/eAPnwbnV2tF2TeHuWtAqCI5p5fVwIig8p4PwHPcWPIFOn0QTvMm397lw/4KmP4kP8ufCHZCBhyBz4kuoGPmR3H8M5+L2JCslz3HjKUp2xkE4HgGKXJAYU//dJeHnGUahhSnp0crHhPOgeZf7ChR00I5xhfX0e+OruoBCyIb8gp9T7uNiOPPyJ+6HoA=="
+  "assinatura_extras": "Dxaya2zJgUL9VmhzXEhIzbiizVHatwF2q6K53JxwStppelVuJL/lyqGTF9azUWwmuQCl/DQT2WRD4qQDjQ1CXAkoLIwB3E8TB29yaUW0e/9LYflcrtiAgJxrB8eGlASsaFRKYQAOgQ10KbncRiTC7SBeiYNk3OEyUh5bkvwy+StWusqPpGaSMajyzERLoWNS2fxLvbIc1GkkX6llm5oNUOIqA6u3IS+36gNCeGemKHeoqfdojADm0/t0rIPTMHz0/pvk52+u4s+7mTtyeKa42vKtHf4s+YRr1JzTR96beK0haqcEWd1S5iS5HDahcoyEAi1xt9ypnitD2AmO/a8UVw=="
 }
