@@ -1,9 +1,8 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.00** (2026-12-09)
+Versão atual: **11.01** (2026-12-09)
 
-- Limpar DXF: a mesma peça repetida no arquivo agora é contada também quando está girada em qualquer ângulo ou espelhada (antes só contava as que estavam na mesma posição). Fica uma no desenho, com a quantidade preenchida.
-- O resultado avisa: "A mesma peça aparece N vezes no arquivo". Se a quantidade do PDF ou do carimbo for outra, avisa para conferir qual vale.
+- Limpar DXF: ao mudar a espessura (ou ligar e desligar uma layer) de uma peça separada de um desenho com várias peças ou com cópias, o DXCORE voltava a mostrar o arquivo inteiro e a peça escolhida sumia. Agora continua só ela, com a quantidade.
 
 O arquivo do programa é cifrado e a atualização é assinada. Não edite estes arquivos à mão.

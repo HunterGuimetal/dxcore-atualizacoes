@@ -1,11 +1,18 @@
 {
-  "versao": "11.00",
+  "versao": "11.01",
   "data": "2026-12-09",
   "notas": [
-    "Limpar DXF: a mesma peça repetida no arquivo agora é contada também quando está girada em qualquer ângulo ou espelhada (antes só contava as que estavam na mesma posição). Fica uma no desenho, com a quantidade preenchida.",
-    "O resultado avisa: \"A mesma peça aparece N vezes no arquivo\". Se a quantidade do PDF ou do carimbo for outra, avisa para conferir qual vale."
+    "Limpar DXF: ao mudar a espessura (ou ligar e desligar uma layer) de uma peça separada de um desenho com várias peças ou com cópias, o DXCORE voltava a mostrar o arquivo inteiro e a peça escolhida sumia. Agora continua só ela, com a quantidade."
   ],
   "historico": [
+    {
+      "versao": "11.00",
+      "data": "2026-12-09",
+      "notas": [
+        "Limpar DXF: a mesma peça repetida no arquivo agora é contada também quando está girada em qualquer ângulo ou espelhada (antes só contava as que estavam na mesma posição). Fica uma no desenho, com a quantidade preenchida.",
+        "O resultado avisa: \"A mesma peça aparece N vezes no arquivo\". Se a quantidade do PDF ou do carimbo for outra, avisa para conferir qual vale."
+      ]
+    },
     {
       "versao": "10.99",
       "data": "2026-12-09",
@@ -236,9 +243,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5266385,
-  "sha256": "2b3967ac45d376651dec23f6a220b4ec7e8bbf0747ca822b1d54444b69018db1",
-  "assinatura": "FnCoW7cVzGNtk6PJxYDosFCSLmM1Ex/1IpxghqnsXnSWUgqVatIh0RStFl7Q+N1mmKi+wOeJOh+VRGg6Q4Q7XqWeVz8DaMCuLOVMQvpabMeQZYc1nUttyZQzqwGaJMrbuZHGowe6g5KL7elaDeWTHDSzxJEvghpdq7wL8EkgF8HgJvMPpNguBqtmCKPsNjPs39pyfqW/x/8wtfM8MuQ4b5qzy39u7eIa1/tXtPlivdV80hsEh5SmYSfVbJEiUPbTROW5MAgwDdL8OTZD69+4qvFpUksMQK4ICtoeGq7xhW4ENB3L7LEmnJo2EZIabPJJP1+LwQd1PAorD5QvPxSUiQ==",
+  "tamanho": 5267153,
+  "sha256": "2f30195e2da558788897a83dff24efad2c83b9a05fbba4b6a674c9bdbc7ca890",
+  "assinatura": "q6G9zcVVXwqHoDaJcmn1JU7cHnXZaKZCXDZ5AChZtd+rxBxjSN7kAI3/Oa7brEXeAccWbMWO1qB2eH5a/K11zDnh9c3BFl/0gVUw7BrZ2S1IJqqdLbhDH+T32eNU30/JZDv/W1aXJTJfToGHxlo19t8twRs89qlFTk5SGCnzLyZ1lTon76T2M+TzkgK8ggSYWpi82M4nYjZySpQ7OEymZdE/p8WRmIn28xsyWPyaJ8F7p0Ezh2QzZPfFSyKLEPAPEI/A6VWoUmc5Khvuu4RyH/dK2HTF/GqWMdXegdD0IqN8h82VLhCzAlIW/mlKf/+5+M8K+/r+1xq+QWi99JUPAQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -261,5 +268,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "1n/3Rn9q/T7zPVENg6Rm/E+P5W/Uy48Vuv5aGXI0JEBMf5Sm6hY8W6kjZb8p1ShhHke489RN8KD4k6p4v1jYNk8smeT5RjoDynH+xcQso6KtXdfWdKc3bAJx1hXB54Ulcn54u88rC2agZCFR5/8UngbG62oBWyy86ueR9CxxsVFxvH5e3RyydvEF9Ee66Y8BT6Gpi46+p4UQqFlwW06yCSZeXX8mJUnWxWXYEyUbe9KAavm2pLdEqla8CWY97bwtEFxK/uwzP6QfCALMKufAaE4gO7k0zVbOtwI+8tYUxUCbeFDMUMF0+Yh5FsW7K8cw+dAgAtqthqL5rAJgIA188w=="
+  "assinatura_extras": "NXCOyh0Oepo/1ZurfE6niZZiEx1H90SkkMDJZdd6ET4zWx7wXAnnd1EliS3j1VTgUb4cqtXuA83AugxeH0KVWvATa+9JCq9P+fTLmDEZdl8z1fbnQdHg+Mx5q0bVQaB5ce7rA1MkJz3G5eM9PeBhnYPdUzX/eAPnwbnV2tF2TeHuWtAqCI5p5fVwIig8p4PwHPcWPIFOn0QTvMm397lw/4KmP4kP8ufCHZCBhyBz4kuoGPmR3H8M5+L2JCslz3HjKUp2xkE4HgGKXJAYU//dJeHnGUahhSnp0crHhPOgeZf7ChR00I5xhfX0e+OruoBCyIb8gp9T7uNiOPPyJ+6HoA=="
 }
