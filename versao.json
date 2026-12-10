@@ -1,10 +1,17 @@
 {
-  "versao": "11.05",
+  "versao": "11.06",
   "data": "2026-12-10",
   "notas": [
-    "PDF da peça abre com uma folha técnica em A4 deitado: moldura com zonas, planificada com cotas (total, posição das dobras e dos furos), nota em cada dobra (PARA CIMA/BAIXO, grau e raio), chamada dos furos (Ø, oblongo, retangular), vistas da peça dobrada, 3D e legenda com material, espessura, peso, escala e data. A ficha e o desenho técnico continuam nas páginas seguintes."
+    "Nova tela Relatórios por processo (Início › Geral, perfil Gerência): Corte a laser, Dobra e Solda, cada um com os orçamentos que têm o processo, o valor do mês, o valor total geral e o tempo gasto (horas de máquina no corte, horas de solda, quantidade de dobras), mês a mês. Filtro de aprovados ou todos, planilha e impressão."
   ],
   "historico": [
+    {
+      "versao": "11.05",
+      "data": "2026-12-10",
+      "notas": [
+        "PDF da peça abre com uma folha técnica em A4 deitado: moldura com zonas, planificada com cotas (total, posição das dobras e dos furos), nota em cada dobra (PARA CIMA/BAIXO, grau e raio), chamada dos furos (Ø, oblongo, retangular), vistas da peça dobrada, 3D e legenda com material, espessura, peso, escala e data. A ficha e o desenho técnico continuam nas páginas seguintes."
+      ]
+    },
     {
       "versao": "11.04",
       "data": "2026-12-10",
@@ -272,9 +279,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5295281,
-  "sha256": "43e464f4b878b77a9e5c16b716d00639f0c1e178b9a1e9f4e938cd08b1429f0a",
-  "assinatura": "Nq0k86dZQ67jl4ROY+FoWyMDNUAQqE+6JPR8W9BwSu5x3uTvG0AaICGZBmrGwRVusg3HXOribLdUZJveMj03vN8g9/QhhM01bnwuVYRc21cLdcH1HscxrUVVulD9LOGF+Cip7MZN5kL2X4797waLOMmj/Ht5gqkZQAOwgUfLdkocYnaKmntZJPohPlThLSOJ1myZ/CGZ09PuPVTOnIUde7phy0wM3mPJaq6pvCR5nOEX1gH/aOHboYEBlg4DovRAraIhP3AkAH6hGG+lhm9QiMXAX30Efgn78go6p8ZWRwiv2MNMnRfHP7djtXqxiDEWweOOi+zhzc6WRePK6MFhnA==",
+  "tamanho": 5306977,
+  "sha256": "aa9420250ecb06cc84e85e9ff95de8b90841f52b642c6bc20ce585f31f83e888",
+  "assinatura": "WkATHaPu7IIY2HsOdcdtHoLsI/VK0d6JAIgIvW+QShtUd9IRylBMjnm7mvuWd9PYxK1xRNaAEhU6PA7ZdTpLIOCZjADi/wNI+NBQuKKBVcejHGPIUFFw9UTI1T8owNW0td2LyZmCFfytUylhpCXaengO9HmXnrBxqyT186//VYuVPsLMPQmnK03NWmIVK+0zC6kApjzwDJppyS/NUFYmQqbhd0lC9DGPJYf4Oi1x/n0vhiyF93XnkIdFYAZUMnmzx+B+UKCYmoLbuRUWBUyqx1ZfJq3Kjj6hn2Dp/YZUAFjXnqhu0AXBV9Z7qhCuRAOWaV5FjGULmI5QbeCt8zKZPA==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -297,5 +304,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "ygXaXz0bUNECV9L58v2QdfofE+sx6DTCt5DtKuJm5YDq0/4WvprFgblaI5B048u4XqqodrY3oNT/2lMYNbTv/EOiJNxlnEBspoWl7Ki4oZaFiSaYhjiWOD/RtA9X4NkV1KbA3G8YeTRHWT0vI/LJZOgVTbA0vDKy1MnsX69MuO2sWNjbn4D7rstzuQCzSuiwV2psEmjqyFUT4WHf8uW6KYHKLkSjCXJP4ZluJ6YJpU/CCY12ArBxijVKMFkpNXh7ofI3np9zoZtV8hBZWO2hriRMNDOZt+AUU6kIjvWwAqozVg1f06+T+tWgSbg3AwS/AVBBbxv0CVzk0exPFmVsnQ=="
+  "assinatura_extras": "iqp+NxQ+6hxCXXqxQLQY/W/XI05A98+Amw0Xv+W2okGGntpAuSyqjDzAho4EleHMpUGYA+NaID8iTSy32FXhrj6fK4Nr4gFvUVLg5kmbvwpJofA8izHMV3PXlBH8o/QATXc1iVkGXInpjKrBx0mgRtBO59xtN5hG0NHfXtrfnGYEjnW8Go163MIBp3ltCEFzEf8dmByg8W7Ewhf4kE+qZIyyDdUaKWslbZUQmcwwjcFDqaezTmNYAfysShKcP+iShWK7eEmnXrN2tFl0q9Qp41ejn6rsX8znfL4NN0v2zASpvDQjUDYIzJPez+HUOaY87pX2JBA2oC3OiQIgnJ/itA=="
 }
