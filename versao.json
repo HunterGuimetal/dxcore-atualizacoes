@@ -1,10 +1,18 @@
 {
-  "versao": "11.03",
-  "data": "2026-12-09",
+  "versao": "11.04",
+  "data": "2026-12-10",
   "notas": [
-    "Orçamento: preço manual por peça em cada item (o valor digitado substitui o calculado; o resumo mostra o ajuste)."
+    "Gerador de peças · Furo com formato: Redondo, Oblongo ou Quadrado / retangular, com comprimento, largura e ângulo (na barra da ferramenta Furo e no painel do furo).",
+    "PDF da peça: oblongos e furos retangulares (inclusive os feitos com Rasgo ou vindos do DXF) aparecem com a medida (C × L) na planificada, nos dados de fabricação e na tabela de furos."
   ],
   "historico": [
+    {
+      "versao": "11.03",
+      "data": "2026-12-09",
+      "notas": [
+        "Orçamento: preço manual por peça em cada item (o valor digitado substitui o calculado; o resumo mostra o ajuste)."
+      ]
+    },
     {
       "versao": "11.02",
       "notas": [
@@ -257,9 +265,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5273469,
-  "sha256": "dea96e736e77533323c98f0b37b180695f345e1ef1d7510ceebbdf3244ce0096",
-  "assinatura": "XXQBgAkf0szc6CzycNqU8f17BFx/dwhxGcBTCabwLrcBCIBJVeSLSJD5mZbEnTU0zU2UeO3NkUPbF8HzDFg4O/ihSFwAd0sjHLsyz9n8W4SbimMTW25chYi2Wp7FdP7TAcE24SpHmu9TQ/iiGPvNrt70RPBAE5c6fzi3bwn/ru4An9wR8StjW+pw8IyTBxfuSy3VtA8FbHTEHSY6H75xwSl8032MZLP2329N4wEQ8JHbVQAtWQ7Tqfug2eGar6f+GnsFeFlEYws0/PJusF95tNFATBTCZL1FYmh4lKtk5+/LHM9MmQyoIviTOid803OPUlDNRaovHSeMdLF/OsDqEA==",
+  "tamanho": 5279165,
+  "sha256": "60c33983914050ca204e097a0c39e78937f9f8c56cdb4d41459195d571f8af46",
+  "assinatura": "BdCE29iyIC1n/3JKtXpLq9XsJ2LSymItnxpGbFjt8HqDrSrhWywR5W0SrVo4pzBCFTo3EQ2fvOUorpcAEYHWEQ8fn6fvdCrq46hiv4+EgXujD5s2/txUO/uejOhnrdgafgc615BRF7hGNnPv0JwxZeW87H5mRPf4zrUMZ37NBq7+bm5aIBtIzdITfAvQVYXzwSKCCt2m/OQAUjRQ1B25u0QKZKmQM+lM7EbScPTzwM2ncVHUeO+XEF0nwmcWmUZJgLNDrPrcH30eQJGSSql8a+omYDwCDUt690APOga8Bw98VbSeOhF3KtzIlaUVQviFI2z4wU2BZlp03IcmKRl2pg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -282,5 +290,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "xdAIyM4VhtXUto80O7S2QAYlg1vYgOAArIij0y0THhXZbOO3Ptgul9Bk6r2Dy8RSGWOqsM9TACJgOjjU3RgCbPXGXtNm69cKLhgywPVgLU9j3zEUXNYPFYG4odTYb28l8ZUM2s1IR4MZt3ls3dgOqAkNjG5PPstL9rR67A+9P9sZL8VAafAIhHPZ7MPzcib0zQTv7bLlZIyY8tS4kO/tyELp5uRHS+t3XAxXGzpvt521FlZcqPuJe8JL4Pk8cZNpywdn1Onx7IkuKDGUnsJXkrvr/7HWLpcNA62K8FpjRlv6GNQitRsalr2PNzybrZyvfQ1/WQX0s9Hv2Xkju8HDig=="
+  "assinatura_extras": "LO5M6jzwwvXRdV9TDNRty1MynJNmEe0jTJYyPaH1djwuTjOvRSXMJdN+oXtO4jyl0PkQ6kPXJJyF35Vfbi2QSy60H0364eOhznLYdSpW40Cv0zhu2iwl2Zce7i9qoWHR4b96m50AR9+igwZgNCRpFZF4VmC+MHCO+ybY74M4/PwN+bJWhR0WOtW3DDBeTeOxYdwsiMVIdJOdeYSuLZHDh5g2TuAwufMfQ2LXckYvcXIaA60I7Ey7jogRUAu4bNGnsRv45lc/1dWzfx6m7wdOuuEiDCM2YJgjFOj2oXjRyM0Qz4pzo5bhwBoAS2qBKHWbZp0esMa2Fh6Owvqn7yQ48w=="
 }
