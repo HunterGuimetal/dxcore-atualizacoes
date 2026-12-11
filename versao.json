@@ -1,10 +1,17 @@
 {
-  "versao": "11.06",
-  "data": "2026-12-10",
+  "versao": "11.07",
+  "data": "2026-12-11",
   "notas": [
-    "Nova tela Relatórios por processo (Início › Geral, perfil Gerência): Corte a laser, Dobra e Solda, cada um com os orçamentos que têm o processo, o valor do mês, o valor total geral e o tempo gasto (horas de máquina no corte, horas de solda, quantidade de dobras), mês a mês. Filtro de aprovados ou todos, planilha e impressão."
+    "Gerador de peças · Texto vazado (stencil): 5 fontes novas além da padrão (Allerta, Saira, Stardos com serifa, Big Shoulders estreita e Black Ops militar), todas com pontes, e o Comprimento do texto: as letras esticam ou encolhem para dar a medida pedida, sem mudar a altura."
   ],
   "historico": [
+    {
+      "versao": "11.06",
+      "data": "2026-12-10",
+      "notas": [
+        "Nova tela Relatórios por processo (Início › Geral, perfil Gerência): Corte a laser, Dobra e Solda, cada um com os orçamentos que têm o processo, o valor do mês, o valor total geral e o tempo gasto (horas de máquina no corte, horas de solda, quantidade de dobras), mês a mês. Filtro de aprovados ou todos, planilha e impressão."
+      ]
+    },
     {
       "versao": "11.05",
       "data": "2026-12-10",
@@ -279,9 +286,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5306977,
-  "sha256": "aa9420250ecb06cc84e85e9ff95de8b90841f52b642c6bc20ce585f31f83e888",
-  "assinatura": "WkATHaPu7IIY2HsOdcdtHoLsI/VK0d6JAIgIvW+QShtUd9IRylBMjnm7mvuWd9PYxK1xRNaAEhU6PA7ZdTpLIOCZjADi/wNI+NBQuKKBVcejHGPIUFFw9UTI1T8owNW0td2LyZmCFfytUylhpCXaengO9HmXnrBxqyT186//VYuVPsLMPQmnK03NWmIVK+0zC6kApjzwDJppyS/NUFYmQqbhd0lC9DGPJYf4Oi1x/n0vhiyF93XnkIdFYAZUMnmzx+B+UKCYmoLbuRUWBUyqx1ZfJq3Kjj6hn2Dp/YZUAFjXnqhu0AXBV9Z7qhCuRAOWaV5FjGULmI5QbeCt8zKZPA==",
+  "tamanho": 5554917,
+  "sha256": "1e76bc5b6481bd1b102097b611bacde636603cb0f0c201d946bc44123dd64307",
+  "assinatura": "Zolib+ITLKmYuLLPfsEifYImZXtYVilBNMPdQd8gw5/AxT5TvbuHMQiUN9k6RjiUYW6hex6E3nbq/H6u8Hab/VN1PN6D+ZDUuFwWGCH88pXPka35oB+0fADAfS6oyW3pu9LT617zdOjIfDctbt5TzjJFBNjVUofWz1c7HL3O4DpSQYRH42HBNHGzxgjNQ8FRK+C5D9wH/Ete9O/97MLnh/Y8oGm4QYBZXpIRF1HnVtbGf2Rcuayf7Mi/sJjxnhiIBWhVzuurcFoPfUW60zEHre7rzuImKJqw87hNDoT9aEXTFl/HSZ3K+h9bLEmm5MubbZ5kheT3y4xe7b6Ma757zQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -304,5 +311,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "iqp+NxQ+6hxCXXqxQLQY/W/XI05A98+Amw0Xv+W2okGGntpAuSyqjDzAho4EleHMpUGYA+NaID8iTSy32FXhrj6fK4Nr4gFvUVLg5kmbvwpJofA8izHMV3PXlBH8o/QATXc1iVkGXInpjKrBx0mgRtBO59xtN5hG0NHfXtrfnGYEjnW8Go163MIBp3ltCEFzEf8dmByg8W7Ewhf4kE+qZIyyDdUaKWslbZUQmcwwjcFDqaezTmNYAfysShKcP+iShWK7eEmnXrN2tFl0q9Qp41ejn6rsX8znfL4NN0v2zASpvDQjUDYIzJPez+HUOaY87pX2JBA2oC3OiQIgnJ/itA=="
+  "assinatura_extras": "RZO6m+8vV7EQ3wBU2d2oins+VL+A8fS0RkVSnNb9ns0TcDX1IWU5lQU5irYkRmU688DVC5x7F7ZsWaHzM3/kcJwn1b305/fiVKs7248IqT13FbjN4hU+hMXTCgnjfOpVWymGPGwxd6hwOilXaPT0fJLFROxcraSfe8TRbvHfLqUZOHDlsgDVZ0r47EAw0eFpYCl8nVJwBaZL7z0XX/fbXzsPTCgPUu3Z99Dbc7PHH78aXZg4psRrgvTpSs9veLZRWvmyYVYNzp4Pa5d2opFNcieq2Wo3h6QX5kPIqfs55fzuvUAzDzKlFaJQiziouVFRjLdESl3DgNPx3BjtKO6Xmg=="
 }

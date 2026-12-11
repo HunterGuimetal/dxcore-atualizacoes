@@ -1,8 +1,8 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.06** (2026-12-10)
+Versão atual: **11.07** (2026-12-11)
 
-- Nova tela Relatórios por processo (Início › Geral, perfil Gerência): Corte a laser, Dobra e Solda, cada um com os orçamentos que têm o processo, o valor do mês, o valor total geral e o tempo gasto (horas de máquina no corte, horas de solda, quantidade de dobras), mês a mês. Filtro de aprovados ou todos, planilha e impressão.
+- Gerador de peças · Texto vazado (stencil): 5 fontes novas além da padrão (Allerta, Saira, Stardos com serifa, Big Shoulders estreita e Black Ops militar), todas com pontes, e o Comprimento do texto: as letras esticam ou encolhem para dar a medida pedida, sem mudar a altura.
 
 O arquivo do programa é cifrado e a atualização é assinada. Não edite estes arquivos à mão.
