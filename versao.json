@@ -1,10 +1,18 @@
 {
-  "versao": "11.08",
+  "versao": "11.09",
   "data": "2026-12-11",
   "notas": [
-    "Encaixe: muitas peças iguais na mesma chapa não saem mais metade em pé e metade deitada. A etapa que põe pecinhas nos vãos estava desmontando a grade quando só há um tipo de peça; agora ela só age com peças de tipos diferentes, e a grade fica num bloco só, deixando o retalho inteiro."
+    "Gerador/Editor de peças · Medir: clique em dois furos ou círculos (na borda ou dentro) e a medida sai de centro a centro, como no SolidWorks, com ΔX e ΔY.",
+    "Tubos · botão ⇶ Repetir no cartão do furo (e do rasgo, recorte, rosca): repete o furo em fila ao longo do tubo, mesmo Ø e mesmo passo. Ajuste a quantidade e o passo no cartão; 'Ao redor' repete em volta do tubo."
   ],
   "historico": [
+    {
+      "versao": "11.08",
+      "data": "2026-12-11",
+      "notas": [
+        "Encaixe: muitas peças iguais na mesma chapa não saem mais metade em pé e metade deitada. A etapa que põe pecinhas nos vãos estava desmontando a grade quando só há um tipo de peça; agora ela só age com peças de tipos diferentes, e a grade fica num bloco só, deixando o retalho inteiro."
+      ]
+    },
     {
       "versao": "11.07",
       "data": "2026-12-11",
@@ -293,9 +301,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5556109,
-  "sha256": "0f5faef0c5707f0d1097e4d8ebcd95e61b54976d44f1ceb4612fd64206d0f6a7",
-  "assinatura": "nuBM/FCmzRs/QxTJBeKYlQFOxtuYEqy38QTkLPNsBDOTRNAThEFSf0yaHTUhdYftIkLRZ+BnbWc+oRDMPnAOkubGEgV4NpeiDBW6HixzV7TY+g79QnX/jrgA0G91wdQL0UbfPkuglu8kx2jaRtOav+WHFVLR9PfjBeiwvAPVyBn8KhqyW7OwrTPMsyBDfbuOY8jU/8rDNLRIShc9T8u3VskKDtawfTbjJPsgfvJg5lhJUIDPGUz1SznN+m8VOFft+gTdYuj83l1/B++aya+dSO48cEV+qi/R6fXjELq1njO7BLSyY4hLgaDEy3SVfmo1fcFq9VER4o1q2oj8teOFYQ==",
+  "tamanho": 5557689,
+  "sha256": "d28ba0306883b629ae5146b68f5a86d059c08af1df80df5807d80ebbe7801fe5",
+  "assinatura": "x1A9Q186+2F0Cswbo7+EHniOpS02Kn0ZJzG/ymfdGLbpXHPwyD6sU13dyfo8/lAP0TjIGCqgWAkkz59m2hsAVzCQU4tyHPYY7ytvUFaWfzhvLuwKZCrvthfVGh1FIp2IPPia3PcMB3jMUZOBc8qoCxckHQ1O6R78jo/CMNFrc74iuUxGlW15NXamSf8lKqPrvuW9K1bTHoJKUJFctkCEjLSplGUH20JGzSvmPgetbOhJmfjUh3+EXTUgO8fBxlMyU7MWKeVzualmwZ4tDIzWy5dr4eqI8MMZy9A/Pp8PWuIQXANOo4uk2bTeIe5f43+MGBHNPd48TiIFU8jceUdpAA==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -318,5 +326,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "a1EixayV037Yk/cusm07Uua3Ytx5USsmVKQidiJW5wcChfprkpRGtO8kMXiu/9xI3Ke5UrFq1+z0aetfEZitQfZ8QTixA6+iq7JmRKnrzYB635BArWt0j6j70iNb0amqg4eJDQwUunyg4xEjXVE15a7s466E94SPejNnuLQe1+KU1zkyCvTR7SYq3VH483ld7MSu+Ocvq+VVGkG+yLio7GShKv30P2vE95v7wXkdbh+8G7U5SIcCHUzyL0OfarZVxjj6l5Hq6iFWM+F3GrYN0Eimb+4jm4SnSWML4qwL7I5q84QGfgQcLMSuCyrTYJ6NVWikqwpRoWiOuYrg4gAxVQ=="
+  "assinatura_extras": "MuUw3nwhQ0BEMXb1ThhgeN5eWP2L88RXwdihAm+Zq/UHz9VEMUoSZAw4LaRdeQR5InTJDYtz0kkKkytNTBnhkKruRmUVTen8L/1OaPvE89PVMdqX0wmZ78sBDm4UmDbbYf6GS8ZwvXzCDvy+T9UPtf2nvzmmpdDYwpHwcJv8Dr/689WSCepgclyzOvg/DgYCLmeeURwvJ6oUraI+qKzAarUAeWfbmb2mmohxdrc8QlheDTX/5K2Izi6AQNnyjtej/PP1xUJsfd3rDr88rmGnhzRxQ10OBY5iWaDSGRk0S/F0vb+hK8JOlIzFUzn9B6NzdJM/YUKSQuDpnNN/ih7h8Q=="
 }
