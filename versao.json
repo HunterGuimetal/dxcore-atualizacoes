@@ -1,10 +1,17 @@
 {
-  "versao": "11.07",
+  "versao": "11.08",
   "data": "2026-12-11",
   "notas": [
-    "Gerador de peças · Texto vazado (stencil): 5 fontes novas além da padrão (Allerta, Saira, Stardos com serifa, Big Shoulders estreita e Black Ops militar), todas com pontes, e o Comprimento do texto: as letras esticam ou encolhem para dar a medida pedida, sem mudar a altura."
+    "Encaixe: muitas peças iguais na mesma chapa não saem mais metade em pé e metade deitada. A etapa que põe pecinhas nos vãos estava desmontando a grade quando só há um tipo de peça; agora ela só age com peças de tipos diferentes, e a grade fica num bloco só, deixando o retalho inteiro."
   ],
   "historico": [
+    {
+      "versao": "11.07",
+      "data": "2026-12-11",
+      "notas": [
+        "Gerador de peças · Texto vazado (stencil): 5 fontes novas além da padrão (Allerta, Saira, Stardos com serifa, Big Shoulders estreita e Black Ops militar), todas com pontes, e o Comprimento do texto: as letras esticam ou encolhem para dar a medida pedida, sem mudar a altura."
+      ]
+    },
     {
       "versao": "11.06",
       "data": "2026-12-10",
@@ -286,9 +293,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5554917,
-  "sha256": "1e76bc5b6481bd1b102097b611bacde636603cb0f0c201d946bc44123dd64307",
-  "assinatura": "Zolib+ITLKmYuLLPfsEifYImZXtYVilBNMPdQd8gw5/AxT5TvbuHMQiUN9k6RjiUYW6hex6E3nbq/H6u8Hab/VN1PN6D+ZDUuFwWGCH88pXPka35oB+0fADAfS6oyW3pu9LT617zdOjIfDctbt5TzjJFBNjVUofWz1c7HL3O4DpSQYRH42HBNHGzxgjNQ8FRK+C5D9wH/Ete9O/97MLnh/Y8oGm4QYBZXpIRF1HnVtbGf2Rcuayf7Mi/sJjxnhiIBWhVzuurcFoPfUW60zEHre7rzuImKJqw87hNDoT9aEXTFl/HSZ3K+h9bLEmm5MubbZ5kheT3y4xe7b6Ma757zQ==",
+  "tamanho": 5556109,
+  "sha256": "0f5faef0c5707f0d1097e4d8ebcd95e61b54976d44f1ceb4612fd64206d0f6a7",
+  "assinatura": "nuBM/FCmzRs/QxTJBeKYlQFOxtuYEqy38QTkLPNsBDOTRNAThEFSf0yaHTUhdYftIkLRZ+BnbWc+oRDMPnAOkubGEgV4NpeiDBW6HixzV7TY+g79QnX/jrgA0G91wdQL0UbfPkuglu8kx2jaRtOav+WHFVLR9PfjBeiwvAPVyBn8KhqyW7OwrTPMsyBDfbuOY8jU/8rDNLRIShc9T8u3VskKDtawfTbjJPsgfvJg5lhJUIDPGUz1SznN+m8VOFft+gTdYuj83l1/B++aya+dSO48cEV+qi/R6fXjELq1njO7BLSyY4hLgaDEy3SVfmo1fcFq9VER4o1q2oj8teOFYQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -311,5 +318,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "RZO6m+8vV7EQ3wBU2d2oins+VL+A8fS0RkVSnNb9ns0TcDX1IWU5lQU5irYkRmU688DVC5x7F7ZsWaHzM3/kcJwn1b305/fiVKs7248IqT13FbjN4hU+hMXTCgnjfOpVWymGPGwxd6hwOilXaPT0fJLFROxcraSfe8TRbvHfLqUZOHDlsgDVZ0r47EAw0eFpYCl8nVJwBaZL7z0XX/fbXzsPTCgPUu3Z99Dbc7PHH78aXZg4psRrgvTpSs9veLZRWvmyYVYNzp4Pa5d2opFNcieq2Wo3h6QX5kPIqfs55fzuvUAzDzKlFaJQiziouVFRjLdESl3DgNPx3BjtKO6Xmg=="
+  "assinatura_extras": "a1EixayV037Yk/cusm07Uua3Ytx5USsmVKQidiJW5wcChfprkpRGtO8kMXiu/9xI3Ke5UrFq1+z0aetfEZitQfZ8QTixA6+iq7JmRKnrzYB635BArWt0j6j70iNb0amqg4eJDQwUunyg4xEjXVE15a7s466E94SPejNnuLQe1+KU1zkyCvTR7SYq3VH483ld7MSu+Ocvq+VVGkG+yLio7GShKv30P2vE95v7wXkdbh+8G7U5SIcCHUzyL0OfarZVxjj6l5Hq6iFWM+F3GrYN0Eimb+4jm4SnSWML4qwL7I5q84QGfgQcLMSuCyrTYJ6NVWikqwpRoWiOuYrg4gAxVQ=="
 }
