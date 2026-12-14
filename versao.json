@@ -1,11 +1,20 @@
 {
-  "versao": "11.09",
-  "data": "2026-12-11",
+  "versao": "11.10",
+  "data": "2026-12-14",
   "notas": [
-    "Gerador/Editor de peças · Medir: clique em dois furos ou círculos (na borda ou dentro) e a medida sai de centro a centro, como no SolidWorks, com ΔX e ΔY.",
-    "Tubos · botão ⇶ Repetir no cartão do furo (e do rasgo, recorte, rosca): repete o furo em fila ao longo do tubo, mesmo Ø e mesmo passo. Ajuste a quantidade e o passo no cartão; 'Ao redor' repete em volta do tubo."
+    "Tubos · ferramenta Meia cana (corte ao longo), no painel Furos e recortes do tubo redondo: cria as duas linhas de corte (0° e 180°) com microjuntas, já pronta para a máquina, o 3D e o vídeo. Você escolhe a largura do rasgo, a microjunta e o espaçamento; 1 mm fica fechado em cada ponta.",
+    "Tubos · exportar STEP ou IGES e abrir de novo não perde mais os recortes finos (rasgos de 1 mm com pontas redondas sumiam na importação).",
+    "Tubos · na importação, recorte retangular de canto vivo é lido como Recorte, e não mais como Oblongo."
   ],
   "historico": [
+    {
+      "versao": "11.09",
+      "data": "2026-12-11",
+      "notas": [
+        "Gerador/Editor de peças · Medir: clique em dois furos ou círculos (na borda ou dentro) e a medida sai de centro a centro, como no SolidWorks, com ΔX e ΔY.",
+        "Tubos · botão ⇶ Repetir no cartão do furo (e do rasgo, recorte, rosca): repete o furo em fila ao longo do tubo, mesmo Ø e mesmo passo. Ajuste a quantidade e o passo no cartão; 'Ao redor' repete em volta do tubo."
+      ]
+    },
     {
       "versao": "11.08",
       "data": "2026-12-11",
@@ -301,9 +310,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5557689,
-  "sha256": "d28ba0306883b629ae5146b68f5a86d059c08af1df80df5807d80ebbe7801fe5",
-  "assinatura": "x1A9Q186+2F0Cswbo7+EHniOpS02Kn0ZJzG/ymfdGLbpXHPwyD6sU13dyfo8/lAP0TjIGCqgWAkkz59m2hsAVzCQU4tyHPYY7ytvUFaWfzhvLuwKZCrvthfVGh1FIp2IPPia3PcMB3jMUZOBc8qoCxckHQ1O6R78jo/CMNFrc74iuUxGlW15NXamSf8lKqPrvuW9K1bTHoJKUJFctkCEjLSplGUH20JGzSvmPgetbOhJmfjUh3+EXTUgO8fBxlMyU7MWKeVzualmwZ4tDIzWy5dr4eqI8MMZy9A/Pp8PWuIQXANOo4uk2bTeIe5f43+MGBHNPd48TiIFU8jceUdpAA==",
+  "tamanho": 5561501,
+  "sha256": "32b6720cc73bea66d6bdc36376c45bd051e8737e1d506ca237403e2f335e7382",
+  "assinatura": "HEjtT8l7zHs+yatttgrbgAgl50J/GHjDLQ6oxXVz1+qNAtoHwhX0oVB+6D+WFLsj3qHiS8ZML0mgJMUSW6gmT73oukhhi6cFeNTkZe2ukgtcIeErJYl+BpXA3MjuAUjDi/TFOJSSgfBWgv6ol1Qdr8VSRzAkJeIkp/FuyrDHMXQjaSPuOVg8k7eAckFIdg9TCLQPLe0DYW/uSpNpFN9Vvi74Yahjw7MyOdTu00WoAASs2rFU3urOrYYlbJDs5VKbHcatt5g7CHrLIZQqonRIZTCWUu0DlA+VIHz2r6DMGfxf8sXAgs9w2CiqHMCGdiQMy2Gpy4TZjxV16YnoXOj8CQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -326,5 +335,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "MuUw3nwhQ0BEMXb1ThhgeN5eWP2L88RXwdihAm+Zq/UHz9VEMUoSZAw4LaRdeQR5InTJDYtz0kkKkytNTBnhkKruRmUVTen8L/1OaPvE89PVMdqX0wmZ78sBDm4UmDbbYf6GS8ZwvXzCDvy+T9UPtf2nvzmmpdDYwpHwcJv8Dr/689WSCepgclyzOvg/DgYCLmeeURwvJ6oUraI+qKzAarUAeWfbmb2mmohxdrc8QlheDTX/5K2Izi6AQNnyjtej/PP1xUJsfd3rDr88rmGnhzRxQ10OBY5iWaDSGRk0S/F0vb+hK8JOlIzFUzn9B6NzdJM/YUKSQuDpnNN/ih7h8Q=="
+  "assinatura_extras": "PF84JQpgny4rtpFgyIJ7H2jZlOKZejQ6EtUhkGA6GSFINK+Z7syXF2xHw6VEZOiFP6RLYcg8p0s8NINzA8v2lNJ7IX01lLrCJhZ+DS+cMzL01tMFj3DwLVb1zxjfM+ZYy/NS2HXudbOYgw/MicgC8dVdhJtGl+y73yVJU8mhq5+ay+twr4RSNddKqn9U5BHUjg96WYZUfCsC7yllzQEa91EomrJqHtD/Q0FLo+mp2lfzBAr8eC4xqtaoYmejuAaZW050KtZ5NlMOGiG2smqD4ASR9ZXvEQ1TFn1EIoiQbeUq0AG4Ic/dSegLKm6WQC9qrNMAGX6LmsWcf2eq7YjFfQ=="
 }
