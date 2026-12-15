@@ -1,11 +1,19 @@
 {
-  "versao": "11.11",
-  "data": "2026-12-14",
+  "versao": "11.12",
+  "data": "2026-12-15",
   "notas": [
-    "Projetista: novo botão 🎞 Filme — gera um vídeo Full HD da fabricação: a chapa no laser cortando as peças em ordem, as peças saindo e montando sozinhas, e o giro final com a ficha do projeto.",
-    "Funciona com modelos do Projetista e com STEP importado."
+    "Arquivos com nome no padrão \"(espessura) (xqtd) CÓDIGO (material)\" agora entram com o código completo, a espessura, a quantidade e o material certos, mesmo quando o carimbo do desenho diz outra coisa.",
+    "Material escrito como \"AISI 304\" ou \"AISI 316L\" no nome do arquivo é reconhecido como inox (antes caía em aço carbono)."
   ],
   "historico": [
+    {
+      "versao": "11.11",
+      "data": "2026-12-14",
+      "notas": [
+        "Projetista: novo botão 🎞 Filme — gera um vídeo Full HD da fabricação: a chapa no laser cortando as peças em ordem, as peças saindo e montando sozinhas, e o giro final com a ficha do projeto.",
+        "Funciona com modelos do Projetista e com STEP importado."
+      ]
+    },
     {
       "versao": "11.10",
       "data": "2026-12-14",
@@ -318,9 +326,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5584273,
-  "sha256": "54f6dd47d7e650a8f3694b71f2a8c45f37dd3a5ca77389071371154e6f224c61",
-  "assinatura": "fuvd+LPJP40EHyi87fsqqfeOoY431aiUQjScZqk31ZjeeOccatzOnyY7piDWJ5e9i4DcFdELaVH/FmYcMl9MpbnDSINWSnBiKK10dNlAHPAJNs/uSpuqH+aZ3+EcBH2AK+S/uk0EjcIhJ/tjTw9RsOR1DUJ3Mctq6aVRdpAnm5bKRgFaxUkG34kFUYMNm/D6smneaZZaeBH14OT4tvWsB1/X/NeFm/dJg0hnBQ1acN+EaxstOaMq9RMOiYofcmJsXpdxZ2wsn163/lTV9lLKGF5pb8zteDYl5gpQlOVcjUX3M7NAAn3N9q9OEMCK5GqhZNnQ+XAhVUcJA44SrtOJEg==",
+  "tamanho": 5585813,
+  "sha256": "160f2a52d71c56a3ddd4bfcdae919c91971d689d19ecf50a41613715e772ca19",
+  "assinatura": "fs/cF2Eoee4641VAvl/TA7T+f6xdc0rZBN224+fa1WsB9XvpDnJW8RJWQ7mSGbdvBQtJ4EXbDHxhSTNUlZZ8qCSUSVgtxDlUy1I3ejQ75IV5aj1uMVlsABhFc9uYaHOP2QySYLNh2ZXQlJaZcYUTZhWZwtCgfJOnJZ8i/S1p79S1rDMJfb+/HPWL2kNQGHJDqn34Z8hcO9msXN9urkgrOMHhQZw65D26hyftOk5nwzQC9PUH1NNg+vsqLLjvxkpU9uieZWgi7us71nK9kCYjHnFlkbzRp8wYB2vB80vUYaKbDCKsCWUY8blTeF46ZYtDlmsw2AIrrEsH/QB5tdLfBQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -343,5 +351,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "hgj0GyGmjVO6xIxI9fgs4B4wBPMskyFC7MJWJv656PGdEUaPXVohMKnMGtYWGoeWlZgY6MpSF05UR65AEyqqGEI7ADT/hPKnJNmhK8yxY5s2woMY1UH5TpGjOr9x08t7BdgRtBwwvJYOsuWHtZR8WlNvTa8NJfQHyFy4JDmoYBf8Un4wv1J+ec3mN1I6TbjuuNfRMD76WZWTz+Wekp4SYxbUmOfoansmn8BWOti1Z+WbU69OZ1xNnI9qRCA9Vr6iGWnCj3807CPbe5alZMOYh6q2qFLW2pPIbXqFf2TV92ed9RfcHbLFl1BrooM81i1IX498P4b/8gmfOIA2JM2kIA=="
+  "assinatura_extras": "sL/nOijLVyTj1c6AxyXt0kSuaWCNcR2WhCpGMmvxoMTPONnAJFqSr4pOPFGHtTRPuO5GMBWMsF9STbCbkHYiUMYJQmFGAm3Qwp/OmWAhfgW0IPgMvfjSGPuVJLvyKhKds2Cn2Twit7q2VCK5lyiytTcOzDRZAQvav9ATli+str/wigDs9IZJMNY/FC3ZsVXbBtz9cRkqODPpWIOXvarAs2cJ3owQH79kLiRuUOWZ99tuTBFcmVbzNw6GE1iPwuHCWeepMzTXJDM9kZwx/fMlPhyI6N1pzwt8IQ7wlw5hnkzx5P1rOhqIp8WDnRF/zV/8XuMey6p0/IkIRUZQHZk9hw=="
 }
