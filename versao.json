@@ -1,11 +1,16 @@
 {
-  "versao": "11.12",
-  "data": "2026-12-15",
-  "notas": [
-    "Arquivos com nome no padrão \"(espessura) (xqtd) CÓDIGO (material)\" agora entram com o código completo, a espessura, a quantidade e o material certos, mesmo quando o carimbo do desenho diz outra coisa.",
-    "Material escrito como \"AISI 304\" ou \"AISI 316L\" no nome do arquivo é reconhecido como inox (antes caía em aço carbono)."
-  ],
+  "versao": "11.13",
+  "data": "2026-12-16",
+  "notas": "Chapas em 2D: novo botão Peças da chapa (.zip) — baixa um DXF de cada peça da chapa, com o nome da peça como aparece na vista 2D.",
   "historico": [
+    {
+      "versao": "11.12",
+      "data": "2026-12-15",
+      "notas": [
+        "Arquivos com nome no padrão \"(espessura) (xqtd) CÓDIGO (material)\" agora entram com o código completo, a espessura, a quantidade e o material certos, mesmo quando o carimbo do desenho diz outra coisa.",
+        "Material escrito como \"AISI 304\" ou \"AISI 316L\" no nome do arquivo é reconhecido como inox (antes caía em aço carbono)."
+      ]
+    },
     {
       "versao": "11.11",
       "data": "2026-12-14",
@@ -326,9 +331,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5585813,
-  "sha256": "160f2a52d71c56a3ddd4bfcdae919c91971d689d19ecf50a41613715e772ca19",
-  "assinatura": "fs/cF2Eoee4641VAvl/TA7T+f6xdc0rZBN224+fa1WsB9XvpDnJW8RJWQ7mSGbdvBQtJ4EXbDHxhSTNUlZZ8qCSUSVgtxDlUy1I3ejQ75IV5aj1uMVlsABhFc9uYaHOP2QySYLNh2ZXQlJaZcYUTZhWZwtCgfJOnJZ8i/S1p79S1rDMJfb+/HPWL2kNQGHJDqn34Z8hcO9msXN9urkgrOMHhQZw65D26hyftOk5nwzQC9PUH1NNg+vsqLLjvxkpU9uieZWgi7us71nK9kCYjHnFlkbzRp8wYB2vB80vUYaKbDCKsCWUY8blTeF46ZYtDlmsw2AIrrEsH/QB5tdLfBQ==",
+  "tamanho": 5588701,
+  "sha256": "0e98c1422c511fd1dcf0d35aa4df9a27d5a2825132d380c78f346f207b7f4b8d",
+  "assinatura": "gBd88fvBAT4ugjbawmObjlWirHbZUTL5LaBrnFSwB8gEXmyp8Ui93PfLMsU4KMwJQoTqEL/6CGaY9VLRM3S0YbEvTyQbfG5Tj8g78+fxdDxKr8FZ9vFmFflHwKErjf+dhncAiFW2wkaCRY6vfNKr5wfR4CsaqxVxxu5rGgjVJ4UDa1rvDbY9Ixj1r/hMTa7nJ+qQ+6BYm/bUHwI69LGd62RtoMDRoxcABsnXx86Cwe/xGF2Lyn4q0uHnIpNmNhDyrw5ABDnsKDtlBKoYqFUEpqAEeMfo2HSN6RWXE8qnpqs372DUahbTkHZzVrRoLuAm43wha6mkraaeYQiZPnWqPg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -351,5 +356,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "sL/nOijLVyTj1c6AxyXt0kSuaWCNcR2WhCpGMmvxoMTPONnAJFqSr4pOPFGHtTRPuO5GMBWMsF9STbCbkHYiUMYJQmFGAm3Qwp/OmWAhfgW0IPgMvfjSGPuVJLvyKhKds2Cn2Twit7q2VCK5lyiytTcOzDRZAQvav9ATli+str/wigDs9IZJMNY/FC3ZsVXbBtz9cRkqODPpWIOXvarAs2cJ3owQH79kLiRuUOWZ99tuTBFcmVbzNw6GE1iPwuHCWeepMzTXJDM9kZwx/fMlPhyI6N1pzwt8IQ7wlw5hnkzx5P1rOhqIp8WDnRF/zV/8XuMey6p0/IkIRUZQHZk9hw=="
+  "assinatura_extras": "gaHmv8C1OS4eJU0MRrMSsBVCwVkKx0mOZxlawTrHIXQnsO6vIM0lLxzaD2dc6Zh+gEAct3pyBgkrei5kAUZhCRO42q8anBZwyM9wi0TubRE1bndTUvACOofr0yGvSAhPbvR9yxZhXKc/oAQSxF4B5X3D1zyIiHpYPAPQlaUG4oH0DkAfxbStecVQosx2gFT5JY/1Xt1ZkL57u126wcyj4kMEERjaYlFoi5n2X3yY7FlBEnIEU2+ockNc98AlggqcScc+U/sldMS7qUgKdX/+WvrOR5efioNArbAIj9JLWMVmFyCLrRJXhJFobhDp/b8fuOxlHHVjqZAhkJEJcXhKcA=="
 }

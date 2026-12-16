@@ -1,9 +1,136 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.12** (2026-12-15)
+Versão atual: **11.13** (2026-12-16)
 
-- Arquivos com nome no padrão "(espessura) (xqtd) CÓDIGO (material)" agora entram com o código completo, a espessura, a quantidade e o material certos, mesmo quando o carimbo do desenho diz outra coisa.
-- Material escrito como "AISI 304" ou "AISI 316L" no nome do arquivo é reconhecido como inox (antes caía em aço carbono).
+- C
+- h
+- a
+- p
+- a
+- s
+-  
+- e
+- m
+-  
+- 2
+- D
+- :
+-  
+- n
+- o
+- v
+- o
+-  
+- b
+- o
+- t
+- ã
+- o
+-  
+- P
+- e
+- ç
+- a
+- s
+-  
+- d
+- a
+-  
+- c
+- h
+- a
+- p
+- a
+-  
+- (
+- .
+- z
+- i
+- p
+- )
+-  
+- —
+-  
+- b
+- a
+- i
+- x
+- a
+-  
+- u
+- m
+-  
+- D
+- X
+- F
+-  
+- d
+- e
+-  
+- c
+- a
+- d
+- a
+-  
+- p
+- e
+- ç
+- a
+-  
+- d
+- a
+-  
+- c
+- h
+- a
+- p
+- a
+- ,
+-  
+- c
+- o
+- m
+-  
+- o
+-  
+- n
+- o
+- m
+- e
+-  
+- d
+- a
+-  
+- p
+- e
+- ç
+- a
+-  
+- c
+- o
+- m
+- o
+-  
+- a
+- p
+- a
+- r
+- e
+- c
+- e
+-  
+- n
+- a
+-  
+- v
+- i
+- s
+- t
+- a
+-  
+- 2
+- D
+- .
 
 O arquivo do programa é cifrado e a atualização é assinada. Não edite estes arquivos à mão.
