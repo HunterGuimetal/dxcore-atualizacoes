@@ -1,10 +1,17 @@
 {
-  "versao": "11.28",
+  "versao": "11.29",
   "data": "2026-12-17",
   "notas": [
-    "Dobra: novo modo \"Ponto A→B\" para colocar a linha de dobra só no trecho que você quiser (Tab troca o modo)."
+    "Linha de dobra que só vale num trecho da peça agora aparece só nesse trecho (antes atravessava a peça inteira na tela e no DXF exportado)."
   ],
   "historico": [
+    {
+      "versao": "11.28",
+      "data": "2026-12-17",
+      "notas": [
+        "Dobra: novo modo \"Ponto A→B\" para colocar a linha de dobra só no trecho que você quiser (Tab troca o modo)."
+      ]
+    },
     {
       "versao": "11.27",
       "data": "2026-12-17",
@@ -408,9 +415,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5639025,
-  "sha256": "805f62ec463c3b779e508d7a7048a4fcbdb9eb88bbaed3eccadc17c6911b7c3d",
-  "assinatura": "Lw04EgWF4kQmVn43LXk12ALZpXN9rWEbueePa6dXRr/p6sVR4k1EVIGA/W0ENwam7Dk5hv8yo7MkLOHo2aRYgzsKx9+T+ly6uHi5wTmux+Qang5rXY5NjW5o3Xa38YEKI6azX54FSo6JZadtytJmpXz2l2n8l6FeVGKFoIP97w4wC+FTY5CLxF5SBq2dmo6wCPUp5Syc9d7Dam2boaCdjPqBVvsGqQe7ol21qv+IhKU6Ma7DNX6Ek3pLoZkj0OaRvT0gK3QJa7yfEkiwwX/T9BrX5IZ0e31pCP9HpHUZAq9IHb/RlMnGAAPUmfDvmq1OWPMoO/0DnhWU/OvYjfzCOA==",
+  "tamanho": 5639497,
+  "sha256": "e32d6ff7f61927e8deb445ec2aabb9b6953f99dda2bfcbcaae33277de660f99b",
+  "assinatura": "Uzmli5PU2dQV+1lEI1/rtcHgabTf3BDTQCm8BfXYn9PY7MHiF24NWqjGqqmGf7KjoM/8VI5WhtPAUYxjX8HvO4b+aJxBzsYYcIP/hi9PhG2UqIe8Gy3bXXbFN06bqwZRDN/znEPu/Sg4UklPBYC+hF1Utpwg+N8VY3EeaUKQUYlDJCq9PwlkPdVapdMKeSM1bJOJB/bblrzcK0bIg1wfXFi7qDgUonH+I0X/HsUwJtHYeIf8q6rWbwUgRnr2PW2OiYGUZLAuN7wVak2p3S+YPJLhs5+oDYyduX1lUDugDU+nETWnJ7tuUPSlMQNC7FQCjv5nxE4bRmhjBGme0JK3Pw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -433,5 +440,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "dPXQuL1bz+i8suO2Wbqi1DchPtgpurAjMnxBXmeSFrrQHhpC5lTCTbBJpOwAoatQSAL4QzwQsE8vcS3C9VJRh8VJrBsgVFU4ZDX7tzyFKSlEtVn2Rp56F/VFzylyCMc8BN0xjoYlRANOYXG8DM3CMqeND/Rx+ZWvwN5EP/FHHYpSgC2zZ9V6449tHw0h9Dkk4rDskzqIUscKvxLOqxRKxkDf85Pj9VjzqVe5zDDqEUJqHeBbhEFb219Wd38s5HVkrX91RmR9PtYDPvaZF0VGCRHVc+qlUQf78NUai9JXFqjroqBoPWZwKGyyIrAPQPTdQ3u6BoLSk6HPZ9Pt5kPhsw=="
+  "assinatura_extras": "A+RqgoCWDePLBsQPEbsf70PZ3fX7mw/KwWQ/+u1aHT3fCLVKT9a7V2Y7pLkMTfJM0Ce5ohzIEzcAzmqoSlIb9Ltkv0d04pFEfswzsHnDZfc46dBAXkRilP6AkyOTG4wA3QnN5PEHsUJs5hLSFqZI8+RdGuNPh33UaN4aE0Vglfz/0PAfvoy2le6mdEhvpQ7ygHb6c4zzIAVRhkvvPrUEecLeNq1sgjxuJrNUOEV+SWS9PX7hy+l01bbAYyMba/AjgV3DBsyvuSFETuFrEWHsBCJKagT7t4ByTWDWlGaEzvCMA3NHiLplS2CuTxHFDM9noWSjquLDqwyOHQL43OvgBQ=="
 }
