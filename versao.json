@@ -1,8 +1,13 @@
 {
-  "versao": "11.14",
+  "versao": "11.15",
   "data": "2026-12-17",
-  "notas": "Forja: novo visual vivo. O laser recorta cada tela que abre, contorna o cartão ao passar o mouse, faíscas saltam dos botões de ação e o calor da tocha segue o mouse. Liga e desliga no botão da faísca, no topo.",
+  "notas": "Forja mais discreta: saiu o contorno de laser nas telas e nos cartões e o brilho do mouse. Ficou só a faísca curta ao clicar num botão de ação (desliga no botão da faísca, no topo).",
   "historico": [
+    {
+      "versao": "11.14",
+      "data": "2026-12-17",
+      "notas": "Forja: novo visual vivo. O laser recorta cada tela que abre, contorna o cartão ao passar o mouse, faíscas saltam dos botões de ação e o calor da tocha segue o mouse. Liga e desliga no botão da faísca, no topo."
+    },
     {
       "versao": "11.13",
       "data": "2026-12-16",
@@ -336,9 +341,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5605109,
-  "sha256": "cacb2beb092076fa34eaeae75e7e28a81daed420fcd807785ce2d3de37e6bc76",
-  "assinatura": "3SFNxhZE6UfwD5AtWNGk/lHzQiqNsP87g5oXLSx2uDFLpgZ90a0uO3+Drl/ZdvP6K7i56cL+joW+WSO/6E3HQBE2z2s0oQXDa7SeWaEeER/7iTvo0mZ3abR+7wxtzrUtzsrXzb5C9/on211YDE1eJ+LhwqMlJkrfJT5+SwhxMuP2mfodPbK/fciClLqLxKxByzyimxL+4PiJQbRoLlrN/eopQkEg6HquCMA0qcDCLB68xRzIBCSlcNgSfW6OXRcEvpuGIbtHR2/dKHkPQC8rOkKW1EGm//9MEdXSk0W5nx4Dbh9LI7iR5szLwBJZ03Zp6zOz/Z3lX/VZjncRvY3hFw==",
+  "tamanho": 5602761,
+  "sha256": "f3ac1346530b32164d2cc901dcc0dbea2a5d94c348456d2dcdc011ac09412704",
+  "assinatura": "d/4ptIvJI1Nc0AgYDe2X1+E353uOL2GEPMQlMpF2tcqP/4uI7JJixUern4PyS5koqY+AIkjqL4UNUoIQckkHp4Ee5SC5oQerhA1BR5ezzsaqzjH4ZC/08dN9S3/nN49VNFVSFUEK7tWuuzsALa8g4dc2UPW+7eSKUfuR0UIDC/K5X50nV95NmDiY6RHOt735VXDWA+yxpxvt4O1lK/MCyGuTRSE2b3ilyMyJtguu/ZZjT/TC6NIlfdQM3vajcHHi27xv50Wzc0WU8Yqw0IEbKEOCwEj6KCPb4fabO350ZXdlQuRisqPosgABoNHk+STSZyh5wZcQ62YnCMrCO6VkTA==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -361,5 +366,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "xhvnOhy6NGSWblSQS+67rv7oF4HXgqIS0wllLlnc709U5e8lUgbUUzxSMyP24YLlLxAi/wUROlRLncIUgNmXyfGx5387H6xrkpp+ZvKMISky3FQeTaNU8ATjZXQQClTv1cvjSHF9zgv764n8S+PEsbg2K6TQ5o+z6H6VxzKzYlHCwzMvUItiGxcrAt41vQEB+qNP4Eyh+8CSpHanbk7h+OvG3fQ8ca4K/IXLF5bZfDR6y4KxFKbYvNehlJXG290BAFdXCpQgyaYlrvwPDTRmaUE5Yn/SkNumq8tZN5W5ba89gze73P5l8AoVO14vNiE+RzzLTceJX3zKJBVb1cimog=="
+  "assinatura_extras": "vNPex6YkBMBsqfV6KNrKO0MD9HebbMX2FqbJLWB/9FkxhQ+rpKqDM5vqC3Jby8QpxuYRurCaMuVi+oPUpZmrnrCDRJ3a8t6EWRC9eL5r0jqmJ5+cdf9OeJl/SpifQi96Q/QHv291UZzFuYXBjJFF784zXpdjKB6W5B/ujTZp7RFZ6sULnJx2ywiv3zBqNW/yZFmDEAQtTXQrYRuKh035fq4lFgE4idd5SEEW10L9GxxgpdZhmPS8RymuKMVYpDgSjXO+4uq03PMjKTWFP2+ZeeDSsyFqHPV3LN10OgdvJ1LmTcR5y9cBO+yjqzv8Sdkl5z/IWYTrEtRMhxAd4UTAsQ=="
 }
