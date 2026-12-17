@@ -1,8 +1,13 @@
 {
-  "versao": "11.16",
+  "versao": "11.17",
   "data": "2026-12-17",
-  "notas": "Refinamentos de visual: campos da tela Peso de chapa e tubo alinhados na mesma linha, seletores do Relatórios no padrão do programa, números alinhados nas tabelas e campos, e títulos sem palavra sozinha na linha.",
+  "notas": "A faísca de solda voltou a sair também ao clicar nos cartões do início e do login, e agora vem sempre ligada (desliga no botão da faísca, no topo).",
   "historico": [
+    {
+      "versao": "11.16",
+      "data": "2026-12-17",
+      "notas": "Refinamentos de visual: campos da tela Peso de chapa e tubo alinhados na mesma linha, seletores do Relatórios no padrão do programa, números alinhados nas tabelas e campos, e títulos sem palavra sozinha na linha."
+    },
     {
       "versao": "11.15",
       "data": "2026-12-17",
@@ -346,9 +351,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5603849,
-  "sha256": "c765eb8fed7dfba31b76831cde3a544915343aa1777be08b0c6c36bdc6365617",
-  "assinatura": "OR5v+2GQix5RJBq/b4Xjtc+wxM7Cz70c4BTJGOfoYT6qX4pmPdxbJVkycvYGdBYalG54+hNHc62v9rTT0CjXZJHcMttWxGTvBFKNbvGYRUN1+4zZoEp2A8WjMQH+XvAe+VJSLlZwOJUYOy+bZ/hhf094ZJlAxtEGZEh6VAIbP9bJ0l/72Ih96kL9mw1J5ibiFuj0hMlnrg87NEaMGxkxmqkzwMI/bERLkZQtIqWC8PcaZY0lMRhuPbRTexOSszDxiL6Xhg9hwhmZPk1qNeOpNzpvjvBnVukMeJEcC/adXaAJzNTJJE/bCKXmbGxLHMWab1nR0TBQfkpCPtV6ozi6Tg==",
+  "tamanho": 5603885,
+  "sha256": "8ebc421f0f3be192c80e2fa8607c2c9bdbcfcc9628d0ec0c68851b9ae9bece0d",
+  "assinatura": "bPHNb6EvJd86Gcxk4WfCLMA1czaySFCOBc0ZM4d7vWoXjJ48cJEkvze9aoH8dOf4JOMLTqJjiWJKKHAFrCbvgwRO1570gz6Jf330JDA2F7B2k2H8Dk2bKtywLDnN3jFujgMT88tRQuh6EbX4EeyJq264nYx4oIGl/v3vuUtRrNFuYNZyFd0JzfnmLsujQ8HpVQZmJh3KVp8ZIokoJrsiaM9e4y1GumSSHQB27e8okbIhutaOtZLGSX1fkpPSjsDioaGM7vBaXeeDgn1l3K4wLy+q/5L3yjjozeT6JC89cj42SvDOcqef7H9Vet1t1uXj/N9mZS3xlXwLexl7mw25Nw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -371,5 +376,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "l+7QspzdqUIpHNjGAhwCsKyLG0M4rkwzL9Dxdd+mRpFhXinjK9NwhXfkBJ/snLNF0V9IeUOvDy4wQG7G7QvjpF1K8oLDdPEukEvgdl+p6oP9u4t8oRttApZST0vE5Q5FlFnVtYPIZaLFDz86ftkPDAWl9vyrHPsMj7CKDCK2amN48hhZIX+/jKNNLZvHueM9ynQXHaS5MNlqXAxxwhRPLt09VB7i6+cea/F9FcnwNHJnbNM4xo6zbdRxoA5z6tcvQeVQX2mYrn/AmWs0fcQPXrFTn5PTagSbonag7rnwlsqxBaZvTUp9A0xT1m8woGc6fEErJNwCo1pj6cDSatTFeQ=="
+  "assinatura_extras": "hRvXLByCJ4nV0v44unBnV32VchLlVeXVMnNJvmDVeAtD3NO3ZQqyGr8cpJ+H6ZwYYObK1X5R+GR7szTghDwnA8gT6uPyd2cVkWvNB8gtNCEjuhs3EV7RSzq7y1+ZnLGeLyVs5Y/BACfz0087VICHnulfsIEqI8vrtoKhychrldUGusHMrs5VH+ca4DHrwyc6q5VXrsgEpE88j3yGQnHCowLlJuSJ/OM+f5ekXK/v/3coMzckG4XqHykwiIcirrF5e04NK84tNrqYM5ZBi1VljhOqDJtb8wYAQdNdV/JdgYoJktAuExBbkh3/iEwWg9sej7xFlj0ybAdP0qSXZVQUXQ=="
 }
