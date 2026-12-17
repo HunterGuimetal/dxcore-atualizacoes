@@ -1,28 +1,8 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.25** (2026-12-17)
+Versão atual: **11.26** (2026-12-17)
 
-- G
-- e
-- r
-- a
-- d
-- o
-- r
-- :
--  
-- f
-- e
-- r
-- r
-- a
-- m
-- e
-- n
-- t
-- a
--  
 - A
 - b
 - a
@@ -33,34 +13,10 @@ Versão atual: **11.25** (2026-12-17)
 - t
 - a
 -  
-- a
-- o
--  
 - c
 - o
 - m
-- p
-- o
-- r
-- t
-- a
-- m
-- e
-- n
-- t
-- o
 -  
-- d
-- a
--  
-- v
-- 1
-- 1
-- .
-- 1
-- 7
--  
-- (
 - a
 - s
 -  
@@ -71,55 +27,111 @@ Versão atual: **11.25** (2026-12-17)
 - a
 - s
 -  
-- a
-- u
-- t
+- p
+- r
 - o
-- m
-- á
+- n
 - t
-- i
-- c
 - a
 - s
 -  
+- p
+- a
+- r
+- a
+-  
+- s
+- o
+- l
 - d
 - a
 -  
-- 1
-- 1
-- .
-- 1
-- 8
-- /
-- 1
-- 1
-- .
-- 1
-- 9
--  
-- d
-- e
-- i
-- x
-- a
-- v
+- (
+- c
 - a
 - m
+- p
+- o
 -  
+- V
+- ã
+- o
+-  
+- p
+- a
+- r
 - a
 -  
-- a
-- b
-- a
--  
-- b
-- u
-- g
-- a
+- s
+- o
+- l
 - d
 - a
+-  
+- n
+- a
+- s
+-  
+- q
+- u
+- i
+- n
+- a
+- s
 - )
+- ,
+-  
+- i
+- g
+- u
+- a
+- l
+-  
+- à
+-  
+- 1
+- 1
+- .
+- 2
+- 4
+- .
+-  
+- A
+-  
+- 1
+- 1
+- .
+- 2
+- 5
+-  
+- t
+- i
+- n
+- h
+- a
+-  
+- t
+- i
+- r
+- a
+- d
+- o
+-  
+- i
+- s
+- s
+- o
+-  
+- p
+- o
+- r
+-  
+- e
+- n
+- g
+- a
+- n
+- o
 - .
 
 O arquivo do programa é cifrado e a atualização é assinada. Não edite estes arquivos à mão.

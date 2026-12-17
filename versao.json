@@ -1,8 +1,13 @@
 {
-  "versao": "11.25",
+  "versao": "11.26",
   "data": "2026-12-17",
-  "notas": "Gerador: ferramenta Aba volta ao comportamento da v11.17 (as quinas automáticas da 11.18/11.19 deixavam a aba bugada).",
+  "notas": "Aba volta com as quinas prontas para solda (campo Vão para solda nas quinas), igual à 11.24. A 11.25 tinha tirado isso por engano.",
   "historico": [
+    {
+      "versao": "11.25",
+      "data": "2026-12-17",
+      "notas": "Gerador: ferramenta Aba volta ao comportamento da v11.17 (as quinas automáticas da 11.18/11.19 deixavam a aba bugada)."
+    },
     {
       "versao": "11.24",
       "data": "2026-12-17",
@@ -391,9 +396,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5626329,
-  "sha256": "f5884f7bb785504d159aac608b358a865d3dfd8239bd689e9737c9b3e1008310",
-  "assinatura": "MFb4fbrijonwFvs+j8lkSrdiLovjTHcS6h35wSJYeskJFkjasW/5+NPbqsW2XgGG82hEt3umhBAz2fBOO3F8/y9dZgLZObLUUt40jajA+68c1+B7qFYpVLoxU275Zj446rtg/3BJxWFQyaAOeEoLvq/Dq6Mr87yolzdTiByD/efezP1JcC1LJ8tqKvofQv22fzGA+ahuAhYHoRFKspgSyBnUbU15NTzjWVcKH7tDSCgX2HDbLnKjAkIq9R1z+bYxlzDzYM4n9l1riVI+ia574VOgHMILfjyr7Yz2fMBEhUJtQeeXbYGuO9IUyOErhuxf/ozXPV/9wZTQzP17k35tEg==",
+  "tamanho": 5629037,
+  "sha256": "836adf4707bdf84736d4ff154c8da72be8526ff331d8f77696ac21eceaf2e08f",
+  "assinatura": "h4dAphHtDkK9WqIhAyh1zjNcFqQvsfsvHgtS0Qp3QvmC0q2XWeKdlyWH2D6u3oHQ0K7viy81X5EX/17au5lKJDlVsNZDMEImFMp9jNdPleBierQnhlSvOvN1lP/VrZ/jB+o6Vm/o4SB3sPZUsTrr4aJBrto71X9WA3esj09WryzazfAd/G3CF8snIX8XbNMjtIWaZpZz6yffD9igA8IVWvf4pSi4ZpRcQwLSARvRj3AQkgDu5CN/BjDcCm414pqFrKpirN7CoeZN6HK4yN8UvZVCYqmS96ICYwrOrK7Dxxnq3xI9m+TEcW/m+3NF9pn7hTDgwShaOhYW+Zg2w3BB3Q==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -416,5 +421,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "L9NVFedxxxQtfZA7GHm+LQOVGkVHsFmWFp2s9xHODfjmEYtGL6fZyPKsqwRLFxDm1QjEvC0iGYM01G0rDs0Nphbpwzo4L9kbB7noDilgSsDahrZ6prCK5SyUuZ+G4koKtgj1CGNyqVa7WbNvlcVa2aDdLXBWzS0TtdxFOv4eezdcOMu9WlK1b9wtWyKtibuaVDOS5ElBjhxDjg+AobfABuT1w/05/0UA/uRSDfj3A14S/mulgvvHwrrXhLWEye2/fXYnbZclw19OLfQIrn5kvBqJKVObWD/JPVp3y1nid0PR4yiQIsLTS8bU00DOpvPvYlwFyV2lFvoVe6TBhqFy3Q=="
+  "assinatura_extras": "oNBfu8XUAIwZrybaw4b8uNuaBeOBXlopvGT8jviWf+1Sp8hWoaSsHA+33lbEQ2NdrIc0Y6Dbn0RyQmJv4B++do+TH/HzKlyDHgZfQlBOf+nglqfsxeTExg8/iMZYMECIiPH8ZRzaxYP157NzpXnFFNqEV0c25pfZewcKuzbQuWrLmLBdXLAqO7JGkXIjIhT2OAyrUDQaSHWcaqOcwnZigQG15+acQD3N2o27FTUFMN0JioMJdAD23tgv7Ds0XznPdBoWDcq13o/llFGmLpqXSRDWaveQkcJnlsBwJC+43HF+YKXDtZpNra99mkjuJ77hQThJpzew7h7bsbnThNVesg=="
 }
