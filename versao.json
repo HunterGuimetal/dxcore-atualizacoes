@@ -1,8 +1,13 @@
 {
-  "versao": "11.26",
+  "versao": "11.27",
   "data": "2026-12-17",
-  "notas": "Aba volta com as quinas prontas para solda (campo Vão para solda nas quinas), igual à 11.24. A 11.25 tinha tirado isso por engano.",
+  "notas": "DXF com abas nas quinas abre dobrado certo: cada dobra dobra só a aba dela, inteira (a linha de dobra que passava pela ponta da aba vizinha não vira mais dobra).",
   "historico": [
+    {
+      "versao": "11.26",
+      "data": "2026-12-17",
+      "notas": "Aba volta com as quinas prontas para solda (campo Vão para solda nas quinas), igual à 11.24. A 11.25 tinha tirado isso por engano."
+    },
     {
       "versao": "11.25",
       "data": "2026-12-17",
@@ -396,9 +401,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5629037,
-  "sha256": "836adf4707bdf84736d4ff154c8da72be8526ff331d8f77696ac21eceaf2e08f",
-  "assinatura": "h4dAphHtDkK9WqIhAyh1zjNcFqQvsfsvHgtS0Qp3QvmC0q2XWeKdlyWH2D6u3oHQ0K7viy81X5EX/17au5lKJDlVsNZDMEImFMp9jNdPleBierQnhlSvOvN1lP/VrZ/jB+o6Vm/o4SB3sPZUsTrr4aJBrto71X9WA3esj09WryzazfAd/G3CF8snIX8XbNMjtIWaZpZz6yffD9igA8IVWvf4pSi4ZpRcQwLSARvRj3AQkgDu5CN/BjDcCm414pqFrKpirN7CoeZN6HK4yN8UvZVCYqmS96ICYwrOrK7Dxxnq3xI9m+TEcW/m+3NF9pn7hTDgwShaOhYW+Zg2w3BB3Q==",
+  "tamanho": 5638229,
+  "sha256": "9cf8f6682fd77de4372b9f6d76b0ea97f1ffbb51afbe71d50a217feaf50eeaca",
+  "assinatura": "tF0mHzwBLdYrkCcAdnkPCQBKxZYvCP4m0phOQrmtDWQScsOtPUSsDhlg0HJG7fk0IKPpiw8nf5xB5uMxeUH1iuQ1fVKo7yPu6igZ/nzV7BsHoIMbRLrNuzdABuThi5aM5e2pZq27dbPxaqtbMr+mtRc7hVwyic/ma0wk3zuUsvGqGPGmopfOhdLvf+hldX8IkMlMW4mSui5V+g0AVoz7UJO9N0Z6c5jWQeS7ho+w2VaOuUc5T+5k4matIvS6wESTDR+2iUYicDmn7O4ARA3PGDptk+Fq0FDMrLbqbNuAyUBazwZuXKqG1fPC24/i+2Gw3QoWNzcFS/357txBcE5NSA==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -421,5 +426,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "oNBfu8XUAIwZrybaw4b8uNuaBeOBXlopvGT8jviWf+1Sp8hWoaSsHA+33lbEQ2NdrIc0Y6Dbn0RyQmJv4B++do+TH/HzKlyDHgZfQlBOf+nglqfsxeTExg8/iMZYMECIiPH8ZRzaxYP157NzpXnFFNqEV0c25pfZewcKuzbQuWrLmLBdXLAqO7JGkXIjIhT2OAyrUDQaSHWcaqOcwnZigQG15+acQD3N2o27FTUFMN0JioMJdAD23tgv7Ds0XznPdBoWDcq13o/llFGmLpqXSRDWaveQkcJnlsBwJC+43HF+YKXDtZpNra99mkjuJ77hQThJpzew7h7bsbnThNVesg=="
+  "assinatura_extras": "XzghCll1Mj8U/mkRN6o4Jh2m0D8gAZ4c+wOwyZ7UEfzCO0srLnrANPu7jDtgDLVFo9AIqXQmJNB0QKp7i0WCiwif9Cn+HyhGqKXaOKvQbfgHtsgue9iMIWdZGX0Sy44EBxwPV+DaXItyk1V1S8fKRD99MY06b/oyU3XGyuVpAwi7rGFzNKpMYhzRvmlTqiJ2Jomphd0GNe2gagi17AbB4D6APDbwMe9036wPkE42/+KK8CdZx0gtnoMp/WgpYVPgO1FqEMbQoO/xCMRX377SESuupT5IGkP7u2d8TsV7e41Oj20DyKb3TUhsi52kCU7zY9aGeUeOpNlUFuVzYDG7qA=="
 }
