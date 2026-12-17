@@ -1,8 +1,13 @@
 {
-  "versao": "11.13",
-  "data": "2026-12-16",
-  "notas": "Chapas em 2D: novo botão Peças da chapa (.zip) — baixa um DXF de cada peça da chapa, com o nome da peça como aparece na vista 2D.",
+  "versao": "11.14",
+  "data": "2026-12-17",
+  "notas": "Forja: novo visual vivo. O laser recorta cada tela que abre, contorna o cartão ao passar o mouse, faíscas saltam dos botões de ação e o calor da tocha segue o mouse. Liga e desliga no botão da faísca, no topo.",
   "historico": [
+    {
+      "versao": "11.13",
+      "data": "2026-12-16",
+      "notas": "Chapas em 2D: novo botão Peças da chapa (.zip) — baixa um DXF de cada peça da chapa, com o nome da peça como aparece na vista 2D."
+    },
     {
       "versao": "11.12",
       "data": "2026-12-15",
@@ -331,9 +336,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5588701,
-  "sha256": "0e98c1422c511fd1dcf0d35aa4df9a27d5a2825132d380c78f346f207b7f4b8d",
-  "assinatura": "gBd88fvBAT4ugjbawmObjlWirHbZUTL5LaBrnFSwB8gEXmyp8Ui93PfLMsU4KMwJQoTqEL/6CGaY9VLRM3S0YbEvTyQbfG5Tj8g78+fxdDxKr8FZ9vFmFflHwKErjf+dhncAiFW2wkaCRY6vfNKr5wfR4CsaqxVxxu5rGgjVJ4UDa1rvDbY9Ixj1r/hMTa7nJ+qQ+6BYm/bUHwI69LGd62RtoMDRoxcABsnXx86Cwe/xGF2Lyn4q0uHnIpNmNhDyrw5ABDnsKDtlBKoYqFUEpqAEeMfo2HSN6RWXE8qnpqs372DUahbTkHZzVrRoLuAm43wha6mkraaeYQiZPnWqPg==",
+  "tamanho": 5605109,
+  "sha256": "cacb2beb092076fa34eaeae75e7e28a81daed420fcd807785ce2d3de37e6bc76",
+  "assinatura": "3SFNxhZE6UfwD5AtWNGk/lHzQiqNsP87g5oXLSx2uDFLpgZ90a0uO3+Drl/ZdvP6K7i56cL+joW+WSO/6E3HQBE2z2s0oQXDa7SeWaEeER/7iTvo0mZ3abR+7wxtzrUtzsrXzb5C9/on211YDE1eJ+LhwqMlJkrfJT5+SwhxMuP2mfodPbK/fciClLqLxKxByzyimxL+4PiJQbRoLlrN/eopQkEg6HquCMA0qcDCLB68xRzIBCSlcNgSfW6OXRcEvpuGIbtHR2/dKHkPQC8rOkKW1EGm//9MEdXSk0W5nx4Dbh9LI7iR5szLwBJZ03Zp6zOz/Z3lX/VZjncRvY3hFw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -356,5 +361,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "gaHmv8C1OS4eJU0MRrMSsBVCwVkKx0mOZxlawTrHIXQnsO6vIM0lLxzaD2dc6Zh+gEAct3pyBgkrei5kAUZhCRO42q8anBZwyM9wi0TubRE1bndTUvACOofr0yGvSAhPbvR9yxZhXKc/oAQSxF4B5X3D1zyIiHpYPAPQlaUG4oH0DkAfxbStecVQosx2gFT5JY/1Xt1ZkL57u126wcyj4kMEERjaYlFoi5n2X3yY7FlBEnIEU2+ockNc98AlggqcScc+U/sldMS7qUgKdX/+WvrOR5efioNArbAIj9JLWMVmFyCLrRJXhJFobhDp/b8fuOxlHHVjqZAhkJEJcXhKcA=="
+  "assinatura_extras": "xhvnOhy6NGSWblSQS+67rv7oF4HXgqIS0wllLlnc709U5e8lUgbUUzxSMyP24YLlLxAi/wUROlRLncIUgNmXyfGx5387H6xrkpp+ZvKMISky3FQeTaNU8ATjZXQQClTv1cvjSHF9zgv764n8S+PEsbg2K6TQ5o+z6H6VxzKzYlHCwzMvUItiGxcrAt41vQEB+qNP4Eyh+8CSpHanbk7h+OvG3fQ8ca4K/IXLF5bZfDR6y4KxFKbYvNehlJXG290BAFdXCpQgyaYlrvwPDTRmaUE5Yn/SkNumq8tZN5W5ba89gze73P5l8AoVO14vNiE+RzzLTceJX3zKJBVb1cimog=="
 }
