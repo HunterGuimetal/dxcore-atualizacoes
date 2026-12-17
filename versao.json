@@ -1,8 +1,13 @@
 {
-  "versao": "11.22",
+  "versao": "11.23",
   "data": "2026-12-17",
-  "notas": "Projetista: a peça fica onde você soltar (não é mais puxada sozinha para o tubo); \"+ Tubo\" não apaga mais o projeto; novo \"🧲 Encaixar em…\" para qualquer peça (clique na face da outra peça onde ela encosta) e \"⤓ Assentar sobre\" para apoiar a chapa em cima dos tubos. Saiu o botão \"No tubo\".",
+  "notas": "Projetista: abre .zip de peças, DXF com dobra entra dobrado e com o nome do arquivo, importar não apaga mais o projeto. Nova ferramenta 🔥 Solda: dois cliques marcam o cordão (até entre duas peças), aparece no 3D, foto, vídeo e filme, na prancha (isométrica e vistas), nas etapas e no orçamento.",
   "historico": [
+    {
+      "versao": "11.22",
+      "data": "2026-12-17",
+      "notas": "Projetista: a peça fica onde você soltar (não é mais puxada sozinha para o tubo); \"+ Tubo\" não apaga mais o projeto; novo \"🧲 Encaixar em…\" para qualquer peça (clique na face da outra peça onde ela encosta) e \"⤓ Assentar sobre\" para apoiar a chapa em cima dos tubos. Saiu o botão \"No tubo\"."
+    },
     {
       "versao": "11.21",
       "data": "2026-12-17",
@@ -376,9 +381,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5621505,
-  "sha256": "d8ba08235e17d560b5e380d7632d27c90768cf1e4b2587eb62f21849139fd536",
-  "assinatura": "h1NAFmPibL4FNf2ax9XeeuaeIJfM+d3rRYfUSNXEdMw7zCXdWHEEbQp9cvLFWZSst9vzIB+LDM5ErIYcWToG19F+3uDYyuc8683idTpK7WzqjtAT5ICthMO521LGeuw34FIJEgK16CChtKp7pQpP7BldPHJN5mcb/pRTBqpFPbrsiOvBNLTe05QFVjq2zVIUsMpJiDExlC02RDjnAkVp0hfjzMz2/afm0FkF7AL6EZR9oNVSyM+WtTwO88NCm8+QB0bKli385g7P9y3WiNDuFwN4Ek9uscMbzI749KKsLhvrTPuB2FcOOWgwVqeU5dloYNLgrCb6NAdrR8hNgiZ94Q==",
+  "tamanho": 5628833,
+  "sha256": "3c24c84b46d373a41d0290036e1c3b46f2b4c36ef7cc3f367cced49a15393686",
+  "assinatura": "bkhkp4mRelvAHK0xnF5LdPqGWpntai5PzjsDDXM8SpmyTyXrseVmSWXaCuJz9K5qDsv1hhXTj15HIuJ+skqfzipYIQZ+DfGCQQQIHBdDjVNaEf0Uf9dezDSUv8IHdN083NUWtJJI8ZeIm1uyO6XKCyT1/wGPsA7g2vQ2Nx713aYESApbqr0DIy0azyHvQjZ1kiBTOlmR47gXT9lBv9drIt6/AzXcxH4Z4EfYhlpsgsTPEsTBW9VP0Kz5uDfVBCQHSIqxs486oTYC4N0N9fd9nE/caDggItMktQB934Zh0ZowdecLVGy7XjHnvze9UzLi0dm9o0yVxbNlAFxz59u1HQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -401,5 +406,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "wi/SXVaWgWnZycg442noj9QbfypUjon6KgKXSx6OZRNKLKFE+jGb10y2xBQOG1S2JsVuNmqiOvkOZc4WlTykP94luC5X7CkyYYvuaGwJVzUCKKmRzmAdMSbjY3f3YbZSOyOPuuxATVFnPjqgLR/eGSwlXRUZZbMy9lW4v73OF/HJ4TwhUQzxmtH0weM+D1hlXTuoTliDh6GVyuvcUnv0LZlv8EO7VAZsqCO4kcu7D/ip0U2xtFSZU1YEf3LR2hj0qfxKFDVo/dpOVBy/x5RYUeOCfr88RGn3JaotjGPacJB91IbgVY5WpqNdTsWix6dK25BJN8H4p+GUltdFt+GtXA=="
+  "assinatura_extras": "2gtTeG0SkXxMfD7pPDAAhVi09hZiPGQVYxNvN/2ZaGpEQ8c0c7AziJ6g+mtNCD84qr3gwlHWvJOoenEcbzXMPCIN7xxTkZ1zG66qbJhsdW1m2C3RIceiQy1nS2VjxeqzJlCSc6XRU6EAn4r2S9N/GTfJPwBxNtAT7p489vDE9MdCFgp6N1CPq/Xb4rPRp2rrD8td3v+JoZiTw7J3ceaf2lsJO/9TqeRMm5wxVflJOy8F/sYYNdYilpmQR8lo91HiMW9Wo8du/eyyXwOoTjVo5QDaqMNOqyVcHKziewtO2+kb5J2yjVUzQw7SiSvLgJV8JBW4z8K0CwQKjflQ/cJuhQ=="
 }
