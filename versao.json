@@ -1,8 +1,13 @@
 {
-  "versao": "11.15",
+  "versao": "11.16",
   "data": "2026-12-17",
-  "notas": "Forja mais discreta: saiu o contorno de laser nas telas e nos cartões e o brilho do mouse. Ficou só a faísca curta ao clicar num botão de ação (desliga no botão da faísca, no topo).",
+  "notas": "Refinamentos de visual: campos da tela Peso de chapa e tubo alinhados na mesma linha, seletores do Relatórios no padrão do programa, números alinhados nas tabelas e campos, e títulos sem palavra sozinha na linha.",
   "historico": [
+    {
+      "versao": "11.15",
+      "data": "2026-12-17",
+      "notas": "Forja mais discreta: saiu o contorno de laser nas telas e nos cartões e o brilho do mouse. Ficou só a faísca curta ao clicar num botão de ação (desliga no botão da faísca, no topo)."
+    },
     {
       "versao": "11.14",
       "data": "2026-12-17",
@@ -341,9 +346,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5602761,
-  "sha256": "f3ac1346530b32164d2cc901dcc0dbea2a5d94c348456d2dcdc011ac09412704",
-  "assinatura": "d/4ptIvJI1Nc0AgYDe2X1+E353uOL2GEPMQlMpF2tcqP/4uI7JJixUern4PyS5koqY+AIkjqL4UNUoIQckkHp4Ee5SC5oQerhA1BR5ezzsaqzjH4ZC/08dN9S3/nN49VNFVSFUEK7tWuuzsALa8g4dc2UPW+7eSKUfuR0UIDC/K5X50nV95NmDiY6RHOt735VXDWA+yxpxvt4O1lK/MCyGuTRSE2b3ilyMyJtguu/ZZjT/TC6NIlfdQM3vajcHHi27xv50Wzc0WU8Yqw0IEbKEOCwEj6KCPb4fabO350ZXdlQuRisqPosgABoNHk+STSZyh5wZcQ62YnCMrCO6VkTA==",
+  "tamanho": 5603849,
+  "sha256": "c765eb8fed7dfba31b76831cde3a544915343aa1777be08b0c6c36bdc6365617",
+  "assinatura": "OR5v+2GQix5RJBq/b4Xjtc+wxM7Cz70c4BTJGOfoYT6qX4pmPdxbJVkycvYGdBYalG54+hNHc62v9rTT0CjXZJHcMttWxGTvBFKNbvGYRUN1+4zZoEp2A8WjMQH+XvAe+VJSLlZwOJUYOy+bZ/hhf094ZJlAxtEGZEh6VAIbP9bJ0l/72Ih96kL9mw1J5ibiFuj0hMlnrg87NEaMGxkxmqkzwMI/bERLkZQtIqWC8PcaZY0lMRhuPbRTexOSszDxiL6Xhg9hwhmZPk1qNeOpNzpvjvBnVukMeJEcC/adXaAJzNTJJE/bCKXmbGxLHMWab1nR0TBQfkpCPtV6ozi6Tg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -366,5 +371,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "vNPex6YkBMBsqfV6KNrKO0MD9HebbMX2FqbJLWB/9FkxhQ+rpKqDM5vqC3Jby8QpxuYRurCaMuVi+oPUpZmrnrCDRJ3a8t6EWRC9eL5r0jqmJ5+cdf9OeJl/SpifQi96Q/QHv291UZzFuYXBjJFF784zXpdjKB6W5B/ujTZp7RFZ6sULnJx2ywiv3zBqNW/yZFmDEAQtTXQrYRuKh035fq4lFgE4idd5SEEW10L9GxxgpdZhmPS8RymuKMVYpDgSjXO+4uq03PMjKTWFP2+ZeeDSsyFqHPV3LN10OgdvJ1LmTcR5y9cBO+yjqzv8Sdkl5z/IWYTrEtRMhxAd4UTAsQ=="
+  "assinatura_extras": "l+7QspzdqUIpHNjGAhwCsKyLG0M4rkwzL9Dxdd+mRpFhXinjK9NwhXfkBJ/snLNF0V9IeUOvDy4wQG7G7QvjpF1K8oLDdPEukEvgdl+p6oP9u4t8oRttApZST0vE5Q5FlFnVtYPIZaLFDz86ftkPDAWl9vyrHPsMj7CKDCK2amN48hhZIX+/jKNNLZvHueM9ynQXHaS5MNlqXAxxwhRPLt09VB7i6+cea/F9FcnwNHJnbNM4xo6zbdRxoA5z6tcvQeVQX2mYrn/AmWs0fcQPXrFTn5PTagSbonag7rnwlsqxBaZvTUp9A0xT1m8woGc6fEErJNwCo1pj6cDSatTFeQ=="
 }
