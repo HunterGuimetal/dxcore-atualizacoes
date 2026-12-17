@@ -1,94 +1,75 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.20** (2026-12-17)
+Versão atual: **11.21** (2026-12-17)
 
-- P
-- r
+- C
 - o
-- j
-- e
-- t
+- r
+- r
 - i
-- s
+- g
+- e
+-  
+- e
+- x
+- p
+- o
+- r
 - t
 - a
-- :
+- r
 -  
-- b
-- o
-- t
-- ã
-- o
--  
-- "
-- ✎
--  
+- S
+- T
+- E
 - P
-- e
-- ç
-- a
-- s
-- "
--  
-- c
-- o
-- m
--  
-- t
-- o
-- d
-- a
-- s
--  
-- a
-- s
--  
-- p
-- e
-- ç
-- a
-- s
--  
-- d
-- o
--  
-- p
-- r
-- o
-- j
-- e
-- t
-- o
--  
-- p
-- a
-- r
-- a
--  
-- e
-- d
-- i
-- t
-- a
-- r
 -  
 - n
 - o
-- m
-- e
-- ,
 -  
-- m
-- a
+- T
+- u
+- b
+- o
+- s
+- .
+-  
+- A
+- s
+- s
+- i
+- s
 - t
 - e
-- r
-- i
-- a
-- l
-- ,
+- n
+- t
+- e
 -  
+- d
+- o
+-  
+- P
+- r
+- o
+- j
+- e
+- t
+- i
+- s
+- t
+- a
+-  
+- e
+- n
+- t
+- e
+- n
+- d
+- e
+- :
+-  
+- "
 - e
 - s
 - p
@@ -98,31 +79,83 @@ Versão atual: **11.20** (2026-12-17)
 - u
 - r
 - a
-- ,
 -  
-- m
-- e
 - d
-- i
-- d
-- a
-- s
-- ,
--  
-- c
 - o
+-  
+- t
+- a
 - m
 - p
-- r
-- i
-- m
-- e
-- n
-- t
 - o
 -  
+- 2
+- "
+- ,
+-  
+- "
+- a
+- b
+- a
+- s
+-  
+- d
+- o
+-  
+- t
+- a
+- m
+- p
+- o
+-  
+- 6
+- 0
+- "
+- ,
+-  
+- "
+- a
+- b
+- a
+-  
+- 1
+-  
+- d
+- o
+-  
+- t
+- a
+- m
+- p
+- o
+-  
+- 1
+- 2
+- 0
+- "
+- ,
+-  
+- "
+- p
+- a
+- r
+- e
+- d
 - e
 -  
+- d
+- o
+- s
+-  
+- p
+- é
+- s
+-  
+- 2
+- "
+- ,
+-  
+- "
 - p
 - e
 - r
@@ -134,150 +167,93 @@ Versão atual: **11.20** (2026-12-17)
 - o
 - s
 -  
-- t
-- u
-- b
-- o
-- s
-- ;
--  
-- a
-- b
-- a
-- s
--  
-- d
-- a
-- s
--  
-- c
-- h
-- a
 - p
-- a
+- é
 - s
 -  
-- c
-- o
-- m
--  
-- a
-- r
-- r
-- a
-- s
-- t
-- o
--  
-- a
-- o
--  
-- v
-- i
-- v
-- o
-- ;
--  
-- t
-- r
-- o
-- c
-- a
--  
-- d
-- e
--  
-- e
-- s
-- p
-- e
-- s
-- s
-- u
-- r
-- a
--  
-- e
--  
-- m
-- a
-- t
-- e
-- r
-- i
-- a
-- l
--  
-- d
-- e
--  
-- t
-- o
-- d
-- a
-- s
--  
-- a
-- s
--  
-- c
-- h
-- a
-- p
-- a
-- s
--  
-- o
-- u
--  
-- t
-- u
-- b
-- o
-- s
--  
-- d
-- e
--  
-- u
-- m
-- a
--  
-- v
-- e
-- z
-- ;
+- 5
+- 0
+- x
+- 3
+- 0
+- "
+- ,
 -  
 - "
-- ✎
--  
-- E
-- d
-- i
-- t
-- a
+- c
+- o
+- m
+- p
 - r
-- "
--  
+- i
+- m
+- e
 - n
-- a
+- t
+- o
 -  
-- p
-- e
-- ç
+- d
 - a
--  
 - s
+-  
+- t
+- r
+- a
+- v
+- e
+- s
+- s
+- a
+- s
+-  
+- 1
+- 0
+- 0
+- 0
+- "
+- ,
+-  
+- "
+- t
+- a
+- m
+- p
+- o
+-  
+- 1
+- 6
+- 0
+- 0
+- x
+- 7
+- 0
+- 0
+- "
+- ,
+-  
+- "
+- p
+- r
+- a
+- t
 - e
 - l
 - e
-- c
 - i
+- r
+- a
+-  
+- e
+- m
+-  
+- c
+- a
+- r
+- b
 - o
 - n
-- a
-- d
-- a
+- o
+- "
 - .
 
 O arquivo do programa é cifrado e a atualização é assinada. Não edite estes arquivos à mão.

@@ -1,8 +1,13 @@
 {
-  "versao": "11.20",
+  "versao": "11.21",
   "data": "2026-12-17",
-  "notas": "Projetista: botão \"✎ Peças\" com todas as peças do projeto para editar nome, material, espessura, medidas, comprimento e perfil dos tubos; abas das chapas com arrasto ao vivo; troca de espessura e material de todas as chapas ou tubos de uma vez; \"✎ Editar\" na peça selecionada.",
+  "notas": "Corrige exportar STEP no Tubos. Assistente do Projetista entende: \"espessura do tampo 2\", \"abas do tampo 60\", \"aba 1 do tampo 120\", \"parede dos pés 2\", \"perfil dos pés 50x30\", \"comprimento das travessas 1000\", \"tampo 1600x700\", \"prateleira em carbono\".",
   "historico": [
+    {
+      "versao": "11.20",
+      "data": "2026-12-17",
+      "notas": "Projetista: botão \"✎ Peças\" com todas as peças do projeto para editar nome, material, espessura, medidas, comprimento e perfil dos tubos; abas das chapas com arrasto ao vivo; troca de espessura e material de todas as chapas ou tubos de uma vez; \"✎ Editar\" na peça selecionada."
+    },
     {
       "versao": "11.19",
       "data": "2026-12-17",
@@ -366,9 +371,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5616789,
-  "sha256": "5b94853b6053cd1c0db54153d6df6e3a6401c21b3e1cdd896b0d6376397a30ae",
-  "assinatura": "SVr1rRxKh2NC5L1I0ZwXQT+Qvo8ATeUHMu9np4Dvm2lk9dIL7vdQzO6xypCAdVbMLle25lQjJe7+1JcBKb2Q+2SkG5XpHUnvHhC5Xcgqz3qckHARgQBmfVAY9JyuusC/aHhqZSywNDIQ1Kaf/lpSX0bRSy4nGAVfoiBm7ZLkF8rA3F0yuYKboMmYv4GKEKNGv7vpkN12yikwYc5sOqjo+R7xrH6JGHqMfcevbRPGqBeqSlYVUFFk+00940RUY6Qsa4l0z86n7JMquj79QZ6Dx8eCILZwuN/6ZWfWGg/A1c8YzY697cAzGzKRopidIy+6i3y8QEg/IOAsedCCtCN3uQ==",
+  "tamanho": 5620825,
+  "sha256": "d331d4b4386535876287de61db35c81ecfd75818fb72cc1d9972c569691f2195",
+  "assinatura": "gX5cDJLCwarkApu2BdDYTcxwW9EgdP/exiOdSQJgAfc79Ex5skWCVkMFg+T6cvskwksiM1UylzMGukPrpXopM7UAjIebdwQIvBKIZuiG+DosUQFMsUFvJYSr54Bjy77t1PtRocBDNPjbqO+C/RuXCIkQCpaNnB7dlK85PpfLywr0xrMPC4R0Bbx+r3btaM7/GNV7yYmq4ekGFeQue5KxtREfBzkDSXxhXyZgpIrU36j0Bw1R4PFBM9pQ3dsZRzT+a/YAKf2DtkC3rqz4erhC5EIxURatcm6ScvTAonTflmAtn/NfSw1GOXdxk/dNR5DYuDj5Jy+IEU84Lj8HMzIAdg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -391,5 +396,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "0AWCoa3l7H1cOOc8Gq95puadLDSPY3w54k3FvLvw1NXb+dq4fmmIPE87wDKODJs41ePRnpjj2iDeYCU/nJrudbRr7AOahXP4GwHEvTyAOypeXvN2/UFZdC0tQ6FAqZcb0p/WznuusnObUIIz82YVzFLJ33nP7lC3pfOrdX7sEkUlJ1jYDf8TtvUvCozuj84QF+gA4lXzW0V/1HFMP5f91zQ85wphYjIUh318mNRKTt6f+UEQcKPcq+s3Sdu0emnEfQEDF8gZHSq6cYa4IB3rF5dBEtzih+3lBAQ8GwAvk2pQc0pN7HqAB3ofI3VgwQB89cX6DtSVlE0LoaoC1Om2zg=="
+  "assinatura_extras": "Phv7ETAZNb1EhZAPT3NtJdRJWPV/cw4L/22AxnBDm+j4duRU5PBVHIwv9MbZZiw6ilGV7fWJ4V8F7a95CszvbRWazDCd4PvARyVWbVWmw+CwwO61vsHX8x7x3JT1vZLCFcCELr6iTLukobxmEKcWhc4/jUdwmvAHdMyuK6rmBOKxFEhstpdaRnfh9uI6NEn4AadUJEbWSkHYknV8qQjCcgrkByAhKToeFS5wuFoYJamoMbCyN9Yp19v66IXTn9mbew7b/Q4IXFwR1Prpyfb7jddT5ewTsoUsZGx0mcuYwZnfsrkFKfDYucy7ZtvgkA0Y9yTf5AS4YgRjJkvmiNv76Q=="
 }
