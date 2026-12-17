@@ -1,8 +1,13 @@
 {
-  "versao": "11.18",
+  "versao": "11.19",
   "data": "2026-12-17",
-  "notas": "Gerador: aba em bordas vizinhas já sai com a quina pronta para solda (alívio no encontro das dobras e vão ajustável para o cordão, padrão 1 mm).",
+  "notas": "Gerador: quinas de aba também em bordas inclinadas (peça trapézio), sem aba atravessando a outra; a ponta da aba vizinha é aparada e fica o vão para solda.",
   "historico": [
+    {
+      "versao": "11.18",
+      "data": "2026-12-17",
+      "notas": "Gerador: aba em bordas vizinhas já sai com a quina pronta para solda (alívio no encontro das dobras e vão ajustável para o cordão, padrão 1 mm)."
+    },
     {
       "versao": "11.17",
       "data": "2026-12-17",
@@ -356,9 +361,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5605485,
-  "sha256": "531acaa92628d337d31242cf7f9936c8d27fd39ab64d751f67fde4f7f1ad0dc5",
-  "assinatura": "AlMT+LJpWGbCZDlCsEZu8g6WIHBGD2oOLXxJXKIIEszwkJRpaYtWDOUl8z2ysObENoO+UcALlV9ovYOqQU8gDTH7Q7KjhqSgFx72OwID4ImMNkl2JeOygoStpl4tW6sUede/1Ki1mPsrDptHE5Mh1fDibMkKc1x6M6edHIpeaU5iZuT/xJUP032q3D+FDSf2zdMdjINwVsVAFG88SlhOMXCcQKeZRTFho1UbN4PkC7kG3x6TQOptJ3Hm/W+k+ew24EEf9RylohWn/Ii8s1W8SgZot7BHj7DLt4ZCsuLXbTnn+xyfIqHXFEDL4RcXNtdL08pOrwZdZqGb5CzuJMR9iQ==",
+  "tamanho": 5606745,
+  "sha256": "e553ad840751f041f5ee16099d2b2c53bc5a620be49db7b53485cc27aac72d13",
+  "assinatura": "sparVKTKYFZXERz7O6HczzkMwyioWupFDvgTqp1MY2B5/8s7+EtU8YF1PJbZZF9xmnDrZ8OZaqAIWkwohHorryTt1xmJH17Tz/RRFiZ9ivgUvj+OHZ3SyRji27Ep/SSpvb649auJNVytAYU/OGd4dmNcbM8TcGgEFX6vRqbFe0fiLsAiHRmfskKenxAgWwxiE943NVT5yRJHhP9OCu1z7n4nbZS1mNGUe2IfGcgMaU/9mJSGJI0EAPgtjbjlNy7WUgKEYWfOaATtjiR0CJkLZOscvlXitfTQZUfN8xIBP+3GDgpZuV7llIcwnquJfohvw/OUDULu64H9u7qa7UOymg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -381,5 +386,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "1KXwULncCIwc4ezDe/lOgMfCgoJeq/Gk/tVgyZYriBCsxQM/agbzCu/OyGZfMlpvrWom5MmpWYb6ZJXnTd+aZY3mXthEUnZPOkSuJRqDjmrwCtFoAyAJlKBMbsiSvGVTuMx+ZGZ6kPN4tg7qMlyFc3azU6dijdmsDHykwq4UvEupr58eTDEaf4vQ8d9AJXrji6bjO3vfBUzsp/oOmxi8bxDAU4SdR/2Ni2NtuctH8GuFCXJkhd9kC26eN1ceQFA8E9QzEPb7ME50yLL06aSofC4YeMB2hzTd/TmDwb9iLamBG4y5d3eu1VuaezYnt/+WYSyBQn/ig4vnSM3pyMMV2g=="
+  "assinatura_extras": "ocyyvTZRLmtjEn2KH4DC80O1o0ymTbcfC2Kt2H5UfR2rksDizRliSdTrXzVMgvZYni0HG3s+9v74XWTDxCCMDOYD/YHaLtNMELJEllzx4UaxYrcDAjdD/k1E6uuglMKZN6Dh6AD35WAa9Iq5OF6veenv3POXNH7LbwWLIqD8jkpih8Y6P1Takmcp2fHlFhN0XbJ09hd6224yk/CbczLAh7RzOL96Sh9GJJ4gvPSe4hjoLmp9C9BtudpZ9ZVzB4ef+Uv/O6pdQiy37OlkaL+hJHmA7lEiTxl6Vqehrfv4GDIaQxBiEbGxQHt1IBVHdVdsMS/tYG+f4DkSXc7PxH8Eeg=="
 }
