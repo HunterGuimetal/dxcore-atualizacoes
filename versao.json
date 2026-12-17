@@ -1,8 +1,13 @@
 {
-  "versao": "11.17",
+  "versao": "11.18",
   "data": "2026-12-17",
-  "notas": "A faísca de solda voltou a sair também ao clicar nos cartões do início e do login, e agora vem sempre ligada (desliga no botão da faísca, no topo).",
+  "notas": "Gerador: aba em bordas vizinhas já sai com a quina pronta para solda (alívio no encontro das dobras e vão ajustável para o cordão, padrão 1 mm).",
   "historico": [
+    {
+      "versao": "11.17",
+      "data": "2026-12-17",
+      "notas": "A faísca de solda voltou a sair também ao clicar nos cartões do início e do login, e agora vem sempre ligada (desliga no botão da faísca, no topo)."
+    },
     {
       "versao": "11.16",
       "data": "2026-12-17",
@@ -351,9 +356,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5603885,
-  "sha256": "8ebc421f0f3be192c80e2fa8607c2c9bdbcfcc9628d0ec0c68851b9ae9bece0d",
-  "assinatura": "bPHNb6EvJd86Gcxk4WfCLMA1czaySFCOBc0ZM4d7vWoXjJ48cJEkvze9aoH8dOf4JOMLTqJjiWJKKHAFrCbvgwRO1570gz6Jf330JDA2F7B2k2H8Dk2bKtywLDnN3jFujgMT88tRQuh6EbX4EeyJq264nYx4oIGl/v3vuUtRrNFuYNZyFd0JzfnmLsujQ8HpVQZmJh3KVp8ZIokoJrsiaM9e4y1GumSSHQB27e8okbIhutaOtZLGSX1fkpPSjsDioaGM7vBaXeeDgn1l3K4wLy+q/5L3yjjozeT6JC89cj42SvDOcqef7H9Vet1t1uXj/N9mZS3xlXwLexl7mw25Nw==",
+  "tamanho": 5605485,
+  "sha256": "531acaa92628d337d31242cf7f9936c8d27fd39ab64d751f67fde4f7f1ad0dc5",
+  "assinatura": "AlMT+LJpWGbCZDlCsEZu8g6WIHBGD2oOLXxJXKIIEszwkJRpaYtWDOUl8z2ysObENoO+UcALlV9ovYOqQU8gDTH7Q7KjhqSgFx72OwID4ImMNkl2JeOygoStpl4tW6sUede/1Ki1mPsrDptHE5Mh1fDibMkKc1x6M6edHIpeaU5iZuT/xJUP032q3D+FDSf2zdMdjINwVsVAFG88SlhOMXCcQKeZRTFho1UbN4PkC7kG3x6TQOptJ3Hm/W+k+ew24EEf9RylohWn/Ii8s1W8SgZot7BHj7DLt4ZCsuLXbTnn+xyfIqHXFEDL4RcXNtdL08pOrwZdZqGb5CzuJMR9iQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -376,5 +381,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "hRvXLByCJ4nV0v44unBnV32VchLlVeXVMnNJvmDVeAtD3NO3ZQqyGr8cpJ+H6ZwYYObK1X5R+GR7szTghDwnA8gT6uPyd2cVkWvNB8gtNCEjuhs3EV7RSzq7y1+ZnLGeLyVs5Y/BACfz0087VICHnulfsIEqI8vrtoKhychrldUGusHMrs5VH+ca4DHrwyc6q5VXrsgEpE88j3yGQnHCowLlJuSJ/OM+f5ekXK/v/3coMzckG4XqHykwiIcirrF5e04NK84tNrqYM5ZBi1VljhOqDJtb8wYAQdNdV/JdgYoJktAuExBbkh3/iEwWg9sej7xFlj0ybAdP0qSXZVQUXQ=="
+  "assinatura_extras": "1KXwULncCIwc4ezDe/lOgMfCgoJeq/Gk/tVgyZYriBCsxQM/agbzCu/OyGZfMlpvrWom5MmpWYb6ZJXnTd+aZY3mXthEUnZPOkSuJRqDjmrwCtFoAyAJlKBMbsiSvGVTuMx+ZGZ6kPN4tg7qMlyFc3azU6dijdmsDHykwq4UvEupr58eTDEaf4vQ8d9AJXrji6bjO3vfBUzsp/oOmxi8bxDAU4SdR/2Ni2NtuctH8GuFCXJkhd9kC26eN1ceQFA8E9QzEPb7ME50yLL06aSofC4YeMB2hzTd/TmDwb9iLamBG4y5d3eu1VuaezYnt/+WYSyBQn/ig4vnSM3pyMMV2g=="
 }
