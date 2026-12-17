@@ -1,8 +1,13 @@
 {
-  "versao": "11.19",
+  "versao": "11.20",
   "data": "2026-12-17",
-  "notas": "Gerador: quinas de aba também em bordas inclinadas (peça trapézio), sem aba atravessando a outra; a ponta da aba vizinha é aparada e fica o vão para solda.",
+  "notas": "Projetista: botão \"✎ Peças\" com todas as peças do projeto para editar nome, material, espessura, medidas, comprimento e perfil dos tubos; abas das chapas com arrasto ao vivo; troca de espessura e material de todas as chapas ou tubos de uma vez; \"✎ Editar\" na peça selecionada.",
   "historico": [
+    {
+      "versao": "11.19",
+      "data": "2026-12-17",
+      "notas": "Gerador: quinas de aba também em bordas inclinadas (peça trapézio), sem aba atravessando a outra; a ponta da aba vizinha é aparada e fica o vão para solda."
+    },
     {
       "versao": "11.18",
       "data": "2026-12-17",
@@ -361,9 +366,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5606745,
-  "sha256": "e553ad840751f041f5ee16099d2b2c53bc5a620be49db7b53485cc27aac72d13",
-  "assinatura": "sparVKTKYFZXERz7O6HczzkMwyioWupFDvgTqp1MY2B5/8s7+EtU8YF1PJbZZF9xmnDrZ8OZaqAIWkwohHorryTt1xmJH17Tz/RRFiZ9ivgUvj+OHZ3SyRji27Ep/SSpvb649auJNVytAYU/OGd4dmNcbM8TcGgEFX6vRqbFe0fiLsAiHRmfskKenxAgWwxiE943NVT5yRJHhP9OCu1z7n4nbZS1mNGUe2IfGcgMaU/9mJSGJI0EAPgtjbjlNy7WUgKEYWfOaATtjiR0CJkLZOscvlXitfTQZUfN8xIBP+3GDgpZuV7llIcwnquJfohvw/OUDULu64H9u7qa7UOymg==",
+  "tamanho": 5616789,
+  "sha256": "5b94853b6053cd1c0db54153d6df6e3a6401c21b3e1cdd896b0d6376397a30ae",
+  "assinatura": "SVr1rRxKh2NC5L1I0ZwXQT+Qvo8ATeUHMu9np4Dvm2lk9dIL7vdQzO6xypCAdVbMLle25lQjJe7+1JcBKb2Q+2SkG5XpHUnvHhC5Xcgqz3qckHARgQBmfVAY9JyuusC/aHhqZSywNDIQ1Kaf/lpSX0bRSy4nGAVfoiBm7ZLkF8rA3F0yuYKboMmYv4GKEKNGv7vpkN12yikwYc5sOqjo+R7xrH6JGHqMfcevbRPGqBeqSlYVUFFk+00940RUY6Qsa4l0z86n7JMquj79QZ6Dx8eCILZwuN/6ZWfWGg/A1c8YzY697cAzGzKRopidIy+6i3y8QEg/IOAsedCCtCN3uQ==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -386,5 +391,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "ocyyvTZRLmtjEn2KH4DC80O1o0ymTbcfC2Kt2H5UfR2rksDizRliSdTrXzVMgvZYni0HG3s+9v74XWTDxCCMDOYD/YHaLtNMELJEllzx4UaxYrcDAjdD/k1E6uuglMKZN6Dh6AD35WAa9Iq5OF6veenv3POXNH7LbwWLIqD8jkpih8Y6P1Takmcp2fHlFhN0XbJ09hd6224yk/CbczLAh7RzOL96Sh9GJJ4gvPSe4hjoLmp9C9BtudpZ9ZVzB4ef+Uv/O6pdQiy37OlkaL+hJHmA7lEiTxl6Vqehrfv4GDIaQxBiEbGxQHt1IBVHdVdsMS/tYG+f4DkSXc7PxH8Eeg=="
+  "assinatura_extras": "0AWCoa3l7H1cOOc8Gq95puadLDSPY3w54k3FvLvw1NXb+dq4fmmIPE87wDKODJs41ePRnpjj2iDeYCU/nJrudbRr7AOahXP4GwHEvTyAOypeXvN2/UFZdC0tQ6FAqZcb0p/WznuusnObUIIz82YVzFLJ33nP7lC3pfOrdX7sEkUlJ1jYDf8TtvUvCozuj84QF+gA4lXzW0V/1HFMP5f91zQ85wphYjIUh318mNRKTt6f+UEQcKPcq+s3Sdu0emnEfQEDF8gZHSq6cYa4IB3rF5dBEtzih+3lBAQ8GwAvk2pQc0pN7HqAB3ofI3VgwQB89cX6DtSVlE0LoaoC1Om2zg=="
 }

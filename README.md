@@ -1,160 +1,281 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.19** (2026-12-17)
+Versão atual: **11.20** (2026-12-17)
 
-- G
-- e
+- P
 - r
-- a
-- d
 - o
-- r
-- :
--  
-- q
-- u
-- i
-- n
-- a
-- s
--  
-- d
+- j
 - e
--  
-- a
-- b
-- a
--  
+- t
+- i
+- s
 - t
 - a
-- m
-- b
-- é
-- m
--  
-- e
-- m
+- :
 -  
 - b
 - o
-- r
-- d
+- t
+- ã
+- o
+-  
+- "
+- ✎
+-  
+- P
+- e
+- ç
 - a
 - s
+- "
 -  
-- i
-- n
 - c
-- l
-- i
-- n
-- a
+- o
+- m
+-  
+- t
+- o
 - d
 - a
 - s
 -  
-- (
+- a
+- s
+-  
+- p
+- e
+- ç
+- a
+- s
+-  
+- d
+- o
+-  
+- p
+- r
+- o
+- j
+- e
+- t
+- o
+-  
+- p
+- a
+- r
+- a
+-  
+- e
+- d
+- i
+- t
+- a
+- r
+-  
+- n
+- o
+- m
+- e
+- ,
+-  
+- m
+- a
+- t
+- e
+- r
+- i
+- a
+- l
+- ,
+-  
+- e
+- s
+- p
+- e
+- s
+- s
+- u
+- r
+- a
+- ,
+-  
+- m
+- e
+- d
+- i
+- d
+- a
+- s
+- ,
+-  
+- c
+- o
+- m
+- p
+- r
+- i
+- m
+- e
+- n
+- t
+- o
+-  
+- e
+-  
+- p
+- e
+- r
+- f
+- i
+- l
+-  
+- d
+- o
+- s
+-  
+- t
+- u
+- b
+- o
+- s
+- ;
+-  
+- a
+- b
+- a
+- s
+-  
+- d
+- a
+- s
+-  
+- c
+- h
+- a
+- p
+- a
+- s
+-  
+- c
+- o
+- m
+-  
+- a
+- r
+- r
+- a
+- s
+- t
+- o
+-  
+- a
+- o
+-  
+- v
+- i
+- v
+- o
+- ;
+-  
+- t
+- r
+- o
+- c
+- a
+-  
+- d
+- e
+-  
+- e
+- s
+- p
+- e
+- s
+- s
+- u
+- r
+- a
+-  
+- e
+-  
+- m
+- a
+- t
+- e
+- r
+- i
+- a
+- l
+-  
+- d
+- e
+-  
+- t
+- o
+- d
+- a
+- s
+-  
+- a
+- s
+-  
+- c
+- h
+- a
+- p
+- a
+- s
+-  
+- o
+- u
+-  
+- t
+- u
+- b
+- o
+- s
+-  
+- d
+- e
+-  
+- u
+- m
+- a
+-  
+- v
+- e
+- z
+- ;
+-  
+- "
+- ✎
+-  
+- E
+- d
+- i
+- t
+- a
+- r
+- "
+-  
+- n
+- a
+-  
 - p
 - e
 - ç
 - a
 -  
-- t
-- r
-- a
-- p
-- é
-- z
-- i
-- o
-- )
-- ,
--  
 - s
 - e
-- m
--  
-- a
-- b
-- a
--  
-- a
-- t
-- r
-- a
-- v
-- e
-- s
-- s
-- a
-- n
-- d
-- o
--  
-- a
--  
-- o
-- u
-- t
-- r
-- a
-- ;
--  
-- a
--  
-- p
-- o
-- n
-- t
-- a
--  
-- d
-- a
--  
-- a
-- b
-- a
--  
-- v
-- i
-- z
-- i
-- n
-- h
-- a
--  
-- é
--  
-- a
-- p
-- a
-- r
-- a
-- d
-- a
--  
-- e
--  
-- f
-- i
-- c
-- a
--  
-- o
--  
-- v
-- ã
-- o
--  
-- p
-- a
-- r
-- a
--  
-- s
-- o
 - l
+- e
+- c
+- i
+- o
+- n
+- a
 - d
 - a
 - .
