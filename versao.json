@@ -1,8 +1,13 @@
 {
-  "versao": "11.23",
+  "versao": "11.24",
   "data": "2026-12-17",
-  "notas": "Projetista: abre .zip de peças, DXF com dobra entra dobrado e com o nome do arquivo, importar não apaga mais o projeto. Nova ferramenta 🔥 Solda: dois cliques marcam o cordão (até entre duas peças), aparece no 3D, foto, vídeo e filme, na prancha (isométrica e vistas), nas etapas e no orçamento.",
+  "notas": "Projetista: importar peças com o protótipo inicial ainda intocado limpa a cena e deixa só as peças importadas.",
   "historico": [
+    {
+      "versao": "11.23",
+      "data": "2026-12-17",
+      "notas": "Projetista: abre .zip de peças, DXF com dobra entra dobrado e com o nome do arquivo, importar não apaga mais o projeto. Nova ferramenta 🔥 Solda: dois cliques marcam o cordão (até entre duas peças), aparece no 3D, foto, vídeo e filme, na prancha (isométrica e vistas), nas etapas e no orçamento."
+    },
     {
       "versao": "11.22",
       "data": "2026-12-17",
@@ -381,9 +386,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5628833,
-  "sha256": "3c24c84b46d373a41d0290036e1c3b46f2b4c36ef7cc3f367cced49a15393686",
-  "assinatura": "bkhkp4mRelvAHK0xnF5LdPqGWpntai5PzjsDDXM8SpmyTyXrseVmSWXaCuJz9K5qDsv1hhXTj15HIuJ+skqfzipYIQZ+DfGCQQQIHBdDjVNaEf0Uf9dezDSUv8IHdN083NUWtJJI8ZeIm1uyO6XKCyT1/wGPsA7g2vQ2Nx713aYESApbqr0DIy0azyHvQjZ1kiBTOlmR47gXT9lBv9drIt6/AzXcxH4Z4EfYhlpsgsTPEsTBW9VP0Kz5uDfVBCQHSIqxs486oTYC4N0N9fd9nE/caDggItMktQB934Zh0ZowdecLVGy7XjHnvze9UzLi0dm9o0yVxbNlAFxz59u1HQ==",
+  "tamanho": 5629037,
+  "sha256": "3461615888f40f37b03dd9d35d4e97e5b6482a563efb05852a2dcb600c401fff",
+  "assinatura": "UIjQcpyowktB4STbcj5yq/1RlgLjRDa5pla+5jIKelRethQEyQuX6S0uQBgW4aWvZMFSuTkqanT6Nq2zNjDBWFvGFHrDBE/Pymu1hEWYfrI1Q8nfVzNsZ+knffbWe54s39ojGzePZKqxo8+mgr1VIpd43XDQi/7rRJ8fKUJUz0kKmJvz0PLl/b0cXPXcWL1vEjPaQ69USmejw5qb3lSf0moGL5xryqOFuqq/FPVT93w6Z5K2gyechl/cTNa5XuycXN7vqicXGz/6gJsJuVN9zpPY7G2FqqCnRHVgl7Xg/C/kgdom1OYB01m+PS39GIB8D0+VLhEvSAJ0ImLbBJbvrw==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -406,5 +411,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "2gtTeG0SkXxMfD7pPDAAhVi09hZiPGQVYxNvN/2ZaGpEQ8c0c7AziJ6g+mtNCD84qr3gwlHWvJOoenEcbzXMPCIN7xxTkZ1zG66qbJhsdW1m2C3RIceiQy1nS2VjxeqzJlCSc6XRU6EAn4r2S9N/GTfJPwBxNtAT7p489vDE9MdCFgp6N1CPq/Xb4rPRp2rrD8td3v+JoZiTw7J3ceaf2lsJO/9TqeRMm5wxVflJOy8F/sYYNdYilpmQR8lo91HiMW9Wo8du/eyyXwOoTjVo5QDaqMNOqyVcHKziewtO2+kb5J2yjVUzQw7SiSvLgJV8JBW4z8K0CwQKjflQ/cJuhQ=="
+  "assinatura_extras": "w7yDg7LH82T6tNB6hFiokNVPAGLHFC/wRTDIFFQ/8YvaTIA0E8F7muH6auKxNjkx7GeohxY+N6Q1broveEYpTKjkGSwFNOZmfZSV84+DG5wnLs+yGXN2M/9cn6A4aFhM+wmcHvZAqawMRGPqCinHNiaIaROw1IvdV2glKAnj5TpmNYG3rzKx/5vzaCd0KItniAY7L6cWcxitkneKDFHkGYSl9/4s0KiLOAtsyXV6z/5fSFjFQNVBYORVW6u/YT0I/qS676CqQ7DSCdn414VxlKHMgNMlgD81nCJFwB1YRNSKTGXvbZU3ewAXfPm8vbAIplzymewQxmr5nMbY7TwzTQ=="
 }

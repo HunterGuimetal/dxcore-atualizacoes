@@ -1,7 +1,7 @@
 # DXCORE · atualizações
 
 Arquivos que os computadores com o DXCORE instalado baixam para se atualizar.
-Versão atual: **11.23** (2026-12-17)
+Versão atual: **11.24** (2026-12-17)
 
 - P
 - r
@@ -15,55 +15,20 @@ Versão atual: **11.23** (2026-12-17)
 - a
 - :
 -  
-- a
-- b
-- r
-- e
--  
-- .
-- z
 - i
+- m
 - p
--  
-- d
-- e
+- o
+- r
+- t
+- a
+- r
 -  
 - p
 - e
 - ç
 - a
 - s
-- ,
--  
-- D
-- X
-- F
--  
-- c
-- o
-- m
--  
-- d
-- o
-- b
-- r
-- a
--  
-- e
-- n
-- t
-- r
-- a
--  
-- d
-- o
-- b
-- r
-- a
-- d
-- o
--  
-- e
 -  
 - c
 - o
@@ -71,125 +36,63 @@ Versão atual: **11.23** (2026-12-17)
 -  
 - o
 -  
-- n
-- o
-- m
-- e
--  
-- d
-- o
--  
-- a
-- r
-- q
-- u
-- i
-- v
-- o
-- ,
--  
-- i
-- m
-- p
-- o
-- r
-- t
-- a
-- r
--  
-- n
-- ã
-- o
--  
-- a
-- p
-- a
-- g
-- a
--  
-- m
-- a
-- i
-- s
--  
-- o
--  
 - p
 - r
 - o
-- j
-- e
 - t
+- ó
+- t
+- i
+- p
 - o
-- .
 -  
-- N
-- o
-- v
-- a
--  
-- f
-- e
-- r
-- r
-- a
-- m
-- e
+- i
 - n
-- t
+- i
+- c
+- i
 - a
--  
-- 🔥
--  
-- S
-- o
 - l
+-  
+- a
+- i
+- n
 - d
 - a
-- :
 -  
+- i
+- n
+- t
+- o
+- c
+- a
 - d
 - o
-- i
-- s
 -  
-- c
 - l
 - i
-- q
-- u
-- e
-- s
--  
 - m
+- p
 - a
-- r
-- c
-- a
-- m
 -  
-- o
+- a
 -  
 - c
-- o
-- r
-- d
-- ã
-- o
--  
-- (
-- a
-- t
-- é
--  
 - e
 - n
-- t
-- r
+- a
+-  
 - e
 -  
 - d
-- u
+- e
+- i
+- x
+- a
+-  
+- s
+- ó
+-  
 - a
 - s
 -  
@@ -198,104 +101,17 @@ Versão atual: **11.23** (2026-12-17)
 - ç
 - a
 - s
-- )
-- ,
 -  
-- a
+- i
+- m
 - p
-- a
+- o
 - r
-- e
-- c
-- e
--  
-- n
-- o
--  
-- 3
-- D
-- ,
--  
-- f
-- o
 - t
-- o
-- ,
--  
-- v
-- í
+- a
 - d
-- e
-- o
--  
-- e
--  
-- f
-- i
-- l
-- m
-- e
-- ,
--  
-- n
-- a
--  
-- p
-- r
-- a
-- n
-- c
-- h
-- a
--  
-- (
-- i
-- s
-- o
-- m
-- é
-- t
-- r
-- i
-- c
-- a
--  
-- e
--  
-- v
-- i
-- s
-- t
 - a
 - s
-- )
-- ,
--  
-- n
-- a
-- s
--  
-- e
-- t
-- a
-- p
-- a
-- s
--  
-- e
--  
-- n
-- o
--  
-- o
-- r
-- ç
-- a
-- m
-- e
-- n
-- t
-- o
 - .
 
 O arquivo do programa é cifrado e a atualização é assinada. Não edite estes arquivos à mão.
