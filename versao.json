@@ -1,8 +1,13 @@
 {
-  "versao": "11.24",
+  "versao": "11.25",
   "data": "2026-12-17",
-  "notas": "Projetista: importar peças com o protótipo inicial ainda intocado limpa a cena e deixa só as peças importadas.",
+  "notas": "Gerador: ferramenta Aba volta ao comportamento da v11.17 (as quinas automáticas da 11.18/11.19 deixavam a aba bugada).",
   "historico": [
+    {
+      "versao": "11.24",
+      "data": "2026-12-17",
+      "notas": "Projetista: importar peças com o protótipo inicial ainda intocado limpa a cena e deixa só as peças importadas."
+    },
     {
       "versao": "11.23",
       "data": "2026-12-17",
@@ -386,9 +391,9 @@
     }
   ],
   "arquivo": "DXCORE.html",
-  "tamanho": 5629037,
-  "sha256": "3461615888f40f37b03dd9d35d4e97e5b6482a563efb05852a2dcb600c401fff",
-  "assinatura": "UIjQcpyowktB4STbcj5yq/1RlgLjRDa5pla+5jIKelRethQEyQuX6S0uQBgW4aWvZMFSuTkqanT6Nq2zNjDBWFvGFHrDBE/Pymu1hEWYfrI1Q8nfVzNsZ+knffbWe54s39ojGzePZKqxo8+mgr1VIpd43XDQi/7rRJ8fKUJUz0kKmJvz0PLl/b0cXPXcWL1vEjPaQ69USmejw5qb3lSf0moGL5xryqOFuqq/FPVT93w6Z5K2gyechl/cTNa5XuycXN7vqicXGz/6gJsJuVN9zpPY7G2FqqCnRHVgl7Xg/C/kgdom1OYB01m+PS39GIB8D0+VLhEvSAJ0ImLbBJbvrw==",
+  "tamanho": 5626329,
+  "sha256": "f5884f7bb785504d159aac608b358a865d3dfd8239bd689e9737c9b3e1008310",
+  "assinatura": "MFb4fbrijonwFvs+j8lkSrdiLovjTHcS6h35wSJYeskJFkjasW/5+NPbqsW2XgGG82hEt3umhBAz2fBOO3F8/y9dZgLZObLUUt40jajA+68c1+B7qFYpVLoxU275Zj446rtg/3BJxWFQyaAOeEoLvq/Dq6Mr87yolzdTiByD/efezP1JcC1LJ8tqKvofQv22fzGA+ahuAhYHoRFKspgSyBnUbU15NTzjWVcKH7tDSCgX2HDbLnKjAkIq9R1z+bYxlzDzYM4n9l1riVI+ia574VOgHMILfjyr7Yz2fMBEhUJtQeeXbYGuO9IUyOErhuxf/ozXPV/9wZTQzP17k35tEg==",
   "extras": [
     {
       "arquivo": "abrir.ps1",
@@ -411,5 +416,5 @@
       "sha256": "1b4ad9cbaf2b32bbc38df00948ac2c0b18a0b4504e5253d3d8b713c2968aa393"
     }
   ],
-  "assinatura_extras": "w7yDg7LH82T6tNB6hFiokNVPAGLHFC/wRTDIFFQ/8YvaTIA0E8F7muH6auKxNjkx7GeohxY+N6Q1broveEYpTKjkGSwFNOZmfZSV84+DG5wnLs+yGXN2M/9cn6A4aFhM+wmcHvZAqawMRGPqCinHNiaIaROw1IvdV2glKAnj5TpmNYG3rzKx/5vzaCd0KItniAY7L6cWcxitkneKDFHkGYSl9/4s0KiLOAtsyXV6z/5fSFjFQNVBYORVW6u/YT0I/qS676CqQ7DSCdn414VxlKHMgNMlgD81nCJFwB1YRNSKTGXvbZU3ewAXfPm8vbAIplzymewQxmr5nMbY7TwzTQ=="
+  "assinatura_extras": "L9NVFedxxxQtfZA7GHm+LQOVGkVHsFmWFp2s9xHODfjmEYtGL6fZyPKsqwRLFxDm1QjEvC0iGYM01G0rDs0Nphbpwzo4L9kbB7noDilgSsDahrZ6prCK5SyUuZ+G4koKtgj1CGNyqVa7WbNvlcVa2aDdLXBWzS0TtdxFOv4eezdcOMu9WlK1b9wtWyKtibuaVDOS5ElBjhxDjg+AobfABuT1w/05/0UA/uRSDfj3A14S/mulgvvHwrrXhLWEye2/fXYnbZclw19OLfQIrn5kvBqJKVObWD/JPVp3y1nid0PR4yiQIsLTS8bU00DOpvPvYlwFyV2lFvoVe6TBhqFy3Q=="
 }
